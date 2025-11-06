@@ -1,0 +1,1469 @@
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x1b (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:7176
+load:0x40078000,len:15564
+ho 0 tail 12 room 4
+load:0x40080400,len:4
+load:0x40080404,len:3904
+entry 0x40080640
+[0;32mI (31) boot: ESP-IDF v5.3 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Feb 16 2025 22:19:39[0m
+[0;32mI (31) boot: Multicore bootloader[0m
+[0;32mI (35) boot: chip revision: v3.0[0m
+[0;32mI (39) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (44) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (48) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (53) boot: Enabling RNG early entropy source...[0m
+[0;32mI (58) boot: Partition Table:[0m
+[0;32mI (62) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (69) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (76) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (84) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (91) boot:  3 spiffs           Unknown data     01 82 00110000 00080000[0m
+[0;32mI (99) boot: End of partition table[0m
+[0;32mI (103) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=29244h (168516) map[0m
+[0;32mI (169) esp_image: segment 1: paddr=0003926c vaddr=3ffb0000 size=03f4ch ( 16204) load[0m
+[0;32mI (176) esp_image: segment 2: paddr=0003d1c0 vaddr=40080000 size=02e58h ( 11864) load[0m
+[0;32mI (181) esp_image: segment 3: paddr=00040020 vaddr=400d0020 size=98cf0h (625904) map[0m
+[0;32mI (398) esp_image: segment 4: paddr=000d8d18 vaddr=40082e58 size=14600h ( 83456) load[0m
+[0;32mI (443) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (443) boot: Disabling RNG early entropy source...[0m
+[0;32mI (455) cpu_start: Multicore app[0m
+[0;32mI (463) cpu_start: Pro cpu start user code[0m
+[0;32mI (463) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (463) app_init: Application information:[0m
+[0;32mI (466) app_init: Project name:     smart_bottle[0m
+[0;32mI (471) app_init: App version:      1[0m
+[0;32mI (476) app_init: Compile time:     Feb 16 2025 22:26:41[0m
+[0;32mI (482) app_init: ELF file SHA256:  6eff421ec...[0m
+[0;32mI (487) app_init: ESP-IDF:          v5.3[0m
+[0;32mI (492) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (496) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (501) efuse_init: Chip rev:         v3.0[0m
+[0;32mI (506) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (514) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (519) heap_init: At 3FFB82C8 len 00027D38 (159 KiB): DRAM[0m
+[0;32mI (526) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (532) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (538) heap_init: At 40097458 len 00008BA8 (34 KiB): IRAM[0m
+[0;32mI (546) spi_flash: detected chip: generic[0m
+[0;32mI (549) spi_flash: flash io: dio[0m
+[0;33mW (553) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (567) main_task: Started on CPU0[0m
+[0;32mI (571) main_task: Calling app_main()[0m
+[0;32mI (1348) SPIFFS: Initializing SPIFFS[0m
+[0;32mI (1386) SPIFFS: SPIFFS mounted successfully![0m
+[0;31mE (1923) SPIFFS: Identical file found as /spiffs/index.html[0m
+[0;32mI (1964) SPIFFS: Total space: 474641 bytes, Used space: 16817 bytes[0m
+[0;32mI (1966) SPIFFS: Found file: index.html[0m
+[0;32mI (1994) SPIFFS: SPIFFS initialized successfully[0m
+[0;32mI (1994) CAPTIVE_PORTAL: Setting up Wi-Fi AP...[0m
+[0;32mI (1997) wifi:wifi driver task: 3ffc1d80, prio:23, stack:6656, core=0[0m
+[0;32mI (2009) wifi:wifi firmware version: 0caa81945[0m
+[0;32mI (2009) wifi:wifi certification version: v7.0[0m
+[0;32mI (2009) wifi:config NVS flash: enabled[0m
+[0;32mI (2011) wifi:config nano formating: disabled[0m
+[0;32mI (2016) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (2021) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (2025) wifi:Init management short buffer num: 32[0m
+[0;32mI (2029) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (2033) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (2038) wifi:Init static rx buffer num: 10[0m
+[0;32mI (2041) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (2046) wifi_init: rx ba win: 6[0m
+[0;32mI (2049) wifi_init: accept mbox: 6[0m
+[0;32mI (2053) wifi_init: tcpip mbox: 32[0m
+[0;32mI (2057) wifi_init: udp mbox: 6[0m
+[0;32mI (2061) wifi_init: tcp mbox: 6[0m
+[0;32mI (2065) wifi_init: tcp tx win: 5760[0m
+[0;32mI (2069) wifi_init: tcp rx win: 5760[0m
+[0;32mI (2073) wifi_init: tcp mss: 1440[0m
+[0;32mI (2077) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (2082) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (2092) phy_init: phy_version 4830,54550f7,Jun 20 2024,14:22:08[0m
+[0;31mE (2100) DS18B20: DS18B20 not detected![0m
+[0;33mW (2102) DS18B20: Failed to read temperature.[0m
+[0;33mW (2174) phy_init: saving new calibration data because of checksum failure, mode(0)[0m
+[0;32mI (2268) wifi:mode : softAP (40:91:51:fc:68:d5)[0m
+[0;32mI (2269) wifi:Total power save buffer number: 16[0m
+[0;32mI (2270) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (2271) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (2277) CAPTIVE_PORTAL: Wi-Fi AP started with SSID: CaptivePortal_www.smart.bottle[0m
+[0;32mI (2279) esp_netif_lwip: DHCP server started on interface WIFI_AP_DEF with IP: 192.168.4.1[0m
+[0;32mI (2292) CAPTIVE_PORTAL: SoftAP IP: 192.168.4.1[0m
+[0;32mI (2297) CAPTIVE_PORTAL: DNS server started.[0m
+[0;32mI (2306) WEBSOCKET: WebSocket handler registered at /ws[0m
+[0;32mI (2308) CAPTIVE_PORTAL: Captive Portal Running![0m
+[0;32mI (2315) CAPTIVE_PORTAL: Binding DNS server to AP IP: 192.168.4.1[0m
+[0;32mI (2320) CAPTIVE_PORTAL: SERVER IP:192.168.4.1:53  len:16 [0m
+[0;32mI (2326) CAPTIVE_PORTAL: Binding SUCCESS![0m
+[0;32mI (2331) CAPTIVE_PORTAL: DNS Server started on port 53[0m
+[0;33mW (2333) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;32mI (2337) CAPTIVE_PORTAL: Server bound to 192.168.4.1:53[0m
+[0;32mI (2347) CAPTIVE_PORTAL: DNS Server started on AP interface, IP: 192.168.4.1, Port: 53[0m
+[0;32mI (2356) CAPTIVE_PORTAL: Network Mask: 255.255.255.0[0m
+[0;32mI (2361) CAPTIVE_PORTAL: DNS IP 192.168.4.1:53[0m
+[0;32mI (2367) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+[0;33mW (2374) RELAY_CONTROL: Fan Disabled[0m
+0.00,(27.56),0.00[0;32mI (3159) DS18B20: Temperature: 27.56°C[0m
+0.06,(27.56),-0.06[0;32mI (4216) DS18B20: Temperature: 27.50°C[0m
+[0;32mI (4379) TEMP_CONTROL: Current: 27.5, Target: 0.0, Prev : 27.5,[0m
+[0;32mI (4380) TEMP_CONTROL: PID Setting Up[0m
+[0;32mI (4380) TEMP_CONTROL: Span: 29.5, Current: 989, Target: 34, Diff : -955, (Min,Max):(28.5,-1.0) [0m
+[0;33mW (4389) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (4394) RELAY_CONTROL: Fan Disabled[0m
+[0;32mI (4398) main_task: Returned from app_main()[0m
+[0;32mI (5134) wifi:new:<1,1>, old:<1,1>, ap:<1,1>, sta:<255,255>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (5136) wifi:station: 48:e7:da:53:ac:f1 join, AID=1, bgn, 40U[0m
+[0;32mI (5207) wifi:<ba-add>idx:2 (ifx:1, 48:e7:da:53:ac:f1), tid:0, ssn:1, winSize:64[0m
+0.06,(27.50),0.00[0;32mI (5272) DS18B20: Temperature: 27.56°C[0m
+[0;32mI (5453) CAPTIVE_PORTAL: Received 47 bytes from 192.168.4.2:60413[0m
+[0;32mI (5455) CAPTIVE_PORTAL: HOSTNAME: img-getpocket.cdn.mozilla.net[0m
+[0;32mI (5457) CAPTIVE_PORTAL: Received DNS Query for: img-getpocket.cdn.mozilla.net[0m
+[0;32mI (5466) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (5471) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (5479) CAPTIVE_PORTAL: Received 47 bytes from 192.168.4.2:60413[0m
+[0;32mI (5485) CAPTIVE_PORTAL: HOSTNAME: img-getpocket.cdn.mozilla.net[0m
+[0;32mI (5492) CAPTIVE_PORTAL: Received DNS Query for: img-getpocket.cdn.mozilla.net[0m
+[0;32mI (5500) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (5506) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (5513) CAPTIVE_PORTAL: Received 47 bytes from 192.168.4.2:51920[0m
+[0;32mI (5520) CAPTIVE_PORTAL: HOSTNAME: img-getpocket.cdn.mozilla.net[0m
+[0;32mI (5527) CAPTIVE_PORTAL: Received DNS Query for: img-getpocket.cdn.mozilla.net[0m
+[0;32mI (5535) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (5540) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (5546) esp_netif_lwip: DHCP server assigned IP to a client, IP is: 192.168.4.2[0m
+[0;32mI (5549) CAPTIVE_PORTAL: Received 47 bytes from 192.168.4.2:60595[0m
+[0;32mI (5557) CAPTIVE_PORTAL: New client assigned IP: 192.168.4.2[0m
+[0;32mI (5569) CAPTIVE_PORTAL: Client IP 192.168.4.2:53[0m
+[0;32mI (5563) CAPTIVE_PORTAL: HOSTNAME: img-getpocket.cdn.mozilla.net[0m
+[0;32mI (5581) CAPTIVE_PORTAL: Received DNS Query for: img-getpocket.cdn.mozilla.net[0m
+[0;32mI (5590) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (5595) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(27.56),0.00[0;32mI (6332) DS18B20: Temperature: 27.56°C[0m
+[0;33mW (6898) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (6898) RELAY_CONTROL: Fan Disabled[0m
+0.06,(27.56),-0.06[0;32mI (7388) DS18B20: Temperature: 27.50°C[0m
+0.00,(27.50),-0.06[0;32mI (8443) DS18B20: Temperature: 27.50°C[0m
+[0;32mI (8530) CAPTIVE_PORTAL: Received 32 bytes from 192.168.4.2:33876[0m
+[0;32mI (8532) CAPTIVE_PORTAL: HOSTNAME: www.google.com[0m
+[0;32mI (8533) CAPTIVE_PORTAL: Received DNS Query for: www.google.com[0m
+[0;32mI (8541) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (8546) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (8555) CAPTIVE_PORTAL: Received 32 bytes from 192.168.4.2:33876[0m
+[0;32mI (8560) CAPTIVE_PORTAL: HOSTNAME: www.google.com[0m
+[0;32mI (8565) CAPTIVE_PORTAL: Received DNS Query for: www.google.com[0m
+[0;32mI (8573) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (8578) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (8586) CAPTIVE_PORTAL: Received 42 bytes from 192.168.4.2:45744[0m
+[0;32mI (8592) CAPTIVE_PORTAL: HOSTNAME: 2.4.168.192.in-addr.arpa[0m
+[0;32mI (8598) CAPTIVE_PORTAL: Received DNS Query for: 2.4.168.192.in-addr.arpa[0m
+[0;32mI (8607) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (8612) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;33mW (8718) WEBSOCKET: Page Hosted![0m
+[0;31mE (8925) WEBSOCKET: New WebSocket client connected: FD=59[0m
+[0;33mW (8942) WEBSOCKET: Received data: {"currentTemp":"27.5°C","targetTemp":"27.5°C","switchState":false}[0m
+{"currentTemp":"27.5°C","targetTemp":"27.5°C","switchState":false}[0;33mW (8943) WEBSOCKET: Current Temperature: 27.5[0m
+[0;33mW (8952) WEBSOCKET: Current Temperature: 27.5[0m
+[0;33mW (8957) WEBSOCKET: Switch State: false[0m
+{"currentTemp": 27.5, "targetTemp": 27.5, "switchState": false}[0;33mW (8962) WEBSOCKET: Number of Clients: 1, Message:{"currentTemp": 27.5, "targetTemp": 27.5, "switchState": false},Length:63[0m
+[0;33mW (8980) WEBSOCKET: Data sent to Client: 59, Message:{"currentTemp": 27.5, "targetTemp": 27.5, "switchState": false}[0m
+[0;32mI (9398) TEMP_CONTROL: PID Setting Up[0m
+[0;32mI (9398) TEMP_CONTROL: Span: 2.0, Current: 512, Target: 512, Diff : 0, (Min,Max):(28.5,26.5) [0m
+[0;33mW (9400) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (9405) RELAY_CONTROL: Fan Disabled[0m
+0.00,(27.50),-0.06[0;32mI (9501) DS18B20: Temperature: 27.50°C[0m
+[0;32mI (9603) CAPTIVE_PORTAL: Received 33 bytes from 192.168.4.2:56301[0m
+[0;32mI (9604) CAPTIVE_PORTAL: HOSTNAME: play.google.com[0m
+[0;32mI (9605) CAPTIVE_PORTAL: Received DNS Query for: play.google.com[0m
+[0;32mI (9612) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (9618) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (9625) CAPTIVE_PORTAL: Received 33 bytes from 192.168.4.2:42830[0m
+[0;32mI (9632) CAPTIVE_PORTAL: HOSTNAME: play.google.com[0m
+[0;32mI (9637) CAPTIVE_PORTAL: Received DNS Query for: play.google.com[0m
+[0;32mI (9644) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (9650) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (9657) CAPTIVE_PORTAL: Received 33 bytes from 192.168.4.2:42830[0m
+[0;32mI (9664) CAPTIVE_PORTAL: HOSTNAME: play.google.com[0m
+[0;32mI (9669) CAPTIVE_PORTAL: Received DNS Query for: play.google.com[0m
+[0;32mI (9676) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (9682) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(27.50),-0.06[0;32mI (10558) DS18B20: Temperature: 27.50°C[0m
+0.00,(27.50),-0.06[0;32mI (11614) DS18B20: Temperature: 27.50°C[0m
+[0;33mW (11909) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (11909) RELAY_CONTROL: Fan Disabled[0m
+0.00,(27.50),-0.06[0;32mI (12670) DS18B20: Temperature: 27.50°C[0m
+[0;32mI (13453) CAPTIVE_PORTAL: Received 43 bytes from 192.168.4.2:53620[0m
+[0;32mI (13453) CAPTIVE_PORTAL: HOSTNAME: push.services.mozilla.com[0m
+[0;32mI (13455) CAPTIVE_PORTAL: Received DNS Query for: push.services.mozilla.com[0m
+[0;32mI (13464) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (13469) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (13477) CAPTIVE_PORTAL: Received 43 bytes from 192.168.4.2:53620[0m
+[0;32mI (13483) CAPTIVE_PORTAL: HOSTNAME: push.services.mozilla.com[0m
+[0;32mI (13490) CAPTIVE_PORTAL: Received DNS Query for: push.services.mozilla.com[0m
+[0;32mI (13498) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (13503) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (13511) CAPTIVE_PORTAL: Received 31 bytes from 192.168.4.2:49002[0m
+[0;32mI (13518) CAPTIVE_PORTAL: HOSTNAME: ipv4only.arpa[0m
+[0;32mI (13523) CAPTIVE_PORTAL: Received DNS Query for: ipv4only.arpa[0m
+[0;32mI (13530) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (13536) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (13543) CAPTIVE_PORTAL: Received 31 bytes from 192.168.4.2:49002[0m
+[0;32mI (13550) CAPTIVE_PORTAL: HOSTNAME: ipv4only.arpa[0m
+[0;32mI (13555) CAPTIVE_PORTAL: Received DNS Query for: ipv4only.arpa[0m
+[0;32mI (13562) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (13568) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (13576) CAPTIVE_PORTAL: Received 42 bytes from 192.168.4.2:60102[0m
+[0;32mI (13582) CAPTIVE_PORTAL: HOSTNAME: detectportal.firefox.com[0m
+[0;32mI (13589) CAPTIVE_PORTAL: Received DNS Query for: detectportal.firefox.com[0m
+[0;32mI (13596) CAPTIVE_PORTAL: Resolving detectportal.firefox.com to 192.168.4.1[0m
+[0;32mI (13604) CAPTIVE_PORTAL: Query first bytes: [0m
+2c 4c 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (13613) CAPTIVE_PORTAL: Successfully sent 58 bytes to 192.168.4.2:60102[0m
+[0;32mI (13621) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;33mW (13623) httpd_uri: httpd_uri: URI '/success.txt?ipv4' not found[0m
+[0;32mI (13626) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;33mW (13633) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;32mI (13640) CAPTIVE_PORTAL: Received 62 bytes from 192.168.4.2:50951[0m
+[0;32mI (13656) CAPTIVE_PORTAL: HOSTNAME: firefox-settings-attachments.cdn.mozilla.net[0m
+[0;32mI (13664) CAPTIVE_PORTAL: Received DNS Query for: firefox-settings-attachments.cdn.mozilla.net[0m
+[0;32mI (13673) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (13679) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (13687) CAPTIVE_PORTAL: Received 42 bytes from 192.168.4.2:37057[0m
+[0;32mI (13693) CAPTIVE_PORTAL: HOSTNAME: detectportal.firefox.com[0m
+[0;32mI (13700) CAPTIVE_PORTAL: Received DNS Query for: detectportal.firefox.com[0m
+[0;32mI (13707) CAPTIVE_PORTAL: Resolving detectportal.firefox.com to 192.168.4.1[0m
+[0;32mI (13715) CAPTIVE_PORTAL: Query first bytes: [0m
+4f 4d 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (13724) CAPTIVE_PORTAL: Successfully sent 58 bytes to 192.168.4.2:37057[0m
+0.00,(27.50),-0.06[0;32mI (13731) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (13732) DS18B20: Temperature: 27.50°C[0m
+[0;32mI (13738) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (13751) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:50685[0m
+[0;32mI (13757) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+[0;32mI (13763) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+[0;32mI (13770) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (13777) CAPTIVE_PORTAL: Query first bytes: [0m
+d5 79 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (13786) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:50685[0m
+[0;32mI (13793) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (13799) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (13806) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:57103[0m
+[0;32mI (13813) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+[0;32mI (13819) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+[0;32mI (13826) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (13833) CAPTIVE_PORTAL: Query first bytes: [0m
+b1 84 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (13842) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:57103[0m
+[0;32mI (13849) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (13854) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;33mW (14409) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (14409) RELAY_CONTROL: Fan Disabled[0m
+0.00,(27.50),-0.06[0;32mI (14799) DS18B20: Temperature: 27.50°C[0m
+0.00,(27.50),-0.06[0;32mI (15854) DS18B20: Temperature: 27.50°C[0m
+[0;33mW (16835) WEBSOCKET: Received data: {"currentTemp":"27.5°C","targetTemp":"97.5°C","switchState":true}[0m
+{"currentTemp":"27.5°C","targetTemp":"97.5°C","switchState":true}[0;33mW (16836) WEBSOCKET: Current Temperature: 27.5[0m
+[0;33mW (16846) WEBSOCKET: Current Temperature: 97.5[0m
+[0;33mW (16851) WEBSOCKET: Switch State: true[0m
+{"currentTemp": 27.5, "targetTemp": 97.5, "switchState": true}[0;33mW (16856) WEBSOCKET: Number of Clients: 1, Message:{"currentTemp": 27.5, "targetTemp": 97.5, "switchState": true},Length:62[0m
+[0;33mW (16874) WEBSOCKET: Data sent to Client: 59, Message:{"currentTemp": 27.5, "targetTemp": 97.5, "switchState": true}[0m
+[0;32mI (16909) TEMP_CONTROL: PID Setting Up[0m
+[0;32mI (16909) TEMP_CONTROL: Span: 72.0, Current: 14, Target: 1009, Diff : 995, (Min,Max):(98.5,26.5) [0m
+0.00,(27.50),-0.06[0;33mW (16912) RELAY_CONTROL: Temp Pad Enabled[0m
+[0;32mI (16913) DS18B20: Temperature: 27.50°C[0m
+[0;33mW (16918) RELAY_CONTROL: Fan Enabled[0m
+[0;33mW (17427) RELAY_CONTROL: Temp Pad Enabled[0m
+[0;33mW (17427) RELAY_CONTROL: Fan Enabled[0m
+[0;33mW (17927) RELAY_CONTROL: Temp Pad Enabled[0m
+[0;33mW (17927) RELAY_CONTROL: Fan Enabled[0m
+0.00,(27.50),-0.06[0;32mI (17979) DS18B20: Temperature: 27.50°C[0m
+[0;33mW (18427) RELAY_CONTROL: Temp Pad Enabled[0m
+[0;33mW (18427) RELAY_CONTROL: Fan Enabled[0m
+[0;32mI (18862) CAPTIVE_PORTAL: Received -1 bytes from 192.168.4.2:57103[0m
+[0;31mE (18862) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (18865) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (18871) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;33mW (18927) RELAY_CONTROL: Temp Pad Enabled[0m
+[0;33mW (18927) RELAY_CONTROL: Fan Enabled[0m
+0.00,(27.50),-0.06[0;32mI (19035) DS18B20: Temperature: 27.50°C[0m
+[0;33mW (19427) RELAY_CONTROL: Temp Pad Enabled[0m
+[0;33mW (19427) RELAY_CONTROL: Fan Enabled[0m
+[0;32mI (19457) CAPTIVE_PORTAL: Received 42 bytes from 192.168.4.2:37057[0m
+[0;32mI (19459) CAPTIVE_PORTAL: HOSTNAME: detectportal.firefox.com[0m
+[0;32mI (19460) CAPTIVE_PORTAL: Received DNS Query for: detectportal.firefox.com[0m
+[0;32mI (19468) CAPTIVE_PORTAL: Resolving detectportal.firefox.com to 192.168.4.1[0m
+[0;32mI (19475) CAPTIVE_PORTAL: Query first bytes: [0m
+5b 43 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (19484) CAPTIVE_PORTAL: Successfully sent 58 bytes to 192.168.4.2:37057[0m
+[0;32mI (19492) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (19497) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (19505) CAPTIVE_PORTAL: Received 47 bytes from 192.168.4.2:46659[0m
+[0;32mI (19511) CAPTIVE_PORTAL: HOSTNAME: img-getpocket.cdn.mozilla.net[0m
+[0;32mI (19518) CAPTIVE_PORTAL: Received DNS Query for: img-getpocket.cdn.mozilla.net[0m
+[0;32mI (19527) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (19532) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (19540) CAPTIVE_PORTAL: Received 47 bytes from 192.168.4.2:46659[0m
+[0;32mI (19546) CAPTIVE_PORTAL: HOSTNAME: img-getpocket.cdn.mozilla.net[0m
+[0;32mI (19553) CAPTIVE_PORTAL: Received DNS Query for: img-getpocket.cdn.mozilla.net[0m
+[0;32mI (19562) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (19567) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (19575) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:50685[0m
+[0;32mI (19581) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+[0;32mI (19587) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+[0;32mI (19594) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (19601) CAPTIVE_PORTAL: Query first bytes: [0m
+d5 79 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (19610) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:50685[0m
+[0;32mI (19617) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (19623) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (19631) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:57103[0m
+[0;32mI (19637) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+[0;32mI (19643) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+[0;32mI (19650) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (19657) CAPTIVE_PORTAL: Query first bytes: [0m
+b1 84 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (19667) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:57103[0m
+[0;32mI (19673) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (19679) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (19686) CAPTIVE_PORTAL: Received 42 bytes from 192.168.4.2:37057[0m
+[0;32mI (19693) CAPTIVE_PORTAL: HOSTNAME: detectportal.firefox.com[0m
+[0;32mI (19699) CAPTIVE_PORTAL: Received DNS Query for: detectportal.firefox.com[0m
+[0;32mI (19707) CAPTIVE_PORTAL: Resolving detectportal.firefox.com to 192.168.4.1[0m
+[0;32mI (19715) CAPTIVE_PORTAL: Query first bytes: [0m
+4f 4d 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (19724) CAPTIVE_PORTAL: Successfully sent 58 bytes to 192.168.4.2:37057[0m
+[0;32mI (19731) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (19736) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (19744) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:50685[0m
+[0;32mI (19751) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+[0;32mI (19756) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+[0;32mI (19763) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (19770) CAPTIVE_PORTAL: Query first bytes: [0m
+4a 7b 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (19779) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:50685[0m
+[0;32mI (19787) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (19792) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (19800) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:57103[0m
+[0;32mI (19807) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+[0;32mI (19812) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+[0;32mI (19819) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (19826) CAPTIVE_PORTAL: Query first bytes: [0m
+e4 86 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (19835) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:57103[0m
+[0;32mI (19842) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (19848) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;33mW (19927) RELAY_CONTROL: Temp Pad Enabled[0m
+[0;33mW (19927) RELAY_CONTROL: Fan Enabled[0m
+0.00,(27.50),-0.06[0;32mI (20092) DS18B20: Temperature: 27.50°C[0m
+[0;32mI (20295) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:58946[0m
+[0;32mI (20295) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+[0;32mI (20297) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+[0;32mI (20304) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (20311) CAPTIVE_PORTAL: Query first bytes: [0m
+d2 df 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (20320) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:58946[0m
+[0;32mI (20327) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (20333) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (20340) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:58946[0m
+[0;32mI (20347) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+[0;32mI (20353) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+[0;32mI (20360) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (20367) CAPTIVE_PORTAL: Query first bytes: [0m
+62 db 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (20376) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:58946[0m
+[0;32mI (20383) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (20388) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (20396) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:51039[0m
+[0;32mI (20403) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+[0;32mI (20408) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+[0;32mI (20415) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (20422) CAPTIVE_PORTAL: Query first bytes: [0m
+49 63 01 [0;33mW (20427) RELAY_CONTROL: Temp Pad Enabled[0m
+00 [0;33mW (20433) RELAY_CONTROL: Fan Enabled[0m
+00 01 00 00 00 00 00 00 
+[0;32mI (20440) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:51039[0m
+[0;32mI (20447) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (20453) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (20461) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:51039[0m
+[0;32mI (20467) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+[0;32mI (20473) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+[0;32mI (20480) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (20487) CAPTIVE_PORTAL: Query first bytes: [0m
+04 60 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (20496) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:51039[0m
+[0;32mI (20504) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (20509) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;33mW (20937) RELAY_CONTROL: Temp Pad Enabled[0m
+[0;33mW (20937) RELAY_CONTROL: Fan Enabled[0m
+0.00,(27.50),-0.06[0;32mI (21149) DS18B20: Temperature: 27.50°C[0m
+[0;33mW (21437) RELAY_CONTROL: Temp Pad Enabled[0m
+[0;33mW (21437) RELAY_CONTROL: Fan Enabled[0m
+[0;33mW (21937) RELAY_CONTROL: Temp Pad Enabled[0m
+[0;33mW (21937) RELAY_CONTROL: Fan Enabled[0m
+0.06,(27.50),-0.12[0;32mI (22205) DS18B20: Temperature: 27.44°C[0m
+[0;33mW (22437) RELAY_CONTROL: Temp Pad Enabled[0m
+[0;33mW (22438) RELAY_CONTROL: Fan Enabled[0m
+[0;33mW (22438) TEMP_CONTROL: xp = 996, xd = 0.0, xi = 6499.0, dt = 5527, duty =999 : [0m
+[0;33mW (22444) RELAY_CONTROL: Fan Enabled[0m
+[0;33mW (22452) RELAY_CONTROL: Heating Enabled[0m
+[0;32mI (22462) CAPTIVE_PORTAL: Received 41 bytes from 192.168.4.2:49076[0m
+[0;32mI (22463) CAPTIVE_PORTAL: HOSTNAME: 1.0.18.172.in-addr.arpa[0m
+[0;32mI (22465) CAPTIVE_PORTAL: Received DNS Query for: 1.0.18.172.in-addr.arpa[0m
+[0;32mI (22474) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (22479) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;33mW (22599) WEBSOCKET: Page Hosted![0m
+[0;31mE (22627) WEBSOCKET: New WebSocket client connected: FD=59[0m
+[0;33mW (22633) WEBSOCKET: Received data: {"currentTemp":"27.4°C","targetTemp":"97.5°C","switchState":true}[0m
+{"currentTemp":"27.4°C","targetTemp":"97.5°C","switchState":true}[0;33mW (22634) WEBSOCKET: Current Temperature: 27.4[0m
+[0;33mW (22644) WEBSOCKET: Current Temperature: 97.5[0m
+[0;33mW (22649) WEBSOCKET: Switch State: true[0m
+{"currentTemp": 27.4, "targetTemp": 97.5, "switchState": true}[0;33mW (22655) WEBSOCKET: Number of Clients: 2, Message:{"currentTemp": 27.4, "targetTemp": 97.5, "switchState": true},Length:62[0m
+[0;33mW (22673) WEBSOCKET: Data sent to Client: 59, Message:{"currentTemp": 27.4, "targetTemp": 97.5, "switchState": true}[0m
+[0;33mW (22683) WEBSOCKET: Data sent to Client: 59, Message:{"currentTemp": 27.4, "targetTemp": 97.5, "switchState": true}[0m
+[0;33mW (22954) RELAY_CONTROL: Temp Pad Enabled[0m
+[0;33mW (22954) RELAY_CONTROL: Fan Enabled[0m
+0.06,(27.44),-0.06[0;32mI (23262) DS18B20: Temperature: 27.50°C[0m
+[0;33mW (23454) RELAY_CONTROL: Temp Pad Enabled[0m
+[0;33mW (23454) RELAY_CONTROL: Fan Enabled[0m
+[0;33mW (23454) TEMP_CONTROL: xp = 995, xd = 0.0, xi = 7509.0, dt = 1016, duty =998 : [0m
+[0;33mW (23460) RELAY_CONTROL: Fan Enabled[0m
+[0;33mW (23464) RELAY_CONTROL: Heating Enabled[0m
+[0;33mW (23969) RELAY_CONTROL: Temp Pad Enabled[0m
+[0;33mW (23969) RELAY_CONTROL: Fan Enabled[0m
+0.06,(27.50),-0.12[0;32mI (24319) DS18B20: Temperature: 27.44°C[0m
+[0;33mW (24469) RELAY_CONTROL: Temp Pad Enabled[0m
+[0;33mW (24469) RELAY_CONTROL: Fan Enabled[0m
+[0;33mW (24469) TEMP_CONTROL: xp = 996, xd = 0.0, xi = 8519.0, dt = 1015, duty =1000 : [0m
+[0;33mW (24475) RELAY_CONTROL: Fan Enabled[0m
+[0;33mW (24479) RELAY_CONTROL: Heating Enabled[0m
+[0;33mW (24984) RELAY_CONTROL: Temp Pad Enabled[0m
+[0;33mW (24984) RELAY_CONTROL: Fan Enabled[0m
+0.00,(27.44),-0.12[0;32mI (25375) DS18B20: Temperature: 27.44°C[0m
+[0;33mW (25484) RELAY_CONTROL: Temp Pad Enabled[0m
+[0;33mW (25484) RELAY_CONTROL: Fan Enabled[0m
+[0;33mW (25984) RELAY_CONTROL: Temp Pad Enabled[0m
+[0;33mW (25984) RELAY_CONTROL: Fan Enabled[0m
+0.00,(27.44),-0.12[0;32mI (26431) DS18B20: Temperature: 27.44°C[0m
+[0;33mW (26484) RELAY_CONTROL: Temp Pad Enabled[0m
+[0;33mW (26484) RELAY_CONTROL: Fan Enabled[0m
+[0;33mW (26984) RELAY_CONTROL: Temp Pad Enabled[0m
+[0;33mW (26984) RELAY_CONTROL: Fan Enabled[0m
+[0;32mI (27470) CAPTIVE_PORTAL: Received 29 bytes from 192.168.4.2:35065[0m
+[0;32mI (27471) CAPTIVE_PORTAL: HOSTNAME: example.org[0m
+[0;32mI (27471) CAPTIVE_PORTAL: Received DNS Query for: example.org[0m
+[0;32mI (27479) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (27484) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;33mW (27485) RELAY_CONTROL: Temp Pad Enabled[0m
+0.00,(27.44),-0.12[0;32mI (27492) CAPTIVE_PORTAL: Received 62 bytes from 192.168.4.2:50951[0m
+[0;32mI (27504) CAPTIVE_PORTAL: HOSTNAME: firefox-settings-attachments.cdn.mozilla.net[0m
+[0;32mI (27496) DS18B20: Temperature: 27.44°C[0m
+[0;33mW (27496) RELAY_CONTROL: Fan Enabled[0m
+[0;32mI (27512) CAPTIVE_PORTAL: Received DNS Query for: firefox-settings-attachments.cdn.mozilla.net[0m
+[0;32mI (27531) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (27537) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (27544) CAPTIVE_PORTAL: Received 62 bytes from 192.168.4.2:50951[0m
+[0;32mI (27551) CAPTIVE_PORTAL: HOSTNAME: firefox-settings-attachments.cdn.mozilla.net[0m
+[0;32mI (27559) CAPTIVE_PORTAL: Received DNS Query for: firefox-settings-attachments.cdn.mozilla.net[0m
+[0;32mI (27569) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (27574) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (27582) CAPTIVE_PORTAL: Received 43 bytes from 192.168.4.2:53620[0m
+[0;32mI (27589) CAPTIVE_PORTAL: HOSTNAME: push.services.mozilla.com[0m
+[0;32mI (27595) CAPTIVE_PORTAL: Received DNS Query for: push.services.mozilla.com[0m
+[0;32mI (27603) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (27609) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (27616) CAPTIVE_PORTAL: Received 43 bytes from 192.168.4.2:53620[0m
+[0;32mI (27623) CAPTIVE_PORTAL: HOSTNAME: push.services.mozilla.com[0m
+[0;32mI (27629) CAPTIVE_PORTAL: Received DNS Query for: push.services.mozilla.com[0m
+[0;32mI (27637) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (27643) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;33mW (28021) RELAY_CONTROL: Temp Pad Enabled[0m
+[0;33mW (28021) RELAY_CONTROL: Fan Enabled[0m
+[0;33mW (28521) RELAY_CONTROL: Temp Pad Enabled[0m
+[0;33mW (28521) RELAY_CONTROL: Fan Enabled[0m
+0.00,(27.44),-0.12[0;32mI (28573) DS18B20: Temperature: 27.44°C[0m
+[0;33mW (29021) RELAY_CONTROL: Temp Pad Enabled[0m
+[0;33mW (29021) RELAY_CONTROL: Fan Enabled[0m
+[0;33mW (29521) RELAY_CONTROL: Temp Pad Enabled[0m
+[0;33mW (29521) RELAY_CONTROL: Fan Enabled[0m
+0.06,(27.44),-0.19[0;32mI (29629) DS18B20: Temperature: 27.38°C[0m
+[0;33mW (30021) RELAY_CONTROL: Temp Pad Enabled[0m
+[0;33mW (30021) RELAY_CONTROL: Fan Enabled[0m
+[0;33mW (30021) TEMP_CONTROL: xp = 997, xd = 0.0, xi = 14053.0, dt = 5551, duty =1004 : [0m
+[0;33mW (30027) RELAY_CONTROL: Fan Enabled[0m
+[0;33mW (30031) RELAY_CONTROL: Heating Enabled[0m
+[0;33mW (30536) RELAY_CONTROL: Temp Pad Enabled[0m
+[0;33mW (30536) RELAY_CONTROL: Fan Enabled[0m
+0.00,(27.38),-0.19[0;32mI (30685) DS18B20: Temperature: 27.38°C[0m
+[0;33mW (31036) RELAY_CONTROL: Temp Pad Enabled[0m
+[0;33mW (31036) RELAY_CONTROL: Fan Enabled[0m
+[0;33mW (31536) RELAY_CONTROL: Temp Pad Enabled[0m
+[0;33mW (31536) RELAY_CONTROL: Fan Enabled[0m
+0.06,(27.38),-0.12[0;32mI (31741) DS18B20: Temperature: 27.44°C[0m
+[0;33mW (32036) RELAY_CONTROL: Temp Pad Enabled[0m
+[0;33mW (32036) RELAY_CONTROL: Fan Enabled[0m
+[0;33mW (32036) TEMP_CONTROL: xp = 996, xd = 0.0, xi = 16058.0, dt = 2014, duty =1004 : [0m
+[0;33mW (32042) RELAY_CONTROL: Fan Enabled[0m
+[0;33mW (32046) RELAY_CONTROL: Heating Enabled[0m
+[0;33mW (32551) RELAY_CONTROL: Temp Pad Enabled[0m
+[0;33mW (32551) RELAY_CONTROL: Fan Enabled[0m
+[0;32mI (32651) CAPTIVE_PORTAL: Received -1 bytes from 192.168.4.2:53620[0m
+[0;31mE (32651) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (32654) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (32659) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.06,(27.44),-0.19[0;32mI (32797) DS18B20: Temperature: 27.38°C[0m
+[0;33mW (33051) RELAY_CONTROL: Temp Pad Enabled[0m
+[0;33mW (33051) RELAY_CONTROL: Fan Enabled[0m
+[0;33mW (33051) TEMP_CONTROL: xp = 997, xd = 0.0, xi = 17069.0, dt = 1015, duty =1005 : [0m
+[0;33mW (33057) RELAY_CONTROL: Fan Enabled[0m
+[0;33mW (33061) RELAY_CONTROL: Heating Enabled[0m
+[0;32mI (33491) CAPTIVE_PORTAL: Received 47 bytes from 192.168.4.2:46659[0m
+[0;32mI (33493) CAPTIVE_PORTAL: HOSTNAME: img-getpocket.cdn.mozilla.net[0m
+[0;32mI (33495) CAPTIVE_PORTAL: Received DNS Query for: img-getpocket.cdn.mozilla.net[0m
+[0;32mI (33504) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (33509) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (33517) CAPTIVE_PORTAL: Received 47 bytes from 192.168.4.2:46659[0m
+[0;32mI (33523) CAPTIVE_PORTAL: HOSTNAME: img-getpocket.cdn.mozilla.net[0m
+[0;32mI (33530) CAPTIVE_PORTAL: Received DNS Query for: img-getpocket.cdn.mozilla.net[0m
+[0;32mI (33538) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (33544) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;33mW (33566) RELAY_CONTROL: Temp Pad Enabled[0m
+[0;33mW (33566) RELAY_CONTROL: Fan Enabled[0m
+0.00,(27.38),-0.19[0;32mI (33853) DS18B20: Temperature: 27.38°C[0m
+[0;33mW (34066) RELAY_CONTROL: Temp Pad Enabled[0m
+[0;33mW (34066) RELAY_CONTROL: Fan Enabled[0m
+[0;33mW (34566) RELAY_CONTROL: Temp Pad Enabled[0m
+[0;33mW (34566) RELAY_CONTROL: Fan Enabled[0m
+0.06,(27.38),-0.12[0;32mI (34909) DS18B20: Temperature: 27.44°C[0m
+[0;33mW (35066) RELAY_CONTROL: Temp Pad Enabled[0m
+[0;33mW (35066) RELAY_CONTROL: Fan Enabled[0m
+[0;33mW (35066) TEMP_CONTROL: xp = 996, xd = 0.0, xi = 19074.0, dt = 2014, duty =1005 : [0m
+[0;33mW (35072) RELAY_CONTROL: Fan Enabled[0m
+[0;33mW (35076) RELAY_CONTROL: Heating Enabled[0m
+[0;33mW (35581) RELAY_CONTROL: Temp Pad Enabled[0m
+[0;33mW (35581) RELAY_CONTROL: Fan Enabled[0m
+0.06,(27.44),-0.19[0;32mI (35965) DS18B20: Temperature: 27.38°C[0m
+[0;33mW (36081) RELAY_CONTROL: Temp Pad Enabled[0m
+[0;33mW (36081) RELAY_CONTROL: Fan Enabled[0m
+[0;33mW (36081) TEMP_CONTROL: xp = 997, xd = 0.0, xi = 20085.0, dt = 1015, duty =1007 : [0m
+[0;33mW (36087) RELAY_CONTROL: Fan Enabled[0m
+[0;33mW (36091) RELAY_CONTROL: Heating Enabled[0m
+[0;32mI (36474) CAPTIVE_PORTAL: Received 41 bytes from 192.168.4.2:49076[0m
+[0;32mI (36474) CAPTIVE_PORTAL: HOSTNAME: 1.0.18.172.in-addr.arpa[0m
+[0;32mI (36476) CAPTIVE_PORTAL: Received DNS Query for: 1.0.18.172.in-addr.arpa[0m
+[0;32mI (36484) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (36490) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;33mW (36596) RELAY_CONTROL: Temp Pad Enabled[0m
+[0;33mW (36596) RELAY_CONTROL: Fan Enabled[0m
+0.00,(27.38),-0.19[0;32mI (37021) DS18B20: Temperature: 27.38°C[0m
+[0;33mW (37096) RELAY_CONTROL: Temp Pad Enabled[0m
+[0;33mW (37096) RELAY_CONTROL: Fan Enabled[0m
+[0;33mW (37596) RELAY_CONTROL: Temp Pad Enabled[0m
+[0;33mW (37596) RELAY_CONTROL: Fan Enabled[0m
+0.00,(27.38),-0.19[0;32mI (38077) DS18B20: Temperature: 27.38°C[0m
+[0;33mW (38096) RELAY_CONTROL: Temp Pad Enabled[0m
+[0;33mW (38096) RELAY_CONTROL: Fan Enabled[0m
+[0;33mW (38596) RELAY_CONTROL: Temp Pad Enabled[0m
+[0;33mW (38596) RELAY_CONTROL: Fan Enabled[0m
+[0;33mW (39096) RELAY_CONTROL: Temp Pad Enabled[0m
+[0;33mW (39096) RELAY_CONTROL: Fan Enabled[0m
+0.00,(27.38),-0.19[0;32mI (39133) DS18B20: Temperature: 27.38°C[0m
+[0;33mW (39596) RELAY_CONTROL: Temp Pad Enabled[0m
+[0;33mW (39596) RELAY_CONTROL: Fan Enabled[0m
+[0;33mW (40096) RELAY_CONTROL: Temp Pad Enabled[0m
+[0;33mW (40096) RELAY_CONTROL: Fan Enabled[0m
+0.00,(27.38),-0.19[0;32mI (40189) DS18B20: Temperature: 27.38°C[0m
+[0;33mW (40596) RELAY_CONTROL: Temp Pad Enabled[0m
+[0;33mW (40596) RELAY_CONTROL: Fan Enabled[0m
+[0;33mW (41096) RELAY_CONTROL: Temp Pad Enabled[0m
+[0;33mW (41096) RELAY_CONTROL: Fan Enabled[0m
+0.00,(27.38),-0.19[0;32mI (41245) DS18B20: Temperature: 27.38°C[0m
+[0;32mI (41479) CAPTIVE_PORTAL: Received 48 bytes from 192.168.4.2:37914[0m
+[0;32mI (41480) CAPTIVE_PORTAL: HOSTNAME: incoming.telemetry.mozilla.org[0m
+[0;32mI (41482) CAPTIVE_PORTAL: Received DNS Query for: incoming.telemetry.mozilla.org[0m
+[0;32mI (41491) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (41496) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (41504) CAPTIVE_PORTAL: Received 48 bytes from 192.168.4.2:37914[0m
+[0;32mI (41511) CAPTIVE_PORTAL: HOSTNAME: incoming.telemetry.mozilla.org[0m
+[0;32mI (41518) CAPTIVE_PORTAL: Received DNS Query for: incoming.telemetry.mozilla.org[0m
+[0;32mI (41526) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (41532) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (41539) CAPTIVE_PORTAL: Received 33 bytes from 192.168.4.2:58596[0m
+[0;32mI (41546) CAPTIVE_PORTAL: HOSTNAME: www.youtube.com[0m
+[0;32mI (41551) CAPTIVE_PORTAL: Received DNS Query for: www.youtube.com[0m
+[0;32mI (41559) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (41564) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (41572) CAPTIVE_PORTAL: Received 33 bytes from 192.168.4.2:58596[0m
+[0;32mI (41579) CAPTIVE_PORTAL: HOSTNAME: www.youtube.com[0m
+[0;32mI (41584) CAPTIVE_PORTAL: Received DNS Query for: www.youtube.com[0m
+[0;32mI (41591) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (41597) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;33mW (41596) RELAY_CONTROL: Temp Pad Enabled[0m
+[0;32mI (41605) CAPTIVE_PORTAL: Received 43 bytes from 192.168.4.2:48762[0m
+[0;33mW (41609) RELAY_CONTROL: Fan Enabled[0m
+[0;32mI (41616) CAPTIVE_PORTAL: HOSTNAME: push.services.mozilla.com[0m
+[0;32mI (41627) CAPTIVE_PORTAL: Received DNS Query for: push.services.mozilla.com[0m
+[0;32mI (41635) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (41640) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (41648) CAPTIVE_PORTAL: Received 43 bytes from 192.168.4.2:48762[0m
+[0;32mI (41654) CAPTIVE_PORTAL: HOSTNAME: push.services.mozilla.com[0m
+[0;32mI (41661) CAPTIVE_PORTAL: Received DNS Query for: push.services.mozilla.com[0m
+[0;32mI (41669) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (41675) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (41682) CAPTIVE_PORTAL: Received 34 bytes from 192.168.4.2:53330[0m
+[0;32mI (41689) CAPTIVE_PORTAL: HOSTNAME: web.whatsapp.com[0m
+[0;32mI (41694) CAPTIVE_PORTAL: Received DNS Query for: web.whatsapp.com[0m
+[0;32mI (41702) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (41707) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;33mW (42120) RELAY_CONTROL: Temp Pad Enabled[0m
+[0;33mW (42120) RELAY_CONTROL: Fan Enabled[0m
+0.00,(27.38),-0.19[0;32mI (42301) DS18B20: Temperature: 27.38°C[0m
+[0;33mW (42620) RELAY_CONTROL: Temp Pad Enabled[0m
+[0;33mW (42620) RELAY_CONTROL: Fan Enabled[0m
+[0;33mW (43120) RELAY_CONTROL: Temp Pad Enabled[0m
+[0;33mW (43120) RELAY_CONTROL: Fan Enabled[0m
+0.00,(27.38),-0.19[0;32mI (43357) DS18B20: Temperature: 27.38°C[0m
+[0;33mW (43620) RELAY_CONTROL: Temp Pad Enabled[0m
+[0;33mW (43620) RELAY_CONTROL: Fan Enabled[0m
+[0;33mW (44120) RELAY_CONTROL: Temp Pad Enabled[0m
+[0;33mW (44120) RELAY_CONTROL: Fan Enabled[0m
+0.06,(27.38),-0.25[0;32mI (44413) DS18B20: Temperature: 27.31°C[0m
+{"currentTemp": 27.3, "targetTemp": -127.0, "switchState": true}[0;33mW (44414) WEBSOCKET: Number of Clients: 2, Message:{"currentTemp": 27.3, "targetTemp": -127.0, "switchState": true},Length:64[0m
+[0;33mW (44427) WEBSOCKET: Data sent to Client: 59, Message:{"currentTemp": 27.3, "targetTemp": -127.0, "switchState": true}[0m
+[0;33mW (44437) WEBSOCKET: Data sent to Client: 59, Message:{"currentTemp": 27.3, "targetTemp": -127.0, "switchState": true}[0m
+[0;32mI (44449) DS18B20: Data Updated with Temperature: 27.31°C[0m
+[0;33mW (44455) httpd_uri: httpd_uri: URI '/canonical.html' not found[0m
+[0;33mW (44461) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;33mW (44484) httpd_uri: httpd_uri: URI '/canonical.html' not found[0m
+[0;33mW (44485) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;33mW (44504) httpd_uri: httpd_uri: URI '/canonical.html' not found[0m
+[0;33mW (44505) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;33mW (44551) httpd_uri: httpd_uri: URI '/canonical.html' not found[0m
+[0;33mW (44552) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;33mW (44570) httpd_uri: httpd_uri: URI '/canonical.html' not found[0m
+[0;33mW (44571) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;33mW (44590) httpd_uri: httpd_uri: URI '/canonical.html' not found[0m
+[0;33mW (44591) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;33mW (44620) RELAY_CONTROL: Temp Pad Enabled[0m
+[0;33mW (44620) RELAY_CONTROL: Fan Enabled[0m
+[0;33mW (44620) TEMP_CONTROL: xp = 998, xd = 0.0, xi = 28606.0, dt = 8539, duty =1012 : [0m
+[0;33mW (44626) RELAY_CONTROL: Fan Enabled[0m
+[0;33mW (44630) RELAY_CONTROL: Heating Enabled[0m
+[0;33mW (45135) RELAY_CONTROL: Temp Pad Enabled[0m
+[0;33mW (45135) RELAY_CONTROL: Fan Enabled[0m
+0.00,(27.31),0.00[0;32mI (45512) DS18B20: Temperature: 27.31°C[0m
+[0;33mW (45635) RELAY_CONTROL: Temp Pad Enabled[0m
+[0;33mW (45635) RELAY_CONTROL: Fan Enabled[0m
+[0;33mW (46135) RELAY_CONTROL: Temp Pad Enabled[0m
+[0;33mW (46135) RELAY_CONTROL: Fan Enabled[0m
+0.06,(27.31),0.06[0;32mI (46569) DS18B20: Temperature: 27.38°C[0m
+[0;33mW (46635) RELAY_CONTROL: Temp Pad Enabled[0m
+[0;33mW (46635) RELAY_CONTROL: Fan Enabled[0m
+[0;33mW (46635) TEMP_CONTROL: xp = 997, xd = 0.0, xi = 30613.0, dt = 2014, duty =1012 : [0m
+[0;33mW (46641) RELAY_CONTROL: Fan Enabled[0m
+[0;33mW (46645) RELAY_CONTROL: Heating Enabled[0m
+[0;32mI (46715) CAPTIVE_PORTAL: Received -1 bytes from 192.168.4.2:53330[0m
+[0;31mE (46715) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (46718) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (46723) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;33mW (47150) RELAY_CONTROL: Temp Pad Enabled[0m
+[0;33mW (47150) RELAY_CONTROL: Fan Enabled[0m
+[0;32mI (47505) CAPTIVE_PORTAL: Received 47 bytes from 192.168.4.2:43343[0m
+[0;32mI (47505) CAPTIVE_PORTAL: HOSTNAME: img-getpocket.cdn.mozilla.net[0m
+[0;32mI (47508) CAPTIVE_PORTAL: Received DNS Query for: img-getpocket.cdn.mozilla.net[0m
+[0;32mI (47516) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (47522) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (47530) CAPTIVE_PORTAL: Received 47 bytes from 192.168.4.2:43343[0m
+[0;32mI (47536) CAPTIVE_PORTAL: HOSTNAME: img-getpocket.cdn.mozilla.net[0m
+[0;32mI (47543) CAPTIVE_PORTAL: Received DNS Query for: img-getpocket.cdn.mozilla.net[0m
+[0;32mI (47551) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (47557) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.06,(27.38),0.00[0;32mI (47625) DS18B20: Temperature: 27.31°C[0m
+[0;33mW (47650) RELAY_CONTROL: Temp Pad Enabled[0m
+[0;33mW (47650) RELAY_CONTROL: Fan Enabled[0m
+[0;33mW (47650) TEMP_CONTROL: xp = 998, xd = 0.0, xi = 31625.0, dt = 1015, duty =1013 : [0m
+[0;33mW (47656) RELAY_CONTROL: Fan Enabled[0m
+[0;33mW (47660) RELAY_CONTROL: Heating Enabled[0m
+[0;33mW (48165) RELAY_CONTROL: Temp Pad Enabled[0m
+[0;33mW (48165) RELAY_CONTROL: Fan Enabled[0m
+[0;33mW (48454) WEBSOCKET: Received data: {"currentTemp":"27.3°C","targetTemp":"97.5°C","switchState":false}[0m
+{"currentTemp":"27.3°C","targetTemp":"97.5°C","switchState":false}[0;33mW (48455) WEBSOCKET: Current Temperature: 27.3[0m
+[0;33mW (48465) WEBSOCKET: Current Temperature: 97.5[0m
+[0;33mW (48470) WEBSOCKET: Switch State: false[0m
+{"currentTemp": 27.3, "targetTemp": 97.5, "switchState": false}[0;33mW (48475) WEBSOCKET: Number of Clients: 2, Message:{"currentTemp": 27.3, "targetTemp": 97.5, "switchState": false},Length:63[0m
+[0;33mW (48494) WEBSOCKET: Data sent to Client: 59, Message:{"currentTemp": 27.3, "targetTemp": 97.5, "switchState": false}[0m
+[0;33mW (48504) WEBSOCKET: Data sent to Client: 59, Message:{"currentTemp": 27.3, "targetTemp": 97.5, "switchState": false}[0m
+[0;33mW (48665) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (48665) RELAY_CONTROL: Fan Disabled[0m
+0.00,(27.31),0.00[0;32mI (48681) DS18B20: Temperature: 27.31°C[0m
+0.00,(27.31),0.00[0;32mI (49738) DS18B20: Temperature: 27.31°C[0m
+[0;32mI (50487) CAPTIVE_PORTAL: Received 41 bytes from 192.168.4.2:60702[0m
+[0;32mI (50488) CAPTIVE_PORTAL: HOSTNAME: 1.0.19.172.in-addr.arpa[0m
+[0;32mI (50490) CAPTIVE_PORTAL: Received DNS Query for: 1.0.19.172.in-addr.arpa[0m
+[0;32mI (50498) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (50503) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(27.31),0.00[0;32mI (50794) DS18B20: Temperature: 27.31°C[0m
+[0;33mW (51162) WEBSOCKET: Page Hosted![0m
+[0;33mW (51165) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (51166) RELAY_CONTROL: Fan Disabled[0m
+[0;31mE (51172) WEBSOCKET: New WebSocket client connected: FD=59[0m
+0.00,(27.31),0.00[0;32mI (51854) DS18B20: Temperature: 27.31°C[0m
+[0;32mI (52268) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:44872[0m
+[0;32mI (52269) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+[0;32mI (52270) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+[0;32mI (52277) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (52284) CAPTIVE_PORTAL: Query first bytes: [0m
+30 9f 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (52294) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:44872[0m
+[0;32mI (52300) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (52306) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (52313) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:44872[0m
+[0;32mI (52320) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+[0;32mI (52326) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+[0;32mI (52333) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (52340) CAPTIVE_PORTAL: Query first bytes: [0m
+e7 98 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (52349) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:44872[0m
+[0;32mI (52356) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (52361) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (52369) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:60388[0m
+[0;32mI (52376) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+[0;32mI (52381) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+[0;32mI (52388) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (52395) CAPTIVE_PORTAL: Query first bytes: [0m
+33 62 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (52404) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:60388[0m
+[0;32mI (52412) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (52417) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (52425) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:60388[0m
+[0;32mI (52432) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+[0;32mI (52437) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+[0;32mI (52444) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (52451) CAPTIVE_PORTAL: Query first bytes: [0m
+b8 78 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (52460) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:60388[0m
+[0;32mI (52468) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (52473) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.38,(27.31),0.38[0;32mI (52912) DS18B20: Temperature: 27.69°C[0m
+{"currentTemp": 27.7, "targetTemp": -127.0, "switchState": false}[0;33mW (52913) WEBSOCKET: Number of Clients: 3, Message:{"currentTemp": 27.7, "targetTemp": -127.0, "switchState": false},Length:65[0m
+[0;33mW (52927) WEBSOCKET: Data sent to Client: 59, Message:{"currentTemp": 27.7, "targetTemp": -127.0, "switchState": false}[0m
+[0;33mW (52937) WEBSOCKET: Data sent to Client: 59, Message:{"currentTemp": 27.7, "targetTemp": -127.0, "switchState": false}[0m
+[0;33mW (52949) WEBSOCKET: Data sent to Client: 59, Message:{"currentTemp": 27.7, "targetTemp": -127.0, "switchState": false}[0m
+[0;32mI (52959) DS18B20: Data Updated with Temperature: 27.69°C[0m
+[0;33mW (53666) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (53666) RELAY_CONTROL: Fan Disabled[0m
+0.19,(27.69),-0.19[0;32mI (54021) DS18B20: Temperature: 27.50°C[0m
+0.00,(27.50),-0.19[0;32mI (55077) DS18B20: Temperature: 27.50°C[0m
+[0;32mI (55546) CAPTIVE_PORTAL: Received 34 bytes from 192.168.4.2:53330[0m
+[0;32mI (55547) CAPTIVE_PORTAL: HOSTNAME: web.whatsapp.com[0m
+[0;32mI (55548) CAPTIVE_PORTAL: Received DNS Query for: web.whatsapp.com[0m
+[0;32mI (55555) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (55561) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (55568) CAPTIVE_PORTAL: Received 34 bytes from 192.168.4.2:53330[0m
+[0;32mI (55575) CAPTIVE_PORTAL: HOSTNAME: web.whatsapp.com[0m
+[0;32mI (55581) CAPTIVE_PORTAL: Received DNS Query for: web.whatsapp.com[0m
+[0;32mI (55588) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (55593) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (55601) CAPTIVE_PORTAL: Received 33 bytes from 192.168.4.2:58596[0m
+[0;32mI (55608) CAPTIVE_PORTAL: HOSTNAME: www.youtube.com[0m
+[0;32mI (55613) CAPTIVE_PORTAL: Received DNS Query for: www.youtube.com[0m
+[0;32mI (55620) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (55626) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (55634) CAPTIVE_PORTAL: Received 33 bytes from 192.168.4.2:58596[0m
+[0;32mI (55640) CAPTIVE_PORTAL: HOSTNAME: www.youtube.com[0m
+[0;32mI (55646) CAPTIVE_PORTAL: Received DNS Query for: www.youtube.com[0m
+[0;32mI (55653) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (55659) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (55666) CAPTIVE_PORTAL: Received 43 bytes from 192.168.4.2:48762[0m
+[0;32mI (55673) CAPTIVE_PORTAL: HOSTNAME: push.services.mozilla.com[0m
+[0;32mI (55679) CAPTIVE_PORTAL: Received DNS Query for: push.services.mozilla.com[0m
+[0;32mI (55687) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (55693) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (55701) CAPTIVE_PORTAL: Received 43 bytes from 192.168.4.2:48762[0m
+[0;32mI (55707) CAPTIVE_PORTAL: HOSTNAME: push.services.mozilla.com[0m
+[0;32mI (55714) CAPTIVE_PORTAL: Received DNS Query for: push.services.mozilla.com[0m
+[0;32mI (55722) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (55727) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (55735) CAPTIVE_PORTAL: Received 62 bytes from 192.168.4.2:49147[0m
+[0;32mI (55742) CAPTIVE_PORTAL: HOSTNAME: firefox-settings-attachments.cdn.mozilla.net[0m
+[0;32mI (55750) CAPTIVE_PORTAL: Received DNS Query for: firefox-settings-attachments.cdn.mozilla.net[0m
+[0;32mI (55760) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (55765) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.06,(27.50),-0.25[0;32mI (56133) DS18B20: Temperature: 27.44°C[0m
+{"currentTemp": 27.4, "targetTemp": -127.0, "switchState": false}[0;33mW (56134) WEBSOCKET: Number of Clients: 3, Message:{"currentTemp": 27.4, "targetTemp": -127.0, "switchState": false},Length:65[0m
+[0;33mW (56147) WEBSOCKET: Data sent to Client: 59, Message:{"currentTemp": 27.4, "targetTemp": -127.0, "switchState": false}[0m
+[0;33mW (56158) WEBSOCKET: Data sent to Client: 59, Message:{"currentTemp": 27.4, "targetTemp": -127.0, "switchState": false}[0m
+[0;33mW (56166) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (56170) WEBSOCKET: Data sent to Client: 59, Message:{"currentTemp": 27.4, "targetTemp": -127.0, "switchState": false}[0m
+[0;33mW (56174) RELAY_CONTROL: Fan Disabled[0m
+[0;32mI (56185) DS18B20: Data Updated with Temperature: 27.44°C[0m
+0.00,(27.44),0.00[0;32mI (57251) DS18B20: Temperature: 27.44°C[0m
+27.44,(27.44),-27.44[0;32mI (58307) DS18B20: Temperature: 27.44°C[0m
+[0;33mW (58689) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (58689) RELAY_CONTROL: Fan Disabled[0m
+27.44,(27.44),-27.44[0;32mI (59363) DS18B20: Temperature: 27.44°C[0m
+27.44,(27.44),-27.44[0;32mI (60419) DS18B20: Temperature: 27.44°C[0m
+[0;32mI (60773) CAPTIVE_PORTAL: Received -1 bytes from 192.168.4.2:49147[0m
+[0;31mE (60773) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (60776) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (60781) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;33mW (61189) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (61189) RELAY_CONTROL: Fan Disabled[0m
+27.44,(27.44),-27.44[0;32mI (61475) DS18B20: Temperature: 27.44°C[0m
+[0;32mI (61502) CAPTIVE_PORTAL: Received 47 bytes from 192.168.4.2:43343[0m
+[0;32mI (61503) CAPTIVE_PORTAL: HOSTNAME: img-getpocket.cdn.mozilla.net[0m
+[0;32mI (61505) CAPTIVE_PORTAL: Received DNS Query for: img-getpocket.cdn.mozilla.net[0m
+[0;32mI (61514) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (61519) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (61527) CAPTIVE_PORTAL: Received 47 bytes from 192.168.4.2:43343[0m
+[0;32mI (61534) CAPTIVE_PORTAL: HOSTNAME: img-getpocket.cdn.mozilla.net[0m
+[0;32mI (61540) CAPTIVE_PORTAL: Received DNS Query for: img-getpocket.cdn.mozilla.net[0m
+[0;32mI (61549) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (61554) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+27.44,(27.44),-27.44[0;32mI (62531) DS18B20: Temperature: 27.44°C[0m
+0.12,(27.44),-0.12[0;32mI (63587) DS18B20: Temperature: 27.31°C[0m
+[0;33mW (63689) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (63689) RELAY_CONTROL: Fan Disabled[0m
+[0;32mI (64504) CAPTIVE_PORTAL: Received 41 bytes from 192.168.4.2:60702[0m
+[0;32mI (64505) CAPTIVE_PORTAL: HOSTNAME: 1.0.19.172.in-addr.arpa[0m
+[0;32mI (64507) CAPTIVE_PORTAL: Received DNS Query for: 1.0.19.172.in-addr.arpa[0m
+[0;32mI (64515) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (64520) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+27.31,(27.31),-27.44[0;32mI (64643) DS18B20: Temperature: 27.31°C[0m
+27.31,(27.31),-27.31[0;32mI (65699) DS18B20: Temperature: 27.31°C[0m
+[0;33mW (66189) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (66189) RELAY_CONTROL: Fan Disabled[0m
+27.31,(27.31),-27.31[0;32mI (66755) DS18B20: Temperature: 27.31°C[0m
+27.31,(27.31),-27.31[0;32mI (67811) DS18B20: Temperature: 27.31°C[0m
+[0;33mW (68689) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (68689) RELAY_CONTROL: Fan Disabled[0m
+27.31,(27.31),-27.31[0;32mI (68867) DS18B20: Temperature: 27.31°C[0m
+[0;32mI (69512) CAPTIVE_PORTAL: Received 31 bytes from 192.168.4.2:46860[0m
+[0;32mI (69513) CAPTIVE_PORTAL: HOSTNAME: www.vogue.com[0m
+[0;32mI (69514) CAPTIVE_PORTAL: Received DNS Query for: www.vogue.com[0m
+[0;32mI (69521) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (69526) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (69534) CAPTIVE_PORTAL: Received 31 bytes from 192.168.4.2:46860[0m
+[0;32mI (69540) CAPTIVE_PORTAL: HOSTNAME: www.vogue.com[0m
+[0;32mI (69546) CAPTIVE_PORTAL: Received DNS Query for: www.vogue.com[0m
+[0;32mI (69553) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (69558) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (69566) CAPTIVE_PORTAL: Received 41 bytes from 192.168.4.2:59326[0m
+[0;32mI (69573) CAPTIVE_PORTAL: HOSTNAME: www.businessinsider.com[0m
+[0;32mI (69579) CAPTIVE_PORTAL: Received DNS Query for: www.businessinsider.com[0m
+[0;32mI (69587) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (69592) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (69600) CAPTIVE_PORTAL: Received 41 bytes from 192.168.4.2:59326[0m
+[0;32mI (69607) CAPTIVE_PORTAL: HOSTNAME: www.businessinsider.com[0m
+[0;32mI (69613) CAPTIVE_PORTAL: Received DNS Query for: www.businessinsider.com[0m
+[0;32mI (69621) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (69627) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (69634) CAPTIVE_PORTAL: Received 33 bytes from 192.168.4.2:56997[0m
+[0;32mI (69641) CAPTIVE_PORTAL: HOSTNAME: www.mozilla.org[0m
+[0;32mI (69646) CAPTIVE_PORTAL: Received DNS Query for: www.mozilla.org[0m
+[0;32mI (69654) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (69659) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (69667) CAPTIVE_PORTAL: Received 33 bytes from 192.168.4.2:56997[0m
+[0;32mI (69673) CAPTIVE_PORTAL: HOSTNAME: www.mozilla.org[0m
+[0;32mI (69679) CAPTIVE_PORTAL: Received DNS Query for: www.mozilla.org[0m
+[0;32mI (69686) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (69692) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (69699) CAPTIVE_PORTAL: Received 43 bytes from 192.168.4.2:34808[0m
+[0;32mI (69706) CAPTIVE_PORTAL: HOSTNAME: push.services.mozilla.com[0m
+[0;32mI (69713) CAPTIVE_PORTAL: Received DNS Query for: push.services.mozilla.com[0m
+[0;32mI (69720) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (69726) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (69734) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:49868[0m
+[0;32mI (69740) CAPTIVE_PORTAL: HOSTNAME: moodle.iitb.ac.in[0m
+[0;32mI (69746) CAPTIVE_PORTAL: Received DNS Query for: moodle.iitb.ac.in[0m
+[0;32mI (69753) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (69759) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (69767) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:49868[0m
+[0;32mI (69773) CAPTIVE_PORTAL: HOSTNAME: moodle.iitb.ac.in[0m
+[0;32mI (69779) CAPTIVE_PORTAL: Received DNS Query for: moodle.iitb.ac.in[0m
+[0;32mI (69786) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (69792) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+27.31,(27.31),-27.31[0;32mI (69923) DS18B20: Temperature: 27.31°C[0m
+27.31,(27.31),-27.31[0;32mI (70979) DS18B20: Temperature: 27.31°C[0m
+[0;33mW (71189) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (71189) RELAY_CONTROL: Fan Disabled[0m
+27.31,(27.31),-27.31[0;32mI (72035) DS18B20: Temperature: 27.31°C[0m
+27.31,(27.31),-27.31[0;32mI (73091) DS18B20: Temperature: 27.31°C[0m
+[0;33mW (73689) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (73689) RELAY_CONTROL: Fan Disabled[0m
+27.31,(27.31),-27.31[0;32mI (74147) DS18B20: Temperature: 27.31°C[0m
+[0;32mI (74800) CAPTIVE_PORTAL: Received -1 bytes from 192.168.4.2:49868[0m
+[0;31mE (74800) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (74803) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (74809) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+27.31,(27.31),-27.31[0;32mI (75203) DS18B20: Temperature: 27.31°C[0m
+[0;32mI (75538) CAPTIVE_PORTAL: Received 38 bytes from 192.168.4.2:39896[0m
+[0;32mI (75539) CAPTIVE_PORTAL: HOSTNAME: www.timesnownews.com[0m
+[0;32mI (75540) CAPTIVE_PORTAL: Received DNS Query for: www.timesnownews.com[0m
+[0;32mI (75548) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (75553) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (75561) CAPTIVE_PORTAL: Received 38 bytes from 192.168.4.2:39896[0m
+[0;32mI (75568) CAPTIVE_PORTAL: HOSTNAME: www.timesnownews.com[0m
+[0;32mI (75574) CAPTIVE_PORTAL: Received DNS Query for: www.timesnownews.com[0m
+[0;32mI (75581) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (75587) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (75595) CAPTIVE_PORTAL: Received 47 bytes from 192.168.4.2:53240[0m
+[0;32mI (75601) CAPTIVE_PORTAL: HOSTNAME: img-getpocket.cdn.mozilla.net[0m
+[0;32mI (75608) CAPTIVE_PORTAL: Received DNS Query for: img-getpocket.cdn.mozilla.net[0m
+[0;32mI (75616) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (75622) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (75630) CAPTIVE_PORTAL: Received 47 bytes from 192.168.4.2:53240[0m
+[0;32mI (75636) CAPTIVE_PORTAL: HOSTNAME: img-getpocket.cdn.mozilla.net[0m
+[0;32mI (75643) CAPTIVE_PORTAL: Received DNS Query for: img-getpocket.cdn.mozilla.net[0m
+[0;32mI (75651) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (75657) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;33mW (76189) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (76189) RELAY_CONTROL: Fan Disabled[0m
+27.31,(27.31),-27.31[0;32mI (76259) DS18B20: Temperature: 27.31°C[0m
+27.31,(27.31),-27.31[0;32mI (77315) DS18B20: Temperature: 27.31°C[0m
+27.31,(27.31),-27.31[0;32mI (78371) DS18B20: Temperature: 27.31°C[0m
+[0;32mI (78535) CAPTIVE_PORTAL: Received 41 bytes from 192.168.4.2:59846[0m
+[0;32mI (78536) CAPTIVE_PORTAL: HOSTNAME: 1.0.17.172.in-addr.arpa[0m
+[0;32mI (78538) CAPTIVE_PORTAL: Received DNS Query for: 1.0.17.172.in-addr.arpa[0m
+[0;32mI (78546) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (78551) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;33mW (78689) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (78689) RELAY_CONTROL: Fan Disabled[0m
+27.31,(27.31),-27.31[0;32mI (79427) DS18B20: Temperature: 27.31°C[0m
+27.31,(27.31),-27.31[0;32mI (80483) DS18B20: Temperature: 27.31°C[0m
+[0;33mW (81189) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (81189) RELAY_CONTROL: Fan Disabled[0m
+27.31,(27.31),-27.31[0;32mI (81539) DS18B20: Temperature: 27.31°C[0m
+27.31,(27.31),-27.31[0;32mI (82595) DS18B20: Temperature: 27.31°C[0m
+[0;32mI (83517) CAPTIVE_PORTAL: Received 33 bytes from 192.168.4.2:56997[0m
+[0;32mI (83517) CAPTIVE_PORTAL: HOSTNAME: www.mozilla.org[0m
+[0;32mI (83518) CAPTIVE_PORTAL: Received DNS Query for: www.mozilla.org[0m
+[0;32mI (83526) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (83533) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (83539) CAPTIVE_PORTAL: Received 33 bytes from 192.168.4.2:56997[0m
+[0;32mI (83546) CAPTIVE_PORTAL: HOSTNAME: www.mozilla.org[0m
+[0;32mI (83551) CAPTIVE_PORTAL: Received DNS Query for: www.mozilla.org[0m
+[0;32mI (83558) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (83564) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (83572) CAPTIVE_PORTAL: Received 43 bytes from 192.168.4.2:34808[0m
+[0;32mI (83578) CAPTIVE_PORTAL: HOSTNAME: push.services.mozilla.com[0m
+[0;32mI (83585) CAPTIVE_PORTAL: Received DNS Query for: push.services.mozilla.com[0m
+[0;32mI (83593) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (83598) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (83606) CAPTIVE_PORTAL: Received 43 bytes from 192.168.4.2:34808[0m
+[0;32mI (83613) CAPTIVE_PORTAL: HOSTNAME: push.services.mozilla.com[0m
+[0;32mI (83619) CAPTIVE_PORTAL: Received DNS Query for: push.services.mozilla.com[0m
+[0;32mI (83627) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (83633) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (83640) CAPTIVE_PORTAL: Received 29 bytes from 192.168.4.2:52156[0m
+[0;32mI (83647) CAPTIVE_PORTAL: HOSTNAME: chatgpt.com[0m
+27.31,(27.31),-27.31[0;32mI (83652) CAPTIVE_PORTAL: Received DNS Query for: chatgpt.com[0m
+[0;32mI (83653) DS18B20: Temperature: 27.31°C[0m
+[0;32mI (83661) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (83671) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (83679) CAPTIVE_PORTAL: Received 29 bytes from 192.168.4.2:52156[0m
+[0;32mI (83685) CAPTIVE_PORTAL: HOSTNAME: chatgpt.com[0m
+[0;32mI (83690) CAPTIVE_PORTAL: Received DNS Query for: chatgpt.com[0m
+[0;33mW (83689) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;32mI (83698) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;33mW (83702) RELAY_CONTROL: Fan Disabled[0m
+[0;32mI (83708) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (83720) CAPTIVE_PORTAL: Received 34 bytes from 192.168.4.2:45231[0m
+[0;32mI (83726) CAPTIVE_PORTAL: HOSTNAME: web.whatsapp.com[0m
+[0;32mI (83732) CAPTIVE_PORTAL: Received DNS Query for: web.whatsapp.com[0m
+[0;32mI (83739) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (83745) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+27.31,(27.31),-27.31[0;32mI (84721) DS18B20: Temperature: 27.31°C[0m
+27.31,(27.31),-27.31[0;32mI (85777) DS18B20: Temperature: 27.31°C[0m
+[0;33mW (86212) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (86212) RELAY_CONTROL: Fan Disabled[0m
+27.31,(27.31),-27.31[0;32mI (86833) DS18B20: Temperature: 27.31°C[0m
+27.31,(27.31),-27.31[0;32mI (87889) DS18B20: Temperature: 27.31°C[0m
+[0;33mW (88712) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (88712) RELAY_CONTROL: Fan Disabled[0m
+[0;32mI (88752) CAPTIVE_PORTAL: Received -1 bytes from 192.168.4.2:45231[0m
+[0;31mE (88752) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (88755) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (88760) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+27.31,(27.31),-27.31[0;32mI (88945) DS18B20: Temperature: 27.31°C[0m
+[0;32mI (89541) CAPTIVE_PORTAL: Received 38 bytes from 192.168.4.2:39896[0m
+[0;32mI (89541) CAPTIVE_PORTAL: HOSTNAME: www.timesnownews.com[0m
+[0;32mI (89543) CAPTIVE_PORTAL: Received DNS Query for: www.timesnownews.com[0m
+[0;32mI (89551) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (89556) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (89564) CAPTIVE_PORTAL: Received 38 bytes from 192.168.4.2:39896[0m
+[0;32mI (89570) CAPTIVE_PORTAL: HOSTNAME: www.timesnownews.com[0m
+[0;32mI (89576) CAPTIVE_PORTAL: Received DNS Query for: www.timesnownews.com[0m
+[0;32mI (89584) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (89590) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (89597) CAPTIVE_PORTAL: Received 47 bytes from 192.168.4.2:53240[0m
+[0;32mI (89604) CAPTIVE_PORTAL: HOSTNAME: img-getpocket.cdn.mozilla.net[0m
+[0;32mI (89611) CAPTIVE_PORTAL: Received DNS Query for: img-getpocket.cdn.mozilla.net[0m
+[0;32mI (89619) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (89625) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (89632) CAPTIVE_PORTAL: Received 47 bytes from 192.168.4.2:53240[0m
+[0;32mI (89639) CAPTIVE_PORTAL: HOSTNAME: img-getpocket.cdn.mozilla.net[0m
+[0;32mI (89646) CAPTIVE_PORTAL: Received DNS Query for: img-getpocket.cdn.mozilla.net[0m
+[0;32mI (89654) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (89660) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+27.31,(27.31),-27.31[0;32mI (90001) DS18B20: Temperature: 27.31°C[0m
+[0;32mI (90649) CAPTIVE_PORTAL: Received 33 bytes from 192.168.4.2:36168[0m
+[0;32mI (90650) CAPTIVE_PORTAL: HOSTNAME: www.youtube.com[0m
+[0;32mI (90651) CAPTIVE_PORTAL: Received DNS Query for: www.youtube.com[0m
+[0;32mI (90658) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (90664) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (90671) CAPTIVE_PORTAL: Received 33 bytes from 192.168.4.2:36168[0m
+[0;32mI (90678) CAPTIVE_PORTAL: HOSTNAME: www.youtube.com[0m
+[0;32mI (90684) CAPTIVE_PORTAL: Received DNS Query for: www.youtube.com[0m
+[0;32mI (90691) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (90696) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+27.31,(27.31),-27.31[0;32mI (91057) DS18B20: Temperature: 27.31°C[0m
+[0;33mW (91212) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (91212) RELAY_CONTROL: Fan Disabled[0m
+27.31,(27.31),-27.31[0;32mI (92113) DS18B20: Temperature: 27.31°C[0m
+[0;32mI (92548) CAPTIVE_PORTAL: Received 41 bytes from 192.168.4.2:59846[0m
+[0;32mI (92549) CAPTIVE_PORTAL: HOSTNAME: 1.0.17.172.in-addr.arpa[0m
+[0;32mI (92551) CAPTIVE_PORTAL: Received DNS Query for: 1.0.17.172.in-addr.arpa[0m
+[0;32mI (92559) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (92564) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+27.31,(27.31),-27.31[0;32mI (93169) DS18B20: Temperature: 27.31°C[0m
+[0;33mW (93712) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (93712) RELAY_CONTROL: Fan Disabled[0m
+27.31,(27.31),-27.31[0;32mI (94225) DS18B20: Temperature: 27.31°C[0m
+27.31,(27.31),-27.31[0;32mI (95281) DS18B20: Temperature: 27.31°C[0m
+[0;33mW (96212) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (96212) RELAY_CONTROL: Fan Disabled[0m
+27.31,(27.31),-27.31[0;32mI (96337) DS18B20: Temperature: 27.31°C[0m
+27.31,(27.31),-27.31[0;32mI (97393) DS18B20: Temperature: 27.31°C[0m
+[0;32mI (97530) CAPTIVE_PORTAL: Received 38 bytes from 192.168.4.2:39487[0m
+[0;32mI (97531) CAPTIVE_PORTAL: HOSTNAME: www.timesnownews.com[0m
+[0;32mI (97532) CAPTIVE_PORTAL: Received DNS Query for: www.timesnownews.com[0m
+[0;32mI (97540) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (97545) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (97553) CAPTIVE_PORTAL: Received 37 bytes from 192.168.4.2:52043[0m
+[0;32mI (97560) CAPTIVE_PORTAL: HOSTNAME: www.indiatvnews.com[0m
+[0;32mI (97566) CAPTIVE_PORTAL: Received DNS Query for: www.indiatvnews.com[0m
+[0;32mI (97573) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (97579) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (97586) CAPTIVE_PORTAL: Received 37 bytes from 192.168.4.2:52043[0m
+[0;32mI (97593) CAPTIVE_PORTAL: HOSTNAME: www.indiatvnews.com[0m
+[0;32mI (97599) CAPTIVE_PORTAL: Received DNS Query for: www.indiatvnews.com[0m
+[0;32mI (97606) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (97612) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (97620) CAPTIVE_PORTAL: Received 37 bytes from 192.168.4.2:34163[0m
+[0;32mI (97627) CAPTIVE_PORTAL: HOSTNAME: www.indiatvnews.com[0m
+[0;32mI (97632) CAPTIVE_PORTAL: Received DNS Query for: www.indiatvnews.com[0m
+[0;32mI (97640) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (97645) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (97653) CAPTIVE_PORTAL: Received 36 bytes from 192.168.4.2:43873[0m
+[0;32mI (97660) CAPTIVE_PORTAL: HOSTNAME: www.bonappetit.com[0m
+[0;32mI (97666) CAPTIVE_PORTAL: Received DNS Query for: www.bonappetit.com[0m
+[0;32mI (97673) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (97679) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (97686) CAPTIVE_PORTAL: Received 44 bytes from 192.168.4.2:57290[0m
+[0;32mI (97693) CAPTIVE_PORTAL: HOSTNAME: www.scientificamerican.com[0m
+[0;32mI (97699) CAPTIVE_PORTAL: Received DNS Query for: www.scientificamerican.com[0m
+[0;32mI (97708) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (97713) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (97721) CAPTIVE_PORTAL: Received 29 bytes from 192.168.4.2:53535[0m
+[0;32mI (97727) CAPTIVE_PORTAL: HOSTNAME: www.bbc.com[0m
+[0;32mI (97733) CAPTIVE_PORTAL: Received DNS Query for: www.bbc.com[0m
+[0;32mI (97739) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (97745) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+27.31,(27.31),-27.31[0;32mI (98449) DS18B20: Temperature: 27.31°C[0m
+[0;33mW (98712) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (98712) RELAY_CONTROL: Fan Disabled[0m
+27.31,(27.31),-27.31[0;32mI (99505) DS18B20: Temperature: 27.31°C[0m
+27.31,(27.31),-27.31[0;32mI (100561) DS18B20: Temperature: 27.31°C[0m
+[0;32mI (100630) CAPTIVE_PORTAL: Received 43 bytes from 192.168.4.2:46860[0m
+[0;32mI (100631) CAPTIVE_PORTAL: HOSTNAME: push.services.mozilla.com[0m
+[0;32mI (100633) CAPTIVE_PORTAL: Received DNS Query for: push.services.mozilla.com[0m
+[0;32mI (100641) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (100647) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (100655) CAPTIVE_PORTAL: Received 43 bytes from 192.168.4.2:46860[0m
+[0;32mI (100661) CAPTIVE_PORTAL: HOSTNAME: push.services.mozilla.com[0m
+[0;32mI (100668) CAPTIVE_PORTAL: Received DNS Query for: push.services.mozilla.com[0m
+[0;32mI (100676) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (100681) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;33mW (101212) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (101212) RELAY_CONTROL: Fan Disabled[0m
+27.31,(27.31),-27.31[0;32mI (101617) DS18B20: Temperature: 27.31°C[0m
+27.31,(27.31),-27.31[0;32mI (102673) DS18B20: Temperature: 27.31°C[0m
+[0;32mI (103550) CAPTIVE_PORTAL: Received 37 bytes from 192.168.4.2:56989[0m
+[0;32mI (103552) CAPTIVE_PORTAL: HOSTNAME: www.theguardian.com[0m
+[0;32mI (103553) CAPTIVE_PORTAL: Received DNS Query for: www.theguardian.com[0m
+[0;32mI (103561) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (103566) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (103574) CAPTIVE_PORTAL: Received 37 bytes from 192.168.4.2:56989[0m
+[0;32mI (103581) CAPTIVE_PORTAL: HOSTNAME: www.theguardian.com[0m
+[0;32mI (103587) CAPTIVE_PORTAL: Received DNS Query for: www.theguardian.com[0m
+[0;32mI (103595) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (103600) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (103608) CAPTIVE_PORTAL: Received 47 bytes from 192.168.4.2:37403[0m
+[0;32mI (103615) CAPTIVE_PORTAL: HOSTNAME: img-getpocket.cdn.mozilla.net[0m
+[0;32mI (103622) CAPTIVE_PORTAL: Received DNS Query for: img-getpocket.cdn.mozilla.net[0m
+[0;32mI (103630) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (103636) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (103643) CAPTIVE_PORTAL: Received 47 bytes from 192.168.4.2:37403[0m
+[0;32mI (103650) CAPTIVE_PORTAL: HOSTNAME: img-getpocket.cdn.mozilla.net[0m
+[0;32mI (103657) CAPTIVE_PORTAL: Received DNS Query for: img-getpocket.cdn.mozilla.net[0m
+[0;32mI (103666) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (103671) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;33mW (103712) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (103712) RELAY_CONTROL: Fan Disabled[0m
+27.31,(27.31),-27.31[0;32mI (103729) DS18B20: Temperature: 27.31°C[0m
+[0;32mI (104662) CAPTIVE_PORTAL: Received 33 bytes from 192.168.4.2:36168[0m
+[0;32mI (104663) CAPTIVE_PORTAL: HOSTNAME: www.youtube.com[0m
+[0;32mI (104664) CAPTIVE_PORTAL: Received DNS Query for: www.youtube.com[0m
+[0;32mI (104672) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (104677) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (104685) CAPTIVE_PORTAL: Received 33 bytes from 192.168.4.2:36168[0m
+[0;32mI (104692) CAPTIVE_PORTAL: HOSTNAME: www.youtube.com[0m
+[0;32mI (104697) CAPTIVE_PORTAL: Received DNS Query for: www.youtube.com[0m
+[0;32mI (104705) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (104710) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+27.31,(27.31),-27.31[0;32mI (104785) DS18B20: Temperature: 27.31°C[0m
+27.31,(27.31),-27.31[0;32mI (105841) DS18B20: Temperature: 27.31°C[0m
+[0;33mW (106212) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (106212) RELAY_CONTROL: Fan Disabled[0m
+[0;32mI (106551) CAPTIVE_PORTAL: Received 90 bytes from 192.168.4.2:42614[0m
+[0;32mI (106552) CAPTIVE_PORTAL: HOSTNAME: 6.6.3.c.1.1.c.b.3.3.0.2.3.5.8.5.0.0.0.0.0.0.0.0.0.0.0.0.0.8.e.f.ip6.arpa[0m
+[0;32mI (106558) CAPTIVE_PORTAL: Received DNS Query for: 6.6.3.c.1.1.c.b.3.3.0.2.3.5.8.5.0.0.0.0.0.0.0.0.0.0.0.0.0.8.e.f.ip6.arpa[0m
+[0;32mI (106571) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (106576) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+27.31,(27.31),-27.31[0;32mI (106897) DS18B20: Temperature: 27.31°C[0m
+27.31,(27.31),-27.31[0;32mI (107953) DS18B20: Temperature: 27.31°C[0m
+[0;33mW (108712) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (108712) RELAY_CONTROL: Fan Disabled[0m
+27.31,(27.31),-27.31[0;32mI (109009) DS18B20: Temperature: 27.31°C[0m
+27.31,(27.31),-27.31[0;32mI (110065) DS18B20: Temperature: 27.31°C[0m
+27.31,(27.31),-27.31[0;32mI (111121) DS18B20: Temperature: 27.31°C[0m
+[0;33mW (111212) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (111212) RELAY_CONTROL: Fan Disabled[0m
+[0;32mI (111539) CAPTIVE_PORTAL: Received 38 bytes from 192.168.4.2:39487[0m
+[0;32mI (111540) CAPTIVE_PORTAL: HOSTNAME: www.timesnownews.com[0m
+[0;32mI (111542) CAPTIVE_PORTAL: Received DNS Query for: www.timesnownews.com[0m
+[0;32mI (111550) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (111556) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (111563) CAPTIVE_PORTAL: Received 37 bytes from 192.168.4.2:52043[0m
+[0;32mI (111570) CAPTIVE_PORTAL: HOSTNAME: www.indiatvnews.com[0m
+[0;32mI (111576) CAPTIVE_PORTAL: Received DNS Query for: www.indiatvnews.com[0m
+[0;32mI (111583) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (111589) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (111597) CAPTIVE_PORTAL: Received 37 bytes from 192.168.4.2:52043[0m
+[0;32mI (111603) CAPTIVE_PORTAL: HOSTNAME: www.indiatvnews.com[0m
+[0;32mI (111609) CAPTIVE_PORTAL: Received DNS Query for: www.indiatvnews.com[0m
+[0;32mI (111617) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (111623) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (111630) CAPTIVE_PORTAL: Received 32 bytes from 192.168.4.2:57771[0m
+[0;32mI (111637) CAPTIVE_PORTAL: HOSTNAME: www.forbes.com[0m
+[0;32mI (111643) CAPTIVE_PORTAL: Received DNS Query for: www.forbes.com[0m
+[0;32mI (111650) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (111655) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (111663) CAPTIVE_PORTAL: Received 29 bytes from 192.168.4.2:53535[0m
+[0;32mI (111670) CAPTIVE_PORTAL: HOSTNAME: www.bbc.com[0m
+[0;32mI (111675) CAPTIVE_PORTAL: Received DNS Query for: www.bbc.com[0m
+[0;32mI (111682) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (111688) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (111696) CAPTIVE_PORTAL: Received 29 bytes from 192.168.4.2:53535[0m
+[0;32mI (111702) CAPTIVE_PORTAL: HOSTNAME: www.bbc.com[0m
+[0;32mI (111708) CAPTIVE_PORTAL: Received DNS Query for: www.bbc.com[0m
+[0;32mI (111715) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (111720) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (111728) CAPTIVE_PORTAL: Received 38 bytes from 192.168.4.2:52875[0m
+[0;32mI (111735) CAPTIVE_PORTAL: HOSTNAME: www.newscientist.com[0m
+[0;32mI (111741) CAPTIVE_PORTAL: Received DNS Query for: www.newscientist.com[0m
+[0;32mI (111749) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (111754) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+27.31,(27.31),-27.31[0;32mI (112177) DS18B20: Temperature: 27.31°C[0m
+27.31,(27.31),-27.31[0;32mI (113233) DS18B20: Temperature: 27.31°C[0m
+[0;33mW (113712) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (113712) RELAY_CONTROL: Fan Disabled[0m
+27.31,(27.31),-27.31[0;32mI (114289) DS18B20: Temperature: 27.31°C[0m
+[0;32mI (114643) CAPTIVE_PORTAL: Received 43 bytes from 192.168.4.2:46860[0m
+[0;32mI (114644) CAPTIVE_PORTAL: HOSTNAME: push.services.mozilla.com[0m
+[0;32mI (114646) CAPTIVE_PORTAL: Received DNS Query for: push.services.mozilla.com[0m
+[0;32mI (114654) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (114660) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (114668) CAPTIVE_PORTAL: Received 43 bytes from 192.168.4.2:46860[0m
+[0;32mI (114674) CAPTIVE_PORTAL: HOSTNAME: push.services.mozilla.com[0m
+[0;32mI (114681) CAPTIVE_PORTAL: Received DNS Query for: push.services.mozilla.com[0m
+[0;32mI (114689) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (114695) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+27.31,(27.31),-27.31[0;32mI (115345) DS18B20: Temperature: 27.31°C[0m
+[0;32mI (116195) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:42470[0m
+[0;32mI (116195) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+[0;32mI (116197) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+[0;32mI (116204) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (116211) CAPTIVE_PORTAL: Query first bytes: [0m
+54 ee 01 00 00 01 00 00 00 [0;33mW (116212) RELAY_CONTROL: Temp Pad Disabled[0m
+00 [0;33mW (116223) RELAY_CONTROL: Fan Disabled[0m
+00 00 
+[0;32mI (116230) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:42470[0m
+[0;32mI (116237) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (116242) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (116250) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:42470[0m
+[0;32mI (116257) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+[0;32mI (116263) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+[0;32mI (116270) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (116277) CAPTIVE_PORTAL: Query first bytes: [0m
+47 e5 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (116286) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:42470[0m
+[0;32mI (116293) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (116299) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (116307) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:34356[0m
+[0;32mI (116313) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+[0;32mI (116319) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+[0;32mI (116326) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (116333) CAPTIVE_PORTAL: Query first bytes: [0m
+fa d8 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (116342) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:34356[0m
+[0;32mI (116350) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (116355) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (116363) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:34356[0m
+[0;32mI (116370) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+[0;32mI (116376) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+[0;32mI (116383) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (116390) CAPTIVE_PORTAL: Query first bytes: [0m
+0c d2 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (116399) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:34356[0m
+27.31,(27.31),-27.31[0;32mI (116406) DS18B20: Temperature: 27.31°C[0m
+[0;32mI (116407) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (116418) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+27.31,(27.31),-27.31[0;32mI (117469) DS18B20: Temperature: 27.31°C[0m
+[0;32mI (117565) CAPTIVE_PORTAL: Received 42 bytes from 192.168.4.2:58151[0m
+[0;32mI (117565) CAPTIVE_PORTAL: HOSTNAME: detectportal.firefox.com[0m
+[0;32mI (117568) CAPTIVE_PORTAL: Received DNS Query for: detectportal.firefox.com[0m
+[0;32mI (117575) CAPTIVE_PORTAL: Resolving detectportal.firefox.com to 192.168.4.1[0m
+[0;32mI (117583) CAPTIVE_PORTAL: Query first bytes: [0m
+0e 8a 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (117593) CAPTIVE_PORTAL: Successfully sent 58 bytes to 192.168.4.2:58151[0m
+[0;32mI (117600) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (117605) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (117613) CAPTIVE_PORTAL: Received 42 bytes from 192.168.4.2:58151[0m
+[0;32mI (117620) CAPTIVE_PORTAL: HOSTNAME: detectportal.firefox.com[0m
+[0;32mI (117626) CAPTIVE_PORTAL: Received DNS Query for: detectportal.firefox.com[0m
+[0;32mI (117634) CAPTIVE_PORTAL: Resolving detectportal.firefox.com to 192.168.4.1[0m
+[0;32mI (117641) CAPTIVE_PORTAL: Query first bytes: [0m
+55 8f 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (117651) CAPTIVE_PORTAL: Successfully sent 58 bytes to 192.168.4.2:58151[0m
+[0;32mI (117658) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (117663) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (117671) CAPTIVE_PORTAL: Received 42 bytes from 192.168.4.2:37417[0m
+[0;32mI (117678) CAPTIVE_PORTAL: HOSTNAME: detectportal.firefox.com[0m
+[0;32mI (117684) CAPTIVE_PORTAL: Received DNS Query for: detectportal.firefox.com[0m
+[0;32mI (117692) CAPTIVE_PORTAL: Resolving detectportal.firefox.com to 192.168.4.1[0m
+[0;32mI (117700) CAPTIVE_PORTAL: Query first bytes: [0m
+3b cf 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (117709) CAPTIVE_PORTAL: Successfully sent 58 bytes to 192.168.4.2:37417[0m
+[0;32mI (117716) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;33mW (117719) httpd_uri: httpd_uri: URI '/canonical.html' not found[0m
+[0;32mI (117722) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;33mW (117728) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;32mI (117736) CAPTIVE_PORTAL: Received 37 bytes from 192.168.4.2:56989[0m
+[0;32mI (117752) CAPTIVE_PORTAL: HOSTNAME: www.theguardian.com[0m
+[0;32mI (117758) CAPTIVE_PORTAL: Received DNS Query for: www.theguardian.com[0m
+[0;33mW (117761) httpd_uri: httpd_uri: URI '/canonical.html' not found[0m
+[0;32mI (117766) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;33mW (117772) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;32mI (117778) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (117796) CAPTIVE_PORTAL: Received 37 bytes from 192.168.4.2:56989[0m
+[0;32mI (117801) CAPTIVE_PORTAL: HOSTNAME: www.theguardian.com[0m
+[0;33mW (117802) httpd_uri: httpd_uri: URI '/canonical.html' not found[0m
+[0;32mI (117807) CAPTIVE_PORTAL: Received DNS Query for: www.theguardian.com[0m
+[0;33mW (117814) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;32mI (117822) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (117836) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (117844) CAPTIVE_PORTAL: Received 47 bytes from 192.168.4.2:37403[0m
+[0;32mI (117850) CAPTIVE_PORTAL: HOSTNAME: img-getpocket.cdn.mozilla.net[0m
+[0;32mI (117857) CAPTIVE_PORTAL: Received DNS Query for: img-getpocket.cdn.mozilla.net[0m
+[0;33mW (117863) httpd_uri: httpd_uri: URI '/canonical.html' not found[0m
+[0;32mI (117866) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;33mW (117872) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;32mI (117878) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;33mW (117901) httpd_uri: httpd_uri: URI '/canonical.html' not found[0m
+[0;33mW (117901) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+27.31,(27.31),-27.31[0;32mI (118527) DS18B20: Temperature: 27.31°C[0m
+[0;33mW (118728) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (118728) RELAY_CONTROL: Fan Disabled[0m
+27.31,(27.31),-27.31[0;32mI (119584) DS18B20: Temperature: 27.31°C[0m
+[0;32mI (120567) CAPTIVE_PORTAL: Received 90 bytes from 192.168.4.2:42614[0m
+[0;32mI (120568) CAPTIVE_PORTAL: HOSTNAME: 6.6.3.c.1.1.c.b.3.3.0.2.3.5.8.5.0.0.0.0.0.0.0.0.0.0.0.0.0.8.e.f.ip6.arpa[0m
+[0;32mI (120574) CAPTIVE_PORTAL: Received DNS Query for: 6.6.3.c.1.1.c.b.3.3.0.2.3.5.8.5.0.0.0.0.0.0.0.0.0.0.0.0.0.8.e.f.ip6.arpa[0m
+[0;32mI (120586) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (120592) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+27.31,(27.31),-27.31[0;32mI (120640) DS18B20: Temperature: 27.31°C[0m
+[0;33mW (121228) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (121228) RELAY_CONTROL: Fan Disabled[0m
+27.31,(27.31),-27.31[0;32mI (121696) DS18B20: Temperature: 27.31°C[0m
+[0;33mW (121832) WEBSOCKET: Page Hosted![0m
+[0;33mW (121850) httpd_uri: httpd_uri: URI '/favicon.ico' not found[0m
+[0;33mW (121851) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;31mE (121859) httpd_txrx: httpd_resp_send_err: error calling setsockopt : 22[0m
+[0;31mE (121870) WEBSOCKET: New WebSocket client connected: FD=58[0m
+[0;33mW (121875) WEBSOCKET: Received data: {"currentTemp":"27.3°C","targetTemp":"97.5°C","switchState":false}[0m
+{"currentTemp":"27.3°C","targetTemp":"97.5°C","switchState":false}[0;33mW (121879) WEBSOCKET: Current Temperature: 27.3[0m
+[0;33mW (121890) WEBSOCKET: Current Temperature: 97.5[0m
+[0;33mW (121895) WEBSOCKET: Switch State: false[0m
+{"currentTemp": 27.3, "targetTemp": 97.5, "switchState": false}[0;33mW (121901) WEBSOCKET: Number of Clients: 4, Message:{"currentTemp": 27.3, "targetTemp": 97.5, "switchState": false},Length:63[0m
+[0;31mE (121918) WEBSOCKET: Failed to send message to client 59:ESP_ERR_INVALID_ARG[0m
+[0;31mE (121925) WEBSOCKET: Failed to send message to client 59:ESP_ERR_INVALID_ARG[0m
+[0;31mE (121933) WEBSOCKET: Failed to send message to client 59:ESP_ERR_INVALID_ARG[0m
+[0;33mW (121942) WEBSOCKET: Data sent to Client: 58, Message:{"currentTemp": 27.3, "targetTemp": 97.5, "switchState": false}[0m
+27.31,(27.31),-27.31[0;32mI (122753) DS18B20: Temperature: 27.31°C[0m
+[0;33mW (123728) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (123728) RELAY_CONTROL: Fan Disabled[0m
+27.31,(27.31),-27.31[0;32mI (123809) DS18B20: Temperature: 27.31°C[0m
+27.31,(27.31),-27.31[0;32mI (124866) DS18B20: Temperature: 27.31°C[0m
+[0;32mI (125554) CAPTIVE_PORTAL: Received 37 bytes from 192.168.4.2:38627[0m
+[0;32mI (125554) CAPTIVE_PORTAL: HOSTNAME: www.theguardian.com[0m
+[0;32mI (125556) CAPTIVE_PORTAL: Received DNS Query for: www.theguardian.com[0m
+[0;32mI (125564) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (125569) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (125672) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:34820[0m
+[0;32mI (125672) CAPTIVE_PORTAL: HOSTNAME: www.aljazeera.com[0m
+[0;32mI (125674) CAPTIVE_PORTAL: Received DNS Query for: www.aljazeera.com[0m
+[0;32mI (125681) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (125687) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (125695) CAPTIVE_PORTAL: Received 32 bytes from 192.168.4.2:38466[0m
+[0;32mI (125701) CAPTIVE_PORTAL: HOSTNAME: www.news18.com[0m
+[0;32mI (125707) CAPTIVE_PORTAL: Received DNS Query for: www.news18.com[0m
+[0;32mI (125714) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (125720) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (125727) CAPTIVE_PORTAL: Received 32 bytes from 192.168.4.2:39045[0m
+[0;32mI (125734) CAPTIVE_PORTAL: HOSTNAME: www.news18.com[0m
+[0;32mI (125740) CAPTIVE_PORTAL: Received DNS Query for: www.news18.com[0m
+[0;32mI (125747) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (125753) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (125760) CAPTIVE_PORTAL: Received 40 bytes from 192.168.4.2:40212[0m
+[0;32mI (125767) CAPTIVE_PORTAL: HOSTNAME: www.themarginalian.org[0m
+[0;32mI (125773) CAPTIVE_PORTAL: Received DNS Query for: www.themarginalian.org[0m
+[0;32mI (125781) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (125787) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (125795) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:42232[0m
+[0;32mI (125801) CAPTIVE_PORTAL: HOSTNAME: www.aljazeera.com[0m
+[0;32mI (125807) CAPTIVE_PORTAL: Received DNS Query for: www.aljazeera.com[0m
+[0;32mI (125815) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (125820) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (125828) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:42232[0m
+[0;32mI (125835) CAPTIVE_PORTAL: HOSTNAME: www.aljazeera.com[0m
+[0;32mI (125841) CAPTIVE_PORTAL: Received DNS Query for: www.aljazeera.com[0m
+[0;32mI (125848) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (125854) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (125861) CAPTIVE_PORTAL: Received 32 bytes from 192.168.4.2:39045[0m
+[0;32mI (125868) CAPTIVE_PORTAL: HOSTNAME: www.news18.com[0m
+[0;32mI (125874) CAPTIVE_PORTAL: Received DNS Query for: www.news18.com[0m
+[0;32mI (125881) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (125887) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+27.31,(27.31),-27.31[0;32mI (125922) DS18B20: Temperature: 27.31°C[0m
+[0;33mW (126228) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (126228) RELAY_CONTROL: Fan Disabled[0m
+27.31,(27.31),-27.31[0;32mI (126978) DS18B20: Temperature: 27.31°C[0m
+27.31,(27.31),-27.31[0;32mI (128034) DS18B20: Temperature: 27.31°C[0m
+[0;32mI (128657) CAPTIVE_PORTAL: Received 43 bytes from 192.168.4.2:48799[0m
+[0;32mI (128657) CAPTIVE_PORTAL: HOSTNAME: push.services.mozilla.com[0m
+[0;32mI (128659) CAPTIVE_PORTAL: Received DNS Query for: push.services.mozilla.com[0m
+[0;32mI (128668) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (128673) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;33mW (128728) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (128728) RELAY_CONTROL: Fan Disabled[0m
+27.31,(27.31),-27.31[0;32mI (129090) DS18B20: Temperature: 27.31°C[0m
+[0;32mI (129783) CAPTIVE_PORTAL: Received 34 bytes from 192.168.4.2:34851[0m
+[0;32mI (129784) CAPTIVE_PORTAL: HOSTNAME: www.smart.bottle[0m
+[0;32mI (129785) CAPTIVE_PORTAL: Received DNS Query for: www.smart.bottle[0m
+[0;32mI (129792) CAPTIVE_PORTAL: Resolving www.smart.bottle to 192.168.4.1[0m
+[0;32mI (129799) CAPTIVE_PORTAL: Query first bytes: [0m
+84 b5 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (129809) CAPTIVE_PORTAL: Successfully sent 50 bytes to 192.168.4.2:34851[0m
+[0;32mI (129815) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (129821) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (129829) CAPTIVE_PORTAL: Received 34 bytes from 192.168.4.2:34851[0m
+[0;32mI (129836) CAPTIVE_PORTAL: HOSTNAME: www.smart.bottle[0m
+[0;32mI (129841) CAPTIVE_PORTAL: Received DNS Query for: www.smart.bottle[0m
+[0;32mI (129848) CAPTIVE_PORTAL: Resolving www.smart.bottle to 192.168.4.1[0m
+[0;32mI (129855) CAPTIVE_PORTAL: Query first bytes: [0m
+6f b4 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (129865) CAPTIVE_PORTAL: Successfully sent 50 bytes to 192.168.4.2:34851[0m
+[0;32mI (129872) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (129877) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+27.31,(27.31),-27.31[0;32mI (130146) DS18B20: Temperature: 27.31°C[0m
+27.31,(27.31),-27.31[0;32mI (131202) DS18B20: Temperature: 27.31°C[0m
+[0;33mW (131228) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (131228) RELAY_CONTROL: Fan Disabled[0m
+[0;32mI (131314) CAPTIVE_PORTAL: Received 34 bytes from 192.168.4.2:37034[0m
+[0;32mI (131314) CAPTIVE_PORTAL: HOSTNAME: www.smart.bottle[0m
+[0;32mI (131316) CAPTIVE_PORTAL: Received DNS Query for: www.smart.bottle[0m
+[0;32mI (131323) CAPTIVE_PORTAL: Resolving www.smart.bottle to 192.168.4.1[0m
+[0;32mI (131330) CAPTIVE_PORTAL: Query first bytes: [0m
+5a 84 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (131339) CAPTIVE_PORTAL: Successfully sent 50 bytes to 192.168.4.2:37034[0m
+[0;32mI (131346) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (131352) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;33mW (131434) WEBSOCKET: Page Hosted![0m
+[0;33mW (131511) httpd_uri: httpd_uri: URI '/favicon.ico' not found[0m
+[0;33mW (131512) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;31mE (131520) httpd_txrx: httpd_resp_send_err: error calling setsockopt : 22[0m
+[0;31mE (131528) WEBSOCKET: New WebSocket client connected: FD=59[0m
+[0;33mW (131535) WEBSOCKET: Received data: {"currentTemp":"27.3°C","targetTemp":"97.5°C","switchState":false}[0m
+{"currentTemp":"27.3°C","targetTemp":"97.5°C","switchState":false}[0;33mW (131540) WEBSOCKET: Current Temperature: 27.3[0m
+[0;33mW (131551) WEBSOCKET: Current Temperature: 97.5[0m
+[0;33mW (131556) WEBSOCKET: Switch State: false[0m
+{"currentTemp": 27.3, "targetTemp": 97.5, "switchState": false}[0;33mW (131561) WEBSOCKET: Number of Clients: 5, Message:{"currentTemp": 27.3, "targetTemp": 97.5, "switchState": false},Length:63[0m
+[0;32mI (131568) CAPTIVE_PORTAL: Received 47 bytes from 192.168.4.2:43119[0m
+[0;33mW (131580) WEBSOCKET: Data sent to Client: 59, Message:{"currentTemp": 27.3, "targetTemp": 97.5, "switchState": false}[0m
+[0;32mI (131585) CAPTIVE_PORTAL: HOSTNAME: img-getpocket.cdn.mozilla.net[0m
+[0;33mW (131597) WEBSOCKET: Data sent to Client: 59, Message:{"currentTemp": 27.3, "targetTemp": 97.5, "switchState": false}[0m
+[0;32mI (131603) CAPTIVE_PORTAL: Received DNS Query for: img-getpocket.cdn.mozilla.net[0m
+[0;33mW (131615) WEBSOCKET: Data sent to Client: 59, Message:{"currentTemp": 27.3, "targetTemp": 97.5, "switchState": false}[0m
+[0;32mI (131623) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;31mE (131634) WEBSOCKET: Failed to send message to client 58:ESP_ERR_INVALID_ARG[0m
+[0;32mI (131640) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;33mW (131648) WEBSOCKET: Data sent to Client: 59, Message:{"currentTemp": 27.3, "targetTemp": 97.5, "switchState": false}[0m
+[0;32mI (131656) CAPTIVE_PORTAL: Received 47 bytes from 192.168.4.2:43119[0m
+[0;32mI (131674) CAPTIVE_PORTAL: HOSTNAME: img-getpocket.cdn.mozilla.net[0m
+[0;32mI (131681) CAPTIVE_PORTAL: Received DNS Query for: img-getpocket.cdn.mozilla.net[0m
+[0;32mI (131689) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (131695) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+27.31,(27.31),-27.31[0;32mI (132261) DS18B20: Temperature: 27.31°C[0m
+27.31,(27.31),-27.31[0;32mI (133318) DS18B20: Temperature: 27.31°C[0m
+[0;33mW (133729) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (133729) RELAY_CONTROL: Fan Disabled[0m
+27.31,(27.31),-27.31[0;32mI (134374) DS18B20: Temperature: 27.31°C[0m
+[0;32mI (134584) CAPTIVE_PORTAL: Received 90 bytes from 192.168.4.2:58032[0m
+[0;32mI (134585) CAPTIVE_PORTAL: HOSTNAME: 4.e.2.0.a.7.e.f.f.f.1.2.2.4.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.8.e.f.ip6.arpa[0m
+[0;32mI (134591) CAPTIVE_PORTAL: Received DNS Query for: 4.e.2.0.a.7.e.f.f.f.1.2.2.4.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.8.e.f.ip6.arpa[0m
+[0;32mI (134603) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (134609) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+27.31,(27.31),-27.31[0;32mI (135430) DS18B20: Temperature: 27.31°C[0m
+[0;32mI (136073) wifi:station: 48:e7:da:53:ac:f1 leave, AID = 1, reason = 3, bss_flags is 33786979, bss:0x3ffb967c[0m
+[0;32mI (136075) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<255,255>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (136081) wifi:<ba-del>idx:2, tid:0[0m
+[0;32mI (136084) CAPTIVE_PORTAL: Client disconnected, setting IP to 0.0.0.0[0m
+[0;33mW (136229) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (136229) RELAY_CONTROL: Fan Disabled[0m
+27.31,(27.31),-27.31[0;32mI (136486) DS18B20: Temperature: 27.31°C[0m
+27.31,(27.31),-27.31[0;32mI (137542) DS18B20: Temperature: 27.31°C[0m
+27.31,(27.31),-27.31[0;32mI (138598) DS18B20: Temperature: 27.31°C[0m
+[0;33mW (138729) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (138729) RELAY_CONTROL: Fan Disabled[0m
+[0;32mI (139616) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (139616) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (139619) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+27.31,(27.31),-27.31[0;32mI (139654) DS18B20: Temperature: 27.31°C[0m
+27.31,(27.31),-27.31[0;32mI (140710) DS18B20: Temperature: 27.31°C[0m
+[0;32mI (141138) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<255,255>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (141140) wifi:station: 48:e7:da:53:ac:f1 join, AID=1, bgn, 40U[0m
+[0;32mI (141185) esp_netif_lwip: DHCP server assigned IP to a client, IP is: 192.168.4.2[0m
+[0;32mI (141186) CAPTIVE_PORTAL: New client assigned IP: 192.168.4.2[0m
+[0;32mI (141189) CAPTIVE_PORTAL: Client IP 192.168.4.2:53[0m
+[0;32mI (141201) wifi:<ba-add>idx:2 (ifx:1, 48:e7:da:53:ac:f1), tid:0, ssn:1, winSize:64[0m
+[0;33mW (141229) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (141229) RELAY_CONTROL: Fan Disabled[0m
+27.31,(27.31),-27.31[0;32mI (141766) DS18B20: Temperature: 27.31°C[0m
+27.31,(27.31),-27.31[0;32mI (142822) DS18B20: Temperature: 27.31°C[0m
+[0;33mW (143729) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (143729) RELAY_CONTROL: Fan Disabled[0m
+27.31,(27.31),-27.31[0;32mI (143878) DS18B20: Temperature: 27.31°C[0m

@@ -1,0 +1,585 @@
+),33.75[0;32mI (35871) DS18B20: Temperature: 0.00°C[0m
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x1b (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:7176
+load:0x40078000,len:15564
+ho 0 tail 12 room 4
+load:0x40080400,len:4
+load:0x40080404,len:3904
+entry 0x40080640
+[0;32mI (31) boot: ESP-IDF v5.3 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Feb 16 2025 22:19:39[0m
+[0;32mI (31) boot: Multicore bootloader[0m
+[0;32mI (35) boot: chip revision: v3.0[0m
+[0;32mI (39) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (44) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (48) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (53) boot: Enabling RNG early entropy source...[0m
+[0;32mI (58) boot: Partition Table:[0m
+[0;32mI (62) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (69) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (76) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (84) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (91) boot:  3 spiffs           Unknown data     01 82 00110000 00080000[0m
+[0;32mI (99) boot: End of partition table[0m
+[0;32mI (103) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=291b4h (168372) map[0m
+[0;32mI (169) esp_image: segment 1: paddr=000391dc vaddr=3ffb0000 size=03f3ch ( 16188) load[0m
+[0;32mI (176) esp_image: segment 2: paddr=0003d120 vaddr=40080000 size=02ef8h ( 12024) load[0m
+[0;32mI (181) esp_image: segment 3: paddr=00040020 vaddr=400d0020 size=98b50h (625488) map[0m
+[0;32mI (398) esp_image: segment 4: paddr=000d8b78 vaddr=40082ef8 size=14560h ( 83296) load[0m
+[0;32mI (442) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (443) boot: Disabling RNG early entropy source...[0m
+[0;32mI (454) cpu_start: Multicore app[0m
+[0;32mI (463) cpu_start: Pro cpu start user code[0m
+[0;32mI (463) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (463) app_init: Application information:[0m
+[0;32mI (466) app_init: Project name:     smart_bottle[0m
+[0;32mI (471) app_init: App version:      1[0m
+[0;32mI (476) app_init: Compile time:     Feb 16 2025 22:26:41[0m
+[0;32mI (481) app_init: ELF file SHA256:  dd0007899...[0m
+[0;32mI (487) app_init: ESP-IDF:          v5.3[0m
+[0;32mI (491) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (496) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (501) efuse_init: Chip rev:         v3.0[0m
+[0;32mI (506) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (513) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (519) heap_init: At 3FFB82A8 len 00027D58 (159 KiB): DRAM[0m
+[0;32mI (525) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (532) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (538) heap_init: At 40097458 len 00008BA8 (34 KiB): IRAM[0m
+[0;32mI (546) spi_flash: detected chip: generic[0m
+[0;32mI (549) spi_flash: flash io: dio[0m
+[0;33mW (553) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (567) main_task: Started on CPU0[0m
+[0;32mI (571) main_task: Calling app_main()[0m
+[0;32mI (1349) SPIFFS: Initializing SPIFFS[0m
+[0;32mI (1387) SPIFFS: SPIFFS mounted successfully![0m
+[0;31mE (1972) SPIFFS: Identical file found as /spiffs/index.html[0m
+[0;32mI (2021) SPIFFS: Total space: 474641 bytes, Used space: 16817 bytes[0m
+[0;32mI (2025) SPIFFS: Found file: index.html[0m
+[0;32mI (2043) SPIFFS: SPIFFS initialized successfully[0m
+[0;32mI (2044) CAPTIVE_PORTAL: Setting up Wi-Fi AP...[0m
+[0;32mI (2047) wifi:wifi driver task: 3ffc1de4, prio:23, stack:6656, core=0[0m
+[0;32mI (2058) wifi:wifi firmware version: 0caa81945[0m
+[0;32mI (2059) wifi:wifi certification version: v7.0[0m
+[0;32mI (2059) wifi:config NVS flash: enabled[0m
+[0;32mI (2061) wifi:config nano formating: disabled[0m
+[0;32mI (2065) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (2070) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (2074) wifi:Init management short buffer num: 32[0m
+[0;32mI (2079) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (2083) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (2087) wifi:Init static rx buffer num: 10[0m
+[0;32mI (2091) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (2096) wifi_init: rx ba win: 6[0m
+0.00,(33.75),0.00[0;32mI (2103) DS18B20: Temperature: 33.75°C[0m
+[0;32mI (2105) wifi_init: accept mbox: 6[0m
+[0;32mI (2109) wifi_init: tcpip mbox: 32[0m
+[0;32mI (2113) wifi_init: udp mbox: 6[0m
+[0;32mI (2117) wifi_init: tcp mbox: 6[0m
+[0;32mI (2121) wifi_init: tcp tx win: 5760[0m
+[0;32mI (2125) wifi_init: tcp rx win: 5760[0m
+[0;32mI (2129) wifi_init: tcp mss: 1440[0m
+[0;32mI (2133) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (2138) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (2147) phy_init: phy_version 4830,54550f7,Jun 20 2024,14:22:08[0m
+[0;32mI (2232) wifi:mode : softAP (40:91:51:fc:68:d5)[0m
+[0;32mI (2234) wifi:Total power save buffer number: 16[0m
+[0;32mI (2234) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (2235) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (2240) CAPTIVE_PORTAL: Wi-Fi AP started with SSID: CaptivePortal_www.smart.bottle[0m
+[0;32mI (2242) esp_netif_lwip: DHCP server started on interface WIFI_AP_DEF with IP: 192.168.4.1[0m
+[0;32mI (2257) CAPTIVE_PORTAL: SoftAP IP: 192.168.4.1[0m
+[0;32mI (2262) CAPTIVE_PORTAL: DNS server started.[0m
+[0;32mI (2271) WEBSOCKET: WebSocket handler registered at /ws[0m
+[0;32mI (2273) CAPTIVE_PORTAL: Captive Portal Running![0m
+[0;32mI (2279) CAPTIVE_PORTAL: Binding DNS server to AP IP: 192.168.4.1[0m
+[0;32mI (2285) CAPTIVE_PORTAL: SERVER IP:192.168.4.1:53  len:16 [0m
+[0;32mI (2291) CAPTIVE_PORTAL: Binding SUCCESS![0m
+[0;32mI (2295) CAPTIVE_PORTAL: DNS Server started on port 53[0m
+[0;32mI (2301) CAPTIVE_PORTAL: Server bound to 192.168.4.1:53[0m
+[0;32mI (2307) CAPTIVE_PORTAL: DNS Server started on AP interface, IP: 192.168.4.1, Port: 53[0m
+[0;33mW (2309) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;32mI (2316) CAPTIVE_PORTAL: Network Mask: 255.255.255.0[0m
+[0;32mI (2326) CAPTIVE_PORTAL: DNS IP 192.168.4.1:53[0m
+[0;33mW (2331) RELAY_CONTROL: Fan Disabled[0m
+[0;32mI (2332) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+0.00,(33.75),0.00[0;32mI (3160) DS18B20: Temperature: 33.75°C[0m
+0.00,(33.75),0.00[0;32mI (4216) DS18B20: Temperature: 33.75°C[0m
+[0;32mI (4344) TEMP_CONTROL: PID Setting Up[0m
+[0;32mI (4344) TEMP_CONTROL: Span: -31.8, Current: 0, Target: 0, Diff : 0, (Min,Max):(-1.0,34.8) [0m
+[0;33mW (4346) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (4351) RELAY_CONTROL: Fan Disabled[0m
+[0;32mI (4355) main_task: Returned from app_main()[0m
+0.00,(33.75),0.00[0;32mI (5271) DS18B20: Temperature: 33.75°C[0m
+0.00,(33.75),0.00[0;32mI (6326) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (6855) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (6855) RELAY_CONTROL: Fan Disabled[0m
+[0;32mI (7343) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (7343) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (7345) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+0.00,(33.75),0.00[0;32mI (7382) DS18B20: Temperature: 33.75°C[0m
+0.00,(33.75),0.00[0;32mI (8438) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (9355) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (9355) RELAY_CONTROL: Fan Disabled[0m
+0.00,(33.75),0.00[0;32mI (9493) DS18B20: Temperature: 33.75°C[0m
+0.00,(33.75),0.00[0;32mI (10549) DS18B20: Temperature: 33.75°C[0m
+0.00,(33.75),0.00[0;32mI (11605) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (11855) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (11855) RELAY_CONTROL: Fan Disabled[0m
+[0;32mI (12351) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (12351) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (12353) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+0.00,(33.75),0.00[0;32mI (12660) DS18B20: Temperature: 33.75°C[0m
+0.00,(33.75),0.00[0;32mI (13716) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (14355) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (14355) RELAY_CONTROL: Fan Disabled[0m
+0.00,(33.75),0.00[0;32mI (14771) DS18B20: Temperature: 33.75°C[0m
+0.00,(33.75),0.00[0;32mI (15826) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (16855) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (16855) RELAY_CONTROL: Fan Disabled[0m
+0.00,(33.75),0.00[0;32mI (16881) DS18B20: Temperature: 33.75°C[0m
+[0;32mI (17360) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (17360) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (17362) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+0.00,(33.75),0.00[0;32mI (17936) DS18B20: Temperature: 33.75°C[0m
+0.00,(33.75),0.00[0;32mI (18992) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (19355) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (19355) RELAY_CONTROL: Fan Disabled[0m
+0.00,(33.75),0.00[0;32mI (20047) DS18B20: Temperature: 33.75°C[0m
+0.00,(33.75),0.00[0;32mI (21102) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (21855) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (21855) RELAY_CONTROL: Fan Disabled[0m
+0.00,(33.75),0.00[0;32mI (22157) DS18B20: Temperature: 33.75°C[0m
+[0;32mI (22369) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (22369) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (22371) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+0.00,(33.75),0.00[0;32mI (23212) DS18B20: Temperature: 33.75°C[0m
+0.00,(33.75),0.00[0;32mI (24267) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (24355) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (24355) RELAY_CONTROL: Fan Disabled[0m
+0.00,(33.75),0.00[0;32mI (25323) DS18B20: Temperature: 33.75°C[0m
+0.00,(33.75),0.00[0;32mI (26378) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (26855) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (26855) RELAY_CONTROL: Fan Disabled[0m
+[0;32mI (27378) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (27378) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (27380) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+[0;31mE (27431) DS18B20: DS18B20 not detected![0m
+[0;33mW (27431) DS18B20: Failed to read temperature.[0m
+0.00,(33.75),0.00[0;32mI (28486) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (29355) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (29355) RELAY_CONTROL: Fan Disabled[0m
+0.00,(33.75),0.00[0;32mI (29541) DS18B20: Temperature: 33.75°C[0m
+0.06,(33.75),0.06[0;32mI (30596) DS18B20: Temperature: 33.81°C[0m
+0.00,(33.81),0.06[0;32mI (31651) DS18B20: Temperature: 33.81°C[0m
+[0;33mW (31855) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (31855) RELAY_CONTROL: Fan Disabled[0m
+[0;32mI (32387) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (32387) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (32389) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+0.00,(33.81),0.06[0;32mI (32706) DS18B20: Temperature: 33.81°C[0m
+0.06,(33.81),0.00[0;32mI (33762) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (34355) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (34355) RELAY_CONTROL: Fan Disabled[0m
+0.00,(33.75),0.00[0;32mI (34817) DS18B20: Temperature: 33.75°C[0m
+0.00,(33.75),0.00[0;32mI (35872) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (36855) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (36855) RELAY_CONTROL: Fan Disabled[0m
+0.00,(33.75),0.00[0;32mI (36927) DS18B20: Temperature: 33.75°C[0m
+[0;32mI (37396) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (37396) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (37398) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+0.00,(33.75),0.00[0;32mI (37982) DS18B20: Temperature: 33.75°C[0m
+0.00,(33.75),0.00[0;32mI (39038) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (39355) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (39355) RELAY_CONTROL: Fan Disabled[0m
+0.00,(33.75),0.00[0;32mI (40094) DS18B20: Temperature: 33.75°C[0m
+0.00,(33.75),0.00[0;32mI (41149) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (41855) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (41855) RELAY_CONTROL: Fan Disabled[0m
+0.00,(33.75),0.00[0;32mI (42205) DS18B20: Temperature: 33.75°C[0m
+[0;32mI (42405) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (42405) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (42407) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+0.00,(33.75),0.00[0;32mI (43260) DS18B20: Temperature: 33.75°C[0m
+0.00,(33.75),0.00[0;32mI (44315) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (44355) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (44355) RELAY_CONTROL: Fan Disabled[0m
+0.00,(33.75),0.00[0;32mI (45370) DS18B20: Temperature: 33.75°C[0m
+0.00,(33.75),0.00[0;32mI (46425) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (46855) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (46855) RELAY_CONTROL: Fan Disabled[0m
+[0;32mI (47414) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (47414) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (47416) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+0.00,(33.75),0.00[0;32mI (47480) DS18B20: Temperature: 33.75°C[0m
+0.06,(33.75),-0.06[0;32mI (48535) DS18B20: Temperature: 33.69°C[0m
+[0;33mW (49355) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (49355) RELAY_CONTROL: Fan Disabled[0m
+0.12,(33.69),0.06[0;32mI (49590) DS18B20: Temperature: 33.81°C[0m
+0.12,(33.81),-0.06[0;32mI (50646) DS18B20: Temperature: 33.69°C[0m
+0.06,(33.69),0.00[0;32mI (51702) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (51855) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (51855) RELAY_CONTROL: Fan Disabled[0m
+[0;32mI (52423) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (52423) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (52425) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+0.00,(33.75),0.00[0;32mI (52758) DS18B20: Temperature: 33.75°C[0m
+0.06,(33.75),0.06[0;32mI (53815) DS18B20: Temperature: 33.81°C[0m
+[0;33mW (54355) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (54355) RELAY_CONTROL: Fan Disabled[0m
+33.88,(33.81),-33.81[0;32mI (54872) DS18B20: Temperature: 33.81°C[0m
+0.06,(33.81),-0.06[0;32mI (55927) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (56855) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (56855) RELAY_CONTROL: Fan Disabled[0m
+0.00,(33.75),-0.06[0;32mI (56983) DS18B20: Temperature: 33.75°C[0m
+[0;32mI (57432) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (57432) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (57435) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+0.00,(33.75),-0.06[0;32mI (58038) DS18B20: Temperature: 33.75°C[0m
+0.00,(33.75),-0.06[0;32mI (59094) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (59355) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (59355) RELAY_CONTROL: Fan Disabled[0m
+0.06,(33.75),0.00[0;32mI (60149) DS18B20: Temperature: 33.81°C[0m
+0.00,(33.81),0.00[0;32mI (61204) DS18B20: Temperature: 33.81°C[0m
+[0;33mW (61855) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (61855) RELAY_CONTROL: Fan Disabled[0m
+0.06,(33.81),-0.06[0;32mI (62259) DS18B20: Temperature: 33.75°C[0m
+[0;32mI (62441) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (62441) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (62443) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+0.06,(33.75),0.00[0;32mI (63314) DS18B20: Temperature: 33.81°C[0m
+[0;33mW (64355) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (64355) RELAY_CONTROL: Fan Disabled[0m
+0.00,(33.81),0.00[0;32mI (64370) DS18B20: Temperature: 33.81°C[0m
+0.06,(33.81),-0.06[0;32mI (65425) DS18B20: Temperature: 33.75°C[0m
+0.00,(33.75),-0.06[0;32mI (66480) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (66855) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (66855) RELAY_CONTROL: Fan Disabled[0m
+[0;32mI (67450) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (67450) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (67452) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+0.06,(33.75),0.00[0;32mI (67536) DS18B20: Temperature: 33.81°C[0m
+0.06,(33.81),-0.06[0;32mI (68592) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (69355) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (69355) RELAY_CONTROL: Fan Disabled[0m
+0.00,(33.75),-0.06[0;32mI (69648) DS18B20: Temperature: 33.75°C[0m
+0.00,(33.75),-0.06[0;32mI (70704) DS18B20: Temperature: 33.75°C[0m
+0.00,(33.75),-0.06[0;32mI (71760) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (71855) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (71855) RELAY_CONTROL: Fan Disabled[0m
+[0;32mI (72459) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (72459) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (72461) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+0.00,(33.75),-0.06[0;32mI (72815) DS18B20: Temperature: 33.75°C[0m
+0.00,(33.75),-0.06[0;32mI (73871) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (74355) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (74355) RELAY_CONTROL: Fan Disabled[0m
+0.00,(33.75),-0.06[0;32mI (74926) DS18B20: Temperature: 33.75°C[0m
+0.00,(33.75),-0.06[0;32mI (75981) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (76855) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (76855) RELAY_CONTROL: Fan Disabled[0m
+0.06,(33.75),0.00[0;32mI (77036) DS18B20: Temperature: 33.81°C[0m
+[0;32mI (77468) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (77468) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (77470) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+0.00,(33.81),0.00[0;32mI (78091) DS18B20: Temperature: 33.81°C[0m
+0.06,(33.81),-0.06[0;32mI (79147) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (79355) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (79355) RELAY_CONTROL: Fan Disabled[0m
+0.06,(33.75),0.00[0;32mI (80202) DS18B20: Temperature: 33.81°C[0m
+0.06,(33.81),-0.06[0;32mI (81257) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (81855) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (81855) RELAY_CONTROL: Fan Disabled[0m
+0.06,(33.75),0.00[0;32mI (82312) DS18B20: Temperature: 33.81°C[0m
+[0;32mI (82477) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (82477) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (82479) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+0.00,(33.81),0.00[0;32mI (83367) DS18B20: Temperature: 33.81°C[0m
+[0;33mW (84355) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (84355) RELAY_CONTROL: Fan Disabled[0m
+0.06,(33.81),-0.06[0;32mI (84422) DS18B20: Temperature: 33.75°C[0m
+0.00,(33.75),-0.06[0;32mI (85478) DS18B20: Temperature: 33.75°C[0m
+0.00,(33.75),-0.06[0;32mI (86534) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (86855) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (86855) RELAY_CONTROL: Fan Disabled[0m
+[0;32mI (87486) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (87486) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (87488) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+0.00,(33.75),-0.06[0;32mI (87590) DS18B20: Temperature: 33.75°C[0m
+0.00,(33.75),-0.06[0;32mI (88646) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (89355) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (89355) RELAY_CONTROL: Fan Disabled[0m
+0.06,(33.75),0.00[0;32mI (89701) DS18B20: Temperature: 33.81°C[0m
+0.06,(33.81),-0.06[0;32mI (90756) DS18B20: Temperature: 33.75°C[0m
+0.06,(33.75),0.00[0;32mI (91811) DS18B20: Temperature: 33.81°C[0m
+[0;33mW (91855) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (91855) RELAY_CONTROL: Fan Disabled[0m
+[0;32mI (92495) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (92495) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (92497) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+0.00,(33.81),0.00[0;32mI (92866) DS18B20: Temperature: 33.81°C[0m
+0.00,(33.81),0.00[0;32mI (93922) DS18B20: Temperature: 33.81°C[0m
+[0;33mW (94355) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (94355) RELAY_CONTROL: Fan Disabled[0m
+0.06,(33.81),-0.06[0;32mI (94977) DS18B20: Temperature: 33.75°C[0m
+0.00,(33.75),-0.06[0;32mI (96032) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (96855) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (96855) RELAY_CONTROL: Fan Disabled[0m
+0.06,(33.75),0.00[0;32mI (97087) DS18B20: Temperature: 33.81°C[0m
+[0;32mI (97504) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (97504) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (97506) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+0.06,(33.81),-0.06[0;32mI (98142) DS18B20: Temperature: 33.75°C[0m
+0.00,(33.75),-0.06[0;32mI (99198) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (99355) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (99355) RELAY_CONTROL: Fan Disabled[0m
+0.00,(33.75),-0.06[0;32mI (100254) DS18B20: Temperature: 33.75°C[0m
+0.06,(33.75),0.00[0;32mI (101309) DS18B20: Temperature: 33.81°C[0m
+[0;33mW (101855) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (101855) RELAY_CONTROL: Fan Disabled[0m
+0.06,(33.81),-0.06[0;32mI (102365) DS18B20: Temperature: 33.75°C[0m
+[0;32mI (102513) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (102513) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (102515) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+0.00,(33.75),-0.06[0;32mI (103420) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (104355) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (104355) RELAY_CONTROL: Fan Disabled[0m
+0.00,(33.75),-0.06[0;32mI (104476) DS18B20: Temperature: 33.75°C[0m
+0.00,(33.75),-0.06[0;32mI (105531) DS18B20: Temperature: 33.75°C[0m
+0.00,(33.75),-0.06[0;32mI (106586) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (106855) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (106855) RELAY_CONTROL: Fan Disabled[0m
+[0;32mI (107522) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (107522) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (107524) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+0.00,(33.75),-0.06[0;32mI (107642) DS18B20: Temperature: 33.75°C[0m
+0.00,(33.75),-0.06[0;32mI (108698) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (109355) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (109355) RELAY_CONTROL: Fan Disabled[0m
+0.06,(33.75),0.00[0;32mI (109753) DS18B20: Temperature: 33.81°C[0m
+0.06,(33.81),-0.06[0;32mI (110808) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (111855) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (111855) RELAY_CONTROL: Fan Disabled[0m
+0.00,(33.75),-0.06[0;32mI (111863) DS18B20: Temperature: 33.75°C[0m
+[0;32mI (112531) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (112531) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (112533) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+0.00,(33.75),-0.06[0;32mI (112918) DS18B20: Temperature: 33.75°C[0m
+0.06,(33.75),0.00[0;32mI (113974) DS18B20: Temperature: 33.81°C[0m
+[0;33mW (114355) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (114355) RELAY_CONTROL: Fan Disabled[0m
+0.00,(33.81),0.00[0;32mI (115030) DS18B20: Temperature: 33.81°C[0m
+0.06,(33.81),-0.06[0;32mI (116086) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (116855) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (116855) RELAY_CONTROL: Fan Disabled[0m
+0.00,(33.75),-0.06[0;32mI (117142) DS18B20: Temperature: 33.75°C[0m
+[0;32mI (117540) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (117540) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (117543) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+0.00,(33.75),-0.06[0;32mI (118197) DS18B20: Temperature: 33.75°C[0m
+0.00,(33.75),-0.06[0;32mI (119253) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (119355) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (119355) RELAY_CONTROL: Fan Disabled[0m
+0.00,(33.75),-0.06[0;32mI (120309) DS18B20: Temperature: 33.75°C[0m
+0.00,(33.75),-0.06[0;32mI (121365) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (121855) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (121855) RELAY_CONTROL: Fan Disabled[0m
+0.00,(33.75),-0.06[0;32mI (122420) DS18B20: Temperature: 33.75°C[0m
+[0;32mI (122549) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (122549) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (122551) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+0.00,(33.75),-0.06[0;32mI (123475) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (124355) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (124355) RELAY_CONTROL: Fan Disabled[0m
+0.00,(33.75),-0.06[0;32mI (124531) DS18B20: Temperature: 33.75°C[0m
+0.00,(33.75),-0.06[0;32mI (125586) DS18B20: Temperature: 33.75°C[0m
+0.06,(33.75),0.00[0;32mI (126641) DS18B20: Temperature: 33.81°C[0m
+[0;33mW (126855) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (126855) RELAY_CONTROL: Fan Disabled[0m
+[0;32mI (127558) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (127558) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (127560) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+0.06,(33.81),-0.06[0;32mI (127696) DS18B20: Temperature: 33.75°C[0m
+0.00,(33.75),-0.06[0;32mI (128752) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (129355) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (129355) RELAY_CONTROL: Fan Disabled[0m
+0.06,(33.75),0.00[0;32mI (129807) DS18B20: Temperature: 33.81°C[0m
+0.00,(33.81),0.00[0;32mI (130863) DS18B20: Temperature: 33.81°C[0m
+[0;33mW (131855) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (131855) RELAY_CONTROL: Fan Disabled[0m
+0.06,(33.81),-0.06[0;32mI (131919) DS18B20: Temperature: 33.75°C[0m
+[0;32mI (132567) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (132567) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (132569) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+0.00,(33.75),-0.06[0;32mI (132974) DS18B20: Temperature: 33.75°C[0m
+0.00,(33.75),-0.06[0;32mI (134030) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (134355) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (134355) RELAY_CONTROL: Fan Disabled[0m
+0.06,(33.75),0.00[0;32mI (135086) DS18B20: Temperature: 33.81°C[0m
+0.00,(33.81),0.00[0;32mI (136141) DS18B20: Temperature: 33.81°C[0m
+[0;33mW (136855) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (136855) RELAY_CONTROL: Fan Disabled[0m
+0.06,(33.81),-0.06[0;32mI (137196) DS18B20: Temperature: 33.75°C[0m
+[0;32mI (137576) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (137576) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (137578) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+0.00,(33.75),-0.06[0;32mI (138251) DS18B20: Temperature: 33.75°C[0m
+0.00,(33.75),-0.06[0;32mI (139307) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (139355) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (139355) RELAY_CONTROL: Fan Disabled[0m
+0.00,(33.75),-0.06[0;32mI (140362) DS18B20: Temperature: 33.75°C[0m
+0.00,(33.75),-0.06[0;32mI (141417) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (141855) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (141855) RELAY_CONTROL: Fan Disabled[0m
+0.00,(33.75),-0.06[0;32mI (142472) DS18B20: Temperature: 33.75°C[0m
+[0;32mI (142585) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (142585) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (142587) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+0.06,(33.75),0.00[0;32mI (143527) DS18B20: Temperature: 33.81°C[0m
+[0;33mW (144355) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (144355) RELAY_CONTROL: Fan Disabled[0m
+0.00,(33.81),0.00[0;32mI (144583) DS18B20: Temperature: 33.81°C[0m
+0.00,(33.81),0.00[0;32mI (145639) DS18B20: Temperature: 33.81°C[0m
+0.06,(33.81),-0.06[0;32mI (146695) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (146855) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (146855) RELAY_CONTROL: Fan Disabled[0m
+[0;32mI (147594) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (147594) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (147596) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+0.06,(33.75),0.00[0;32mI (147750) DS18B20: Temperature: 33.81°C[0m
+0.06,(33.81),-0.06[0;32mI (148806) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (149355) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (149355) RELAY_CONTROL: Fan Disabled[0m
+0.00,(33.75),-0.06[0;32mI (149861) DS18B20: Temperature: 33.75°C[0m
+0.00,(33.75),-0.06[0;32mI (150916) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (151855) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (151855) RELAY_CONTROL: Fan Disabled[0m
+0.00,(33.75),-0.06[0;32mI (151971) DS18B20: Temperature: 33.75°C[0m
+[0;32mI (152603) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (152603) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (152605) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+0.00,(33.75),-0.06[0;32mI (153026) DS18B20: Temperature: 33.75°C[0m
+0.00,(33.75),-0.06[0;32mI (154082) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (154355) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (154355) RELAY_CONTROL: Fan Disabled[0m
+0.00,(33.75),-0.06[0;32mI (155137) DS18B20: Temperature: 33.75°C[0m
+0.00,(33.75),-0.06[0;32mI (156192) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (156855) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (156855) RELAY_CONTROL: Fan Disabled[0m
+0.00,(33.75),-0.06[0;32mI (157248) DS18B20: Temperature: 33.75°C[0m
+[0;32mI (157612) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (157612) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (157614) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+0.00,(33.75),-0.06[0;32mI (158303) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (159355) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (159355) RELAY_CONTROL: Fan Disabled[0m
+0.00,(33.75),-0.06[0;32mI (159359) DS18B20: Temperature: 33.75°C[0m
+0.00,(33.75),-0.06[0;32mI (160414) DS18B20: Temperature: 33.75°C[0m
+0.00,(33.75),-0.06[0;32mI (161469) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (161855) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (161855) RELAY_CONTROL: Fan Disabled[0m
+0.06,(33.75),0.00[0;32mI (162525) DS18B20: Temperature: 33.81°C[0m
+[0;32mI (162621) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (162621) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (162623) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+0.00,(33.81),0.00[0;32mI (163580) DS18B20: Temperature: 33.81°C[0m
+[0;33mW (164355) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (164355) RELAY_CONTROL: Fan Disabled[0m
+0.06,(33.81),-0.06[0;32mI (164635) DS18B20: Temperature: 33.75°C[0m
+0.00,(33.75),-0.06[0;32mI (165690) DS18B20: Temperature: 33.75°C[0m
+0.00,(33.75),-0.06[0;32mI (166745) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (166855) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (166855) RELAY_CONTROL: Fan Disabled[0m
+[0;32mI (167630) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (167630) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (167632) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+0.00,(33.75),-0.06[0;32mI (167800) DS18B20: Temperature: 33.75°C[0m
+0.00,(33.75),-0.06[0;32mI (168856) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (169355) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (169355) RELAY_CONTROL: Fan Disabled[0m
+0.00,(33.75),-0.06[0;32mI (169911) DS18B20: Temperature: 33.75°C[0m
+0.00,(33.75),-0.06[0;32mI (170966) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (171855) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (171855) RELAY_CONTROL: Fan Disabled[0m
+33.81,(33.75),-33.88[0;32mI (172021) DS18B20: Temperature: 33.75°C[0m
+[0;32mI (172639) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (172639) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (172641) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+0.00,(33.75),0.00[0;32mI (173077) DS18B20: Temperature: 33.75°C[0m
+0.00,(33.75),0.00[0;32mI (174133) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (174355) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (174355) RELAY_CONTROL: Fan Disabled[0m
+0.00,(33.75),0.00[0;32mI (175189) DS18B20: Temperature: 33.75°C[0m
+0.00,(33.75),0.00[0;32mI (176244) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (176855) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (176855) RELAY_CONTROL: Fan Disabled[0m
+[0;31mE (177298) DS18B20: DS18B20 not detected![0m
+[0;33mW (177298) DS18B20: Failed to read temperature.[0m
+[0;32mI (177648) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (177648) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (177650) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+0.00,(33.75),0.00[0;32mI (178353) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (179355) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (179355) RELAY_CONTROL: Fan Disabled[0m
+0.00,(33.75),0.00[0;32mI (179409) DS18B20: Temperature: 33.75°C[0m
+0.00,(33.75),0.00[0;32mI (180464) DS18B20: Temperature: 33.75°C[0m
+0.00,(33.75),0.00[0;32mI (181519) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (181855) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (181855) RELAY_CONTROL: Fan Disabled[0m
+0.00,(33.75),0.00[0;32mI (182574) DS18B20: Temperature: 33.75°C[0m
+[0;32mI (182657) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (182657) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (182659) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+0.00,(33.75),0.00[0;32mI (183629) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (184355) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (184355) RELAY_CONTROL: Fan Disabled[0m
+0.00,(33.75),0.00[0;32mI (184684) DS18B20: Temperature: 33.75°C[0m
+0.00,(33.75),0.00[0;32mI (185739) DS18B20: Temperature: 33.75°C[0m
+0.00,(33.75),0.00[0;32mI (186794) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (186855) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (186855) RELAY_CONTROL: Fan Disabled[0m
+[0;32mI (187666) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (187666) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (187668) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+0.00,(33.75),0.00[0;32mI (187850) DS18B20: Temperature: 33.75°C[0m
+0.00,(33.75),0.00[0;32mI (188906) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (189355) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (189355) RELAY_CONTROL: Fan Disabled[0m
+0.00,(33.75),0.00[0;32mI (189962) DS18B20: Temperature: 33.75°C[0m
+0.00,(33.75),0.00[0;32mI (191018) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (191855) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (191855) RELAY_CONTROL: Fan Disabled[0m
+0.00,(33.75),0.00[0;32mI (192074) DS18B20: Temperature: 33.75°C[0m
+[0;32mI (192675) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (192675) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (192677) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+0.00,(33.75),0.00[0;32mI (193129) DS18B20: Temperature: 33.75°C[0m
+0.00,(33.75),0.00[0;32mI (194185) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (194355) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (194355) RELAY_CONTROL: Fan Disabled[0m
+0.00,(33.75),0.00[0;32mI (195240) DS18B20: Temperature: 33.75°C[0m
+0.00,(33.75),0.00[0;32mI (196296) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (196855) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (196855) RELAY_CONTROL: Fan Disabled[0m
+0.00,(33.75),0.00[0;32mI (197351) DS18B20: Temperature: 33.75°C[0m
+[0;32mI (197684) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (197684) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (197686) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+0.00,(33.75),0.00[0;32mI (198406) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (199355) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (199355) RELAY_CONTROL: Fan Disabled[0m
+0.00,(33.75),0.00[0;32mI (199462) DS18B20: Temperature: 33.75°C[0m
+0.00,(33.75),0.00[0;32mI (200518) DS18B20: Temperature: 33.75°C[0m
+0.00,(33.75),0.00[0;32mI (201573) DS18B20: Temperature: 33.75°C[0m
+[0;33mW (201855) RELAY_CONTROL: Temp Pad Disabled[0m
+[0;33mW (201855) RELAY_CONTROL: Fan Disabled[0m
+0.00,(33.75),0.00[0;32mI (202628) DS18B20: Temperature: 33.75°C[0m
+[0;32mI (202693) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (202693) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (202695) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m

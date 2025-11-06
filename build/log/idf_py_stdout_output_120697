@@ -1,0 +1,195 @@
+0 not detected![0m
+[0;33mW (24594) DS18B20: Failed to read te20: Failed to read temperature.[0m
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x1b (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:7176
+load:0x40078000,len:15564
+ho 0 tail 12 room 4
+load:0x40080400,len:4
+load:0x40080404,len:3904
+entry 0x40080640
+[0;32mI (31) boot: ESP-IDF v5.3 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Feb 16 2025 22:19:39[0m
+[0;32mI (31) boot: Multicore bootloader[0m
+[0;32mI (35) boot: chip revision: v3.0[0m
+[0;32mI (39) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (44) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (48) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (53) boot: Enabling RNG early entropy source...[0m
+[0;32mI (58) boot: Partition Table:[0m
+[0;32mI (62) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (69) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (76) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (84) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (91) boot:  3 spiffs           Unknown data     01 82 00110000 00080000[0m
+[0;32mI (99) boot: End of partition table[0m
+[0;32mI (103) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=27bfch (162812) map[0m
+[0;32mI (167) esp_image: segment 1: paddr=00037c24 vaddr=3ffb0000 size=03ed4h ( 16084) load[0m
+[0;32mI (174) esp_image: segment 2: paddr=0003bb00 vaddr=40080000 size=04518h ( 17688) load[0m
+[0;32mI (181) esp_image: segment 3: paddr=00040020 vaddr=400d0020 size=9726ch (619116) map[0m
+[0;32mI (394) esp_image: segment 4: paddr=000d7294 vaddr=40084518 size=12d18h ( 77080) load[0m
+[0;32mI (436) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (436) boot: Disabling RNG early entropy source...[0m
+[0;32mI (448) cpu_start: Multicore app[0m
+[0;32mI (456) cpu_start: Pro cpu start user code[0m
+[0;32mI (456) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (456) app_init: Application information:[0m
+[0;32mI (459) app_init: Project name:     smart_bottle[0m
+[0;32mI (465) app_init: App version:      1[0m
+[0;32mI (469) app_init: Compile time:     Feb 16 2025 22:26:41[0m
+[0;32mI (475) app_init: ELF file SHA256:  23fcddc30...[0m
+[0;32mI (480) app_init: ESP-IDF:          v5.3[0m
+[0;32mI (485) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (490) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (495) efuse_init: Chip rev:         v3.0[0m
+[0;32mI (500) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (507) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (513) heap_init: At 3FFB81A8 len 00027E58 (159 KiB): DRAM[0m
+[0;32mI (519) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (525) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (532) heap_init: At 40097230 len 00008DD0 (35 KiB): IRAM[0m
+[0;32mI (539) spi_flash: detected chip: generic[0m
+[0;32mI (543) spi_flash: flash io: dio[0m
+[0;33mW (546) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (561) main_task: Started on CPU0[0m
+[0;32mI (565) main_task: Calling app_main()[0m
+[0;31mE (587) DS18B20: DS18B20 not detected![0m
+[0;31mE (589) DS18B20: DS18B20 not detected![0m
+[0;31mE (590) DS18B20: DS18B20 not detected![0m
+[0;31mE (591) DS18B20: DS18B20 not detected![0m
+[0;31mE (595) DS18B20: DS18B20 not detected![0m
+[0;31mE (600) DS18B20: DS18B20 not detected![0m
+[0;31mE (604) DS18B20: DS18B20 not detected![0m
+[0;31mE (608) DS18B20: DS18B20 not detected![0m
+[0;31mE (613) DS18B20: DS18B20 not detected![0m
+[0;31mE (617) DS18B20: DS18B20 not detected![0m
+[0;31mE (622) DS18B20: DS18B20 not detected![0m
+[0;31mE (626) DS18B20: DS18B20 not detected![0m
+[0;31mE (631) DS18B20: DS18B20 not detected![0m
+[0;31mE (635) DS18B20: DS18B20 not detected![0m
+[0;31mE (639) DS18B20: DS18B20 not detected![0m
+[0;31mE (644) DS18B20: DS18B20 not detected![0m
+[0;31mE (648) DS18B20: DS18B20 not detected![0m
+[0;31mE (653) DS18B20: DS18B20 not detected![0m
+[0;31mE (657) DS18B20: DS18B20 not detected![0m
+[0;31mE (662) DS18B20: DS18B20 not detected![0m
+[0;31mE (666) DS18B20: DS18B20 not detected![0m
+[0;31mE (670) DS18B20: DS18B20 not detected![0m
+[0;31mE (675) DS18B20: DS18B20 not detected![0m
+[0;31mE (679) DS18B20: DS18B20 not detected![0m
+[0;31mE (684) DS18B20: DS18B20 not detected![0m
+[0;31mE (688) DS18B20: DS18B20 not detected![0m
+[0;31mE (693) DS18B20: DS18B20 not detected![0m
+[0;31mE (697) DS18B20: DS18B20 not detected![0m
+[0;31mE (701) DS18B20: DS18B20 not detected![0m
+[0;31mE (706) DS18B20: DS18B20 not detected![0m
+[0;31mE (710) DS18B20: DS18B20 not detected![0m
+[0;31mE (715) DS18B20: DS18B20 not detected![0m
+[0;31mE (719) DS18B20: DS18B20 not detected![0m
+[0;31mE (724) DS18B20: DS18B20 not detected![0m
+[0;31mE (728) DS18B20: DS18B20 not detected![0m
+[0;31mE (732) DS18B20: DS18B20 not detected![0m
+[0;31mE (737) DS18B20: DS18B20 not detected![0m
+[0;31mE (741) DS18B20: DS18B20 not detected![0m
+[0;31mE (746) DS18B20: DS18B20 not detected![0m
+[0;31mE (750) DS18B20: DS18B20 not detected![0m
+[0;31mE (755) DS18B20: DS18B20 not detected![0m
+[0;31mE (759) DS18B20: DS18B20 not detected![0m
+[0;31mE (763) DS18B20: DS18B20 not detected![0m
+[0;31mE (768) DS18B20: DS18B20 not detected![0m
+[0;31mE (772) DS18B20: DS18B20 not detected![0m
+[0;31mE (777) DS18B20: DS18B20 not detected![0m
+[0;31mE (781) DS18B20: DS18B20 not detected![0m
+[0;31mE (786) DS18B20: DS18B20 not detected![0m
+[0;31mE (790) DS18B20: DS18B20 not detected![0m
+[0;31mE (794) DS18B20: DS18B20 not detected![0m
+[0;31mE (799) DS18B20: DS18B20 not detected![0m
+[0;31mE (803) DS18B20: DS18B20 not detected![0m
+[0;31mE (808) DS18B20: DS18B20 not detected![0m
+[0;31mE (812) DS18B20: DS18B20 not detected![0m
+[0;31mE (1572) DS18B20: DS18B20 not detected![0m
+[0;33mW (1572) DS18B20: Failed to read temperature.[0m
+[0;32mI (1572) SPIFFS: Initializing SPIFFS[0m
+[0;32mI (1613) SPIFFS: SPIFFS mounted successfully![0m
+[0;31mE (2091) SPIFFS: Identical file found as /spiffs/index.html[0m
+[0;32mI (2134) SPIFFS: Total space: 474641 bytes, Used space: 14558 bytes[0m
+[0;32mI (2150) SPIFFS: Found file: index.html[0m
+[0;32mI (2158) SPIFFS: SPIFFS initialized successfully[0m
+[0;32mI (2158) CAPTIVE_PORTAL: Setting up Wi-Fi AP...[0m
+[0;32mI (2161) wifi:wifi driver task: 3ffc1cd8, prio:23, stack:6656, core=0[0m
+[0;32mI (2173) wifi:wifi firmware version: 0caa81945[0m
+[0;32mI (2173) wifi:wifi certification version: v7.0[0m
+[0;32mI (2174) wifi:config NVS flash: enabled[0m
+[0;32mI (2175) wifi:config nano formating: disabled[0m
+[0;32mI (2180) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (2185) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (2189) wifi:Init management short buffer num: 32[0m
+[0;32mI (2193) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (2197) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (2201) wifi:Init static rx buffer num: 10[0m
+[0;32mI (2205) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (2210) wifi_init: rx ba win: 6[0m
+[0;32mI (2213) wifi_init: accept mbox: 6[0m
+[0;32mI (2217) wifi_init: tcpip mbox: 32[0m
+[0;32mI (2221) wifi_init: udp mbox: 6[0m
+[0;32mI (2225) wifi_init: tcp mbox: 6[0m
+[0;32mI (2229) wifi_init: tcp tx win: 5760[0m
+[0;32mI (2233) wifi_init: tcp rx win: 5760[0m
+[0;32mI (2237) wifi_init: tcp mss: 1440[0m
+[0;32mI (2241) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (2246) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (2256) phy_init: phy_version 4830,54550f7,Jun 20 2024,14:22:08[0m
+[0;32mI (2341) wifi:mode : softAP (40:91:51:fc:68:d5)[0m
+[0;32mI (2343) wifi:Total power save buffer number: 16[0m
+[0;32mI (2343) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (2344) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (2349) CAPTIVE_PORTAL: Wi-Fi AP started with SSID: CaptivePortal_www.smart.bottle[0m
+[0;32mI (2351) esp_netif_lwip: DHCP server started on interface WIFI_AP_DEF with IP: 192.168.4.1[0m
+[0;32mI (2366) CAPTIVE_PORTAL: SoftAP IP: 192.168.4.1[0m
+[0;32mI (2371) CAPTIVE_PORTAL: DNS server started.[0m
+[0;32mI (2379) WEBSOCKET: WebSocket handler registered at /ws[0m
+[0;32mI (2381) CAPTIVE_PORTAL: Captive Portal Running![0m
+[0;32mI (2387) main_task: Returned from app_main()[0m
+[0;32mI (2388) CAPTIVE_PORTAL: Binding DNS server to AP IP: 192.168.4.1[0m
+[0;32mI (2398) CAPTIVE_PORTAL: SERVER IP:192.168.4.1:53  len:16 [0m
+[0;32mI (2405) CAPTIVE_PORTAL: Binding SUCCESS![0m
+[0;32mI (2409) CAPTIVE_PORTAL: DNS Server started on port 53[0m
+[0;32mI (2415) CAPTIVE_PORTAL: Server bound to 192.168.4.1:53[0m
+[0;32mI (2421) CAPTIVE_PORTAL: DNS Server started on AP interface, IP: 192.168.4.1, Port: 53[0m
+[0;32mI (2430) CAPTIVE_PORTAL: Network Mask: 255.255.255.0[0m
+[0;32mI (2435) CAPTIVE_PORTAL: DNS IP 192.168.4.1:53[0m
+[0;32mI (2441) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+704.12,(704.06),-704.12[0;32mI (2643) DS18B20: Temperature: 704.06°C[0m
+[0;31mE (2944) DS18B20: DS18B20 not detected![0m
+[0;33mW (2944) DS18B20: Failed to read temperature.[0m
+[0;31mE (3245) DS18B20: DS18B20 not detected![0m
+[0;33mW (3245) DS18B20: Failed to read temperature.[0m
+704.12,(704.06),-704.12[0;32mI (4300) DS18B20: Temperature: 704.06°C[0m
+704.12,(704.06),-704.12[0;32mI (5356) DS18B20: Temperature: 704.06°C[0m
+[0;31mE (5658) DS18B20: DS18B20 not detected![0m
+[0;33mW (5658) DS18B20: Failed to read temperature.[0m
+704.12,(704.06),-704.12[0;32mI (6713) DS18B20: Temperature: 704.06°C[0m
+[0;32mI (7448) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (7448) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (7450) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+[0;31mE (7767) DS18B20: DS18B20 not detected![0m
+[0;33mW (7767) DS18B20: Failed to read temperature.[0m
+[0;31mE (8068) DS18B20: DS18B20 not detected![0m
+[0;33mW (8068) DS18B20: Failed to read temperature.[0m
+[0;31mE (8369) DS18B20: DS18B20 not detected![0m
+[0;33mW (8369) DS18B20: Failed to read temperature.[0m
+704.12,(704.06),-704.12[0;32mI (9424) DS18B20: Temperature: 704.06°C[0m
+704.12,(704.06),-704.12[0;32mI (10480) DS18B20: Temperature: 704.06°C[0m
+671.12,(704.06),-671.12[0;32mI (11536) DS18B20: Temperature: 704.06°C[0m
+[0;32mI (12457) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (12457) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (12459) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+704.12,(704.06),-704.12[0;32mI (12592) DS18B20: Temperature: 704.06°C[0m
+[0;31mE (12894) DS18B20: DS18B20 not detected![0m
+[0;33mW (12894) DS18B20: Failed to read temperature.[0m
+[0;31mE (13195) DS18B20: DS18B20 not detected![0m
+[0;33mW (13195) DS18B20: Failed to read temperature.[0m

@@ -1,0 +1,18 @@
+[1/9] Performing build step for 'bootloader'
+[1/1] cd /home/ritam/esp/smart_bottle/build/bootloader/esp-idf/esptool_py && /home/ritam/.espressif/python_env/idf5.3_py3.10_env/bin/python /home/ritam/esp/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x1000 /home/ritam/esp/smart_bottle/build/bootloader/bootloader.bin
+Bootloader binary size 0x6880 bytes. 0x780 bytes (7%) free.
+[2/7] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/captive_portal.c.obj
+[3/7] Linking C static library esp-idf/main/libmain.a
+[4/7] Generating ld/sections.ld
+info: INFO: Symbol IDF_TARGET_LINUX defined in multiple locations (see below). Please check if this is a correct behavior or a random name match:
+    /home/ritam/esp/esp-idf/Kconfig:78
+    /home/ritam/esp/esp-idf/Kconfig:162
+[5/7] Linking CXX executable smart_bottle.elf
+[6/7] Generating binary image from built executable
+esptool.py v4.8.1
+Creating esp32 image...
+Merged 2 ELF sections
+Successfully created esp32 image.
+Generated /home/ritam/esp/smart_bottle/build/smart_bottle.bin
+[7/7] cd /home/ritam/esp/smart_bottle/build/esp-idf/esptool_py && /home/ritam/.espressif/python_env/idf5.3_py3.10_env/bin/python /home/ritam/esp/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app /home/ritam/esp/smart_bottle/build/partition_table/partition-table.bin /home/ritam/esp/smart_bottle/build/smart_bottle.bin
+smart_bottle.bin binary size 0xd7430 bytes. Smallest app partition is 0x100000 bytes. 0x28bd0 bytes (16%) free.

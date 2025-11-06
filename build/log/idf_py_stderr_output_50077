@@ -1,0 +1,27 @@
+[0;33m--- esp-idf-monitor 1.5.0 on /dev/ttyACM0 115200[0m
+[0;33m--- Quit: Ctrl+] | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H[0m
+[0;33m--- 0x40080400: _init at ??:?
+[0m
+[0;33m--- 0x400e21eb: task_wdt_timeout_handling at /home/ritam/esp/esp-idf/components/esp_system/task_wdt/task_wdt.c:434
+0x400e25b0: task_wdt_isr at /home/ritam/esp/esp-idf/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at /home/ritam/esp/esp-idf/components/xtensa/xtensa_vectors.S:1240
+0x40008541: ets_delay_us in ROM
+0x400da269: ds18b20_reset at /home/ritam/esp/smart_bottle/main/sensor.c:23
+0x400da33f: ds18b20_get_temp at /home/ritam/esp/smart_bottle/main/sensor.c:71
+0x400da3e4: ds18b20_init at /home/ritam/esp/smart_bottle/main/sensor.c:103
+0x400d8f08: app_main at /home/ritam/esp/smart_bottle/main/smart_bottle.c:20
+0x401651eb: main_task at /home/ritam/esp/esp-idf/components/freertos/app_startup.c:208
+0x40089ebe: vPortTaskWrapper at /home/ritam/esp/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400e21eb: task_wdt_timeout_handling at /home/ritam/esp/esp-idf/components/esp_system/task_wdt/task_wdt.c:434
+0x400e25b0: task_wdt_isr at /home/ritam/esp/esp-idf/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at /home/ritam/esp/esp-idf/components/xtensa/xtensa_vectors.S:1240
+0x40008541: ets_delay_us in ROM
+0x400da291: ds18b20_reset at /home/ritam/esp/smart_bottle/main/sensor.c:29
+0x400da33f: ds18b20_get_temp at /home/ritam/esp/smart_bottle/main/sensor.c:71
+0x400da3e4: ds18b20_init at /home/ritam/esp/smart_bottle/main/sensor.c:103
+0x400d8f08: app_main at /home/ritam/esp/smart_bottle/main/smart_bottle.c:20
+0x401651eb: main_task at /home/ritam/esp/esp-idf/components/freertos/app_startup.c:208
+0x40089ebe: vPortTaskWrapper at /home/ritam/esp/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0m

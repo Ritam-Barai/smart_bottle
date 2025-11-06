@@ -1,0 +1,10 @@
+info: INFO: Symbol IDF_TARGET_LINUX defined in multiple locations (see below). Please check if this is a correct behavior or a random name match:
+    /home/ritam/esp/esp-idf/Kconfig:162
+    /home/ritam/esp/esp-idf/Kconfig:78
+ESP Insights Project commit: HEAD-HASH-NOTFOUND
+ESP RainMaker Project commit: HEAD-HASH-NOTFOUND
+CMake Error at managed_components/espressif__arduino-esp32/CMakeLists.txt:371 (message):
+  esp32-arduino requires CONFIG_FREERTOS_HZ=1000 (currently 100)
+
+
+ninja: error: rebuilding 'build.ninja': subcommand failed

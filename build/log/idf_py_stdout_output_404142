@@ -1,0 +1,70 @@
+[0/1] Re-running CMake...
+-- git rev-parse returned 'fatal: not a git repository (or any of the parent directories): .git'
+-- Could not use 'git describe' to determine PROJECT_VER.
+-- Building ESP-IDF components for target esp32
+NOTICE: Dependencies lock doesn't exist, solving dependencies.
+NOTICE: Skipping optional dependency: espressif/esp-sr
+NOTICE: Skipping optional dependency: espressif/esp_hosted
+NOTICE: Skipping optional dependency: espressif/esp_wifi_remote
+.......NOTICE: Skipping optional dependency: espressif/esp-sr
+.......NOTICE: Skipping optional dependency: espressif/esp_hosted
+..................NOTICE: Skipping optional dependency: espressif/esp_wifi_remote
+.......NOTICE: Skipping optional dependency: espressif/esp-sr
+NOTICE: Skipping optional dependency: espressif/esp_hosted
+NOTICE: Skipping optional dependency: espressif/esp_wifi_remote
+..NOTICE: Skipping optional dependency: espressif/esp-sr
+....NOTICE: Skipping optional dependency: espressif/esp_hosted
+.......NOTICE: Skipping optional dependency: espressif/esp_wifi_remote
+......NOTICE: Updating lock file at /home/ritam/esp/smart_bottle/dependencies.lock
+NOTICE: Processing 28 dependencies:
+NOTICE: [1/28] chmorgan/esp-libhelix-mp3 (1.0.3)
+NOTICE: [2/28] esp32async/asynctcp (3.3.5)
+NOTICE: [3/28] espressif/arduino-esp32 (3.1.2)
+NOTICE: [4/28] espressif/cbor (0.6.0~1)
+NOTICE: [5/28] espressif/esp-dsp (1.5.2)
+NOTICE: [6/28] espressif/esp-modbus (1.0.17)
+NOTICE: [7/28] espressif/esp-serial-flasher (0.0.11)
+NOTICE: [8/28] espressif/esp-zboss-lib (1.6.0)
+NOTICE: [9/28] espressif/esp-zigbee-lib (1.6.0)
+NOTICE: [10/28] espressif/esp_diag_data_store (1.0.1)
+NOTICE: [11/28] espressif/esp_diagnostics (1.0.2)
+NOTICE: [12/28] espressif/esp_insights (1.0.1)
+NOTICE: [13/28] espressif/esp_modem (1.3.0)
+NOTICE: [14/28] espressif/esp_rainmaker (1.5.0)
+NOTICE: [15/28] espressif/esp_rcp_update (1.2.0)
+NOTICE: [16/28] espressif/esp_schedule (1.2.0)
+NOTICE: [17/28] espressif/esp_secure_cert_mgr (2.5.0)
+NOTICE: [18/28] espressif/jsmn (1.1.0)
+NOTICE: [19/28] espressif/json_generator (1.1.2)
+NOTICE: [20/28] espressif/json_parser (1.0.3)
+NOTICE: [21/28] espressif/libsodium (1.0.20~2)
+NOTICE: [22/28] espressif/mdns (1.6.0)
+NOTICE: [23/28] espressif/network_provisioning (1.0.2)
+NOTICE: [24/28] espressif/qrcode (0.1.0~2)
+NOTICE: [25/28] espressif/rmaker_common (1.4.6)
+NOTICE: [26/28] joltwallet/littlefs (1.16.4)
+NOTICE: [27/28] zorxx/dht (1.0.1)
+NOTICE: [28/28] idf (5.3.0)
+-- DEBUG: Use esp-modbus component folder: /home/ritam/esp/smart_bottle/managed_components/espressif__esp-modbus.
+NOTICE: Skipping optional dependency: espressif/esp-sr
+NOTICE: Skipping optional dependency: espressif/esp_hosted
+NOTICE: Skipping optional dependency: espressif/esp_wifi_remote
+-- Project sdkconfig file /home/ritam/esp/smart_bottle/sdkconfig
+-- Compiler supported targets: xtensa-esp-elf
+-- App "smart_bottle" version: 1
+-- Adding linker script /home/ritam/esp/smart_bottle/build/esp-idf/esp_system/ld/memory.ld
+-- Adding linker script /home/ritam/esp/smart_bottle/build/esp-idf/esp_system/ld/sections.ld.in
+-- Adding linker script /home/ritam/esp/esp-idf/components/esp_rom/esp32/ld/esp32.rom.ld
+-- Adding linker script /home/ritam/esp/esp-idf/components/esp_rom/esp32/ld/esp32.rom.api.ld
+-- Adding linker script /home/ritam/esp/esp-idf/components/esp_rom/esp32/ld/esp32.rom.libgcc.ld
+-- Adding linker script /home/ritam/esp/esp-idf/components/esp_rom/esp32/ld/esp32.rom.newlib-data.ld
+-- Adding linker script /home/ritam/esp/esp-idf/components/esp_rom/esp32/ld/esp32.rom.syscalls.ld
+-- Adding linker script /home/ritam/esp/esp-idf/components/esp_rom/esp32/ld/esp32.rom.newlib-funcs.ld
+-- Adding linker script /home/ritam/esp/esp-idf/components/soc/esp32/ld/esp32.peripherals.ld
+-- DEBUG: Use esp-modbus component folder: /home/ritam/esp/smart_bottle/managed_components/espressif__esp-modbus.
+-- git rev-parse returned 'fatal: not a git repository (or any of the parent directories): .git'
+-- git rev-parse returned 'fatal: not a git repository (or any of the parent directories): .git'
+-- Configuring incomplete, errors occurred!
+See also "/home/ritam/esp/smart_bottle/build/CMakeFiles/CMakeOutput.log".
+FAILED: build.ninja 
+/usr/bin/cmake --regenerate-during-build -S/home/ritam/esp/smart_bottle -B/home/ritam/esp/smart_bottle/build

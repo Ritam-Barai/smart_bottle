@@ -1,0 +1,1157 @@
+0 not detected![0m
+[0;33mW (14914) DS18B20: Failed to read te to read temperature.[0m
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x1b (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:7176
+load:0x40078000,len:15564
+ho 0 tail 12 room 4
+load:0x40080400,len:4
+load:0x40080404,len:3904
+entry 0x40080640
+[0;32mI (31) boot: ESP-IDF v5.3 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Feb 16 2025 22:19:39[0m
+[0;32mI (31) boot: Multicore bootloader[0m
+[0;32mI (35) boot: chip revision: v3.0[0m
+[0;32mI (39) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (44) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (48) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (53) boot: Enabling RNG early entropy source...[0m
+[0;32mI (58) boot: Partition Table:[0m
+[0;32mI (62) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (69) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (76) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (84) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (91) boot:  3 spiffs           Unknown data     01 82 00110000 00080000[0m
+[0;32mI (99) boot: End of partition table[0m
+[0;32mI (103) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=27bfch (162812) map[0m
+[0;32mI (167) esp_image: segment 1: paddr=00037c24 vaddr=3ffb0000 size=03ed4h ( 16084) load[0m
+[0;32mI (174) esp_image: segment 2: paddr=0003bb00 vaddr=40080000 size=04518h ( 17688) load[0m
+[0;32mI (181) esp_image: segment 3: paddr=00040020 vaddr=400d0020 size=9726ch (619116) map[0m
+[0;32mI (394) esp_image: segment 4: paddr=000d7294 vaddr=40084518 size=12d18h ( 77080) load[0m
+[0;32mI (436) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (436) boot: Disabling RNG early entropy source...[0m
+[0;32mI (448) cpu_start: Multicore app[0m
+[0;32mI (456) cpu_start: Pro cpu start user code[0m
+[0;32mI (456) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (456) app_init: Application information:[0m
+[0;32mI (459) app_init: Project name:     smart_bottle[0m
+[0;32mI (465) app_init: App version:      1[0m
+[0;32mI (469) app_init: Compile time:     Feb 16 2025 22:26:41[0m
+[0;32mI (475) app_init: ELF file SHA256:  23fcddc30...[0m
+[0;32mI (480) app_init: ESP-IDF:          v5.3[0m
+[0;32mI (485) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (490) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (495) efuse_init: Chip rev:         v3.0[0m
+[0;32mI (500) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (507) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (513) heap_init: At 3FFB81A8 len 00027E58 (159 KiB): DRAM[0m
+[0;32mI (519) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (525) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (532) heap_init: At 40097230 len 00008DD0 (35 KiB): IRAM[0m
+[0;32mI (539) spi_flash: detected chip: generic[0m
+[0;32mI (543) spi_flash: flash io: dio[0m
+[0;33mW (546) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (561) main_task: Started on CPU0[0m
+[0;32mI (565) main_task: Calling app_main()[0m
+[0;32mI (1343) SPIFFS: Initializing SPIFFS[0m
+[0;32mI (1381) SPIFFS: SPIFFS mounted successfully![0m
+[0;31mE (1856) SPIFFS: Identical file found as /spiffs/index.html[0m
+[0;32mI (1897) SPIFFS: Total space: 474641 bytes, Used space: 14558 bytes[0m
+[0;32mI (1913) SPIFFS: Found file: index.html[0m
+[0;32mI (1923) SPIFFS: SPIFFS initialized successfully[0m
+[0;32mI (1923) CAPTIVE_PORTAL: Setting up Wi-Fi AP...[0m
+[0;32mI (1926) wifi:wifi driver task: 3ffc1ce4, prio:23, stack:6656, core=0[0m
+[0;32mI (1938) wifi:wifi firmware version: 0caa81945[0m
+[0;32mI (1938) wifi:wifi certification version: v7.0[0m
+[0;32mI (1939) wifi:config NVS flash: enabled[0m
+[0;32mI (1940) wifi:config nano formating: disabled[0m
+[0;32mI (1945) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (1950) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (1954) wifi:Init management short buffer num: 32[0m
+[0;32mI (1958) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (1962) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (1966) wifi:Init static rx buffer num: 10[0m
+[0;32mI (1970) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (1975) wifi_init: rx ba win: 6[0m
+[0;32mI (1978) wifi_init: accept mbox: 6[0m
+[0;32mI (1982) wifi_init: tcpip mbox: 32[0m
+[0;32mI (1986) wifi_init: udp mbox: 6[0m
+[0;32mI (1990) wifi_init: tcp mbox: 6[0m
+[0;32mI (1994) wifi_init: tcp tx win: 5760[0m
+[0;32mI (1998) wifi_init: tcp rx win: 5760[0m
+[0;32mI (2002) wifi_init: tcp mss: 1440[0m
+[0;32mI (2006) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (2011) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (2022) phy_init: phy_version 4830,54550f7,Jun 20 2024,14:22:08[0m
+[0;31mE (2094) DS18B20: DS18B20 not detected![0m
+[0;33mW (2095) DS18B20: Failed to read temperature.[0m
+[0;32mI (2106) wifi:mode : softAP (40:91:51:fc:68:d5)[0m
+[0;32mI (2108) wifi:Total power save buffer number: 16[0m
+[0;32mI (2108) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (2109) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (2114) CAPTIVE_PORTAL: Wi-Fi AP started with SSID: CaptivePortal_www.smart.bottle[0m
+[0;32mI (2116) esp_netif_lwip: DHCP server started on interface WIFI_AP_DEF with IP: 192.168.4.1[0m
+[0;32mI (2131) CAPTIVE_PORTAL: SoftAP IP: 192.168.4.1[0m
+[0;32mI (2136) CAPTIVE_PORTAL: DNS server started.[0m
+[0;32mI (2144) WEBSOCKET: WebSocket handler registered at /ws[0m
+[0;32mI (2146) CAPTIVE_PORTAL: Captive Portal Running![0m
+[0;32mI (2152) CAPTIVE_PORTAL: Binding DNS server to AP IP: 192.168.4.1[0m
+[0;32mI (2158) CAPTIVE_PORTAL: SERVER IP:192.168.4.1:53  len:16 [0m
+[0;32mI (2165) CAPTIVE_PORTAL: Binding SUCCESS![0m
+[0;32mI (2169) CAPTIVE_PORTAL: DNS Server started on port 53[0m
+[0;32mI (2175) CAPTIVE_PORTAL: Server bound to 192.168.4.1:53[0m
+[0;32mI (2181) CAPTIVE_PORTAL: DNS Server started on AP interface, IP: 192.168.4.1, Port: 53[0m
+[0;32mI (2190) CAPTIVE_PORTAL: Network Mask: 255.255.255.0[0m
+[0;32mI (2195) CAPTIVE_PORTAL: DNS IP 192.168.4.1:53[0m
+[0;32mI (2201) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+[0;32mI (2208) main_task: Returned from app_main()[0m
+32.69,(32.62),-32.69[0;32mI (3151) DS18B20: Temperature: 32.62°C[0m
+32.69,(32.62),-32.69[0;32mI (4208) DS18B20: Temperature: 32.62°C[0m
+[0;31mE (5261) DS18B20: DS18B20 not detected![0m
+[0;33mW (5261) DS18B20: Failed to read temperature.[0m
+[0;31mE (6315) DS18B20: DS18B20 not detected![0m
+[0;33mW (6315) DS18B20: Failed to read temperature.[0m
+[0;32mI (7208) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (7208) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (7210) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+511.94,(32.62),511.94[0;32mI (7372) DS18B20: Temperature: 32.62°C[0m
+0.06,(32.62),-0.06[0;32mI (8428) DS18B20: Temperature: 32.56°C[0m
+16.06,(32.56),16.00[0;32mI (9484) DS18B20: Temperature: 32.56°C[0m
+[0;31mE (9785) DS18B20: DS18B20 not detected![0m
+[0;33mW (9785) DS18B20: Failed to read temperature.[0m
+[0;31mE (10087) DS18B20: DS18B20 not detected![0m
+[0;33mW (10087) DS18B20: Failed to read temperature.[0m
+[0;31mE (10389) DS18B20: DS18B20 not detected![0m
+[0;33mW (10389) DS18B20: Failed to read temperature.[0m
+[0;31mE (10691) DS18B20: DS18B20 not detected![0m
+[0;33mW (10691) DS18B20: Failed to read temperature.[0m
+[0;31mE (10993) DS18B20: DS18B20 not detected![0m
+[0;33mW (10993) DS18B20: Failed to read temperature.[0m
+32.62,(32.56),-32.62[0;32mI (12050) DS18B20: Temperature: 32.56°C[0m
+[0;32mI (12217) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (12217) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (12219) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+[0;31mE (12351) DS18B20: DS18B20 not detected![0m
+[0;33mW (12351) DS18B20: Failed to read temperature.[0m
+[0;31mE (12653) DS18B20: DS18B20 not detected![0m
+[0;33mW (12653) DS18B20: Failed to read temperature.[0m
+[0;31mE (12955) DS18B20: DS18B20 not detected![0m
+[0;33mW (12955) DS18B20: Failed to read temperature.[0m
+[0;31mE (13257) DS18B20: DS18B20 not detected![0m
+[0;33mW (13257) DS18B20: Failed to read temperature.[0m
+[0;31mE (13559) DS18B20: DS18B20 not detected![0m
+[0;33mW (13559) DS18B20: Failed to read temperature.[0m
+[0;31mE (13861) DS18B20: DS18B20 not detected![0m
+[0;33mW (13861) DS18B20: Failed to read temperature.[0m
+[0;31mE (14163) DS18B20: DS18B20 not detected![0m
+[0;33mW (14163) DS18B20: Failed to read temperature.[0m
+[0;31mE (14465) DS18B20: DS18B20 not detected![0m
+[0;33mW (14465) DS18B20: Failed to read temperature.[0m
+[0;31mE (14767) DS18B20: DS18B20 not detected![0m
+[0;33mW (14767) DS18B20: Failed to read temperature.[0m
+[0;31mE (15069) DS18B20: DS18B20 not detected![0m
+[0;33mW (15069) DS18B20: Failed to read temperature.[0m
+32.62,(32.56),-32.62[0;32mI (16126) DS18B20: Temperature: 32.56°C[0m
+[0;31mE (16427) DS18B20: DS18B20 not detected![0m
+[0;33mW (16427) DS18B20: Failed to read temperature.[0m
+[0;31mE (16729) DS18B20: DS18B20 not detected![0m
+[0;33mW (16729) DS18B20: Failed to read temperature.[0m
+[0;31mE (17031) DS18B20: DS18B20 not detected![0m
+[0;33mW (17031) DS18B20: Failed to read temperature.[0m
+[0;32mI (17226) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (17226) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (17228) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+[0;31mE (17333) DS18B20: DS18B20 not detected![0m
+[0;33mW (17333) DS18B20: Failed to read temperature.[0m
+[0;31mE (17635) DS18B20: DS18B20 not detected![0m
+[0;33mW (17635) DS18B20: Failed to read temperature.[0m
+[0;31mE (17937) DS18B20: DS18B20 not detected![0m
+[0;33mW (17937) DS18B20: Failed to read temperature.[0m
+32.62,(32.56),-32.62[0;32mI (18994) DS18B20: Temperature: 32.56°C[0m
+32.62,(32.56),-32.62[0;32mI (20050) DS18B20: Temperature: 32.56°C[0m
+0.06,(32.56),0.06[0;32mI (21106) DS18B20: Temperature: 32.62°C[0m
+0.00,(32.62),0.06[0;32mI (22162) DS18B20: Temperature: 32.62°C[0m
+[0;32mI (22235) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (22235) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (22237) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+0.06,(32.62),0.00[0;32mI (23218) DS18B20: Temperature: 32.56°C[0m
+[0;31mE (24271) DS18B20: DS18B20 not detected![0m
+[0;33mW (24271) DS18B20: Failed to read temperature.[0m
+0.06,(32.56),0.06[0;32mI (25328) DS18B20: Temperature: 32.62°C[0m
+8.00,(32.62),8.06[0;32mI (26384) DS18B20: Temperature: 32.62°C[0m
+[0;32mI (27244) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (27244) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (27246) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+0.00,(32.62),0.00[0;32mI (27440) DS18B20: Temperature: 32.62°C[0m
+0.00,(32.62),0.00[0;32mI (28496) DS18B20: Temperature: 32.62°C[0m
+[0;31mE (28797) DS18B20: DS18B20 not detected![0m
+[0;33mW (28797) DS18B20: Failed to read temperature.[0m
+[0;31mE (29099) DS18B20: DS18B20 not detected![0m
+[0;33mW (29099) DS18B20: Failed to read temperature.[0m
+[0;31mE (29401) DS18B20: DS18B20 not detected![0m
+[0;33mW (29401) DS18B20: Failed to read temperature.[0m
+[0;31mE (29703) DS18B20: DS18B20 not detected![0m
+[0;33mW (29703) DS18B20: Failed to read temperature.[0m
+2.00,(32.62),2.00[0;32mI (30760) DS18B20: Temperature: 34.62°C[0m
+[0;31mE (30760) DS18B20: Failed to update data.[0m
+2.00,(34.62),0.00[0;32mI (31816) DS18B20: Temperature: 32.62°C[0m
+[0;32mI (32253) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (32253) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (32255) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+0.00,(32.62),0.00[0;32mI (32872) DS18B20: Temperature: 32.62°C[0m
+2064.00,(32.62),-2064.00[0;32mI (33928) DS18B20: Temperature: 32.62°C[0m
+0.00,(32.62),0.00[0;32mI (34984) DS18B20: Temperature: 32.62°C[0m
+[0;31mE (36037) DS18B20: DS18B20 not detected![0m
+[0;33mW (36037) DS18B20: Failed to read temperature.[0m
+0.00,(32.62),0.00[0;32mI (37094) DS18B20: Temperature: 32.62°C[0m
+[0;32mI (37262) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (37262) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (37264) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+[0;31mE (37395) DS18B20: DS18B20 not detected![0m
+[0;33mW (37395) DS18B20: Failed to read temperature.[0m
+[0;31mE (37697) DS18B20: DS18B20 not detected![0m
+[0;33mW (37697) DS18B20: Failed to read temperature.[0m
+[0;31mE (38751) DS18B20: DS18B20 not detected![0m
+[0;33mW (38751) DS18B20: Failed to read temperature.[0m
+32.69,(32.62),-32.69[0;32mI (39808) DS18B20: Temperature: 32.62°C[0m
+[0;31mE (40109) DS18B20: DS18B20 not detected![0m
+[0;33mW (40109) DS18B20: Failed to read temperature.[0m
+[0;31mE (40411) DS18B20: DS18B20 not detected![0m
+[0;33mW (40411) DS18B20: Failed to read temperature.[0m
+[0;31mE (40713) DS18B20: DS18B20 not detected![0m
+[0;33mW (40713) DS18B20: Failed to read temperature.[0m
+[0;31mE (41015) DS18B20: DS18B20 not detected![0m
+[0;33mW (41015) DS18B20: Failed to read temperature.[0m
+[0;31mE (41317) DS18B20: DS18B20 not detected![0m
+[0;33mW (41317) DS18B20: Failed to read temperature.[0m
+[0;32mI (42271) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (42271) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (42273) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+32.69,(32.62),-32.69[0;32mI (42374) DS18B20: Temperature: 32.62°C[0m
+32.69,(32.62),-32.69[0;32mI (43430) DS18B20: Temperature: 32.62°C[0m
+[0;31mE (44483) DS18B20: DS18B20 not detected![0m
+[0;33mW (44483) DS18B20: Failed to read temperature.[0m
+[0;31mE (44785) DS18B20: DS18B20 not detected![0m
+[0;33mW (44785) DS18B20: Failed to read temperature.[0m
+[0;31mE (45087) DS18B20: DS18B20 not detected![0m
+[0;33mW (45087) DS18B20: Failed to read temperature.[0m
+[0;31mE (45389) DS18B20: DS18B20 not detected![0m
+[0;33mW (45389) DS18B20: Failed to read temperature.[0m
+[0;31mE (45691) DS18B20: DS18B20 not detected![0m
+[0;33mW (45691) DS18B20: Failed to read temperature.[0m
+[0;31mE (45993) DS18B20: DS18B20 not detected![0m
+[0;33mW (45993) DS18B20: Failed to read temperature.[0m
+[0;31mE (46295) DS18B20: DS18B20 not detected![0m
+[0;33mW (46295) DS18B20: Failed to read temperature.[0m
+[0;31mE (46597) DS18B20: DS18B20 not detected![0m
+[0;33mW (46597) DS18B20: Failed to read temperature.[0m
+[0;32mI (47280) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (47280) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (47282) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+540.50,(32.62),-540.50[0;32mI (47654) DS18B20: Temperature: 32.62°C[0m
+0.00,(32.62),0.00[0;32mI (48710) DS18B20: Temperature: 32.62°C[0m
+[0;31mE (49763) DS18B20: DS18B20 not detected![0m
+[0;33mW (49763) DS18B20: Failed to read temperature.[0m
+0.00,(32.62),0.00[0;32mI (50820) DS18B20: Temperature: 32.62°C[0m
+0.00,(32.62),0.00[0;32mI (51876) DS18B20: Temperature: 32.62°C[0m
+[0;32mI (52289) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (52289) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (52291) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+32.69,(32.62),-32.69[0;32mI (52932) DS18B20: Temperature: 32.62°C[0m
+32.69,(32.62),-32.69[0;32mI (53988) DS18B20: Temperature: 32.62°C[0m
+2064.00,(32.62),-2064.00[0;32mI (55044) DS18B20: Temperature: 32.62°C[0m
+[0;31mE (56097) DS18B20: DS18B20 not detected![0m
+[0;33mW (56097) DS18B20: Failed to read temperature.[0m
+0.06,(32.62),0.06[0;32mI (57154) DS18B20: Temperature: 32.69°C[0m
+[0;32mI (57298) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (57298) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (57300) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+0.00,(32.69),0.06[0;32mI (58210) DS18B20: Temperature: 32.69°C[0m
+2048.00,(32.69),-2047.94[0;32mI (59266) DS18B20: Temperature: 32.69°C[0m
+0.06,(32.69),-0.06[0;32mI (60322) DS18B20: Temperature: 32.62°C[0m
+[0;31mE (60623) DS18B20: DS18B20 not detected![0m
+[0;33mW (60623) DS18B20: Failed to read temperature.[0m
+0.00,(32.62),-0.06[0;32mI (61680) DS18B20: Temperature: 32.62°C[0m
+[0;31mE (61981) DS18B20: DS18B20 not detected![0m
+[0;33mW (61981) DS18B20: Failed to read temperature.[0m
+[0;32mI (62307) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (62307) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (62309) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+0.06,(32.62),0.00[0;32mI (63038) DS18B20: Temperature: 32.69°C[0m
+0.06,(32.69),-0.06[0;32mI (64094) DS18B20: Temperature: 32.62°C[0m
+[0;31mE (65147) DS18B20: DS18B20 not detected![0m
+[0;33mW (65147) DS18B20: Failed to read temperature.[0m
+[0;31mE (65449) DS18B20: DS18B20 not detected![0m
+[0;33mW (65449) DS18B20: Failed to read temperature.[0m
+[0;31mE (66503) DS18B20: DS18B20 not detected![0m
+[0;33mW (66503) DS18B20: Failed to read temperature.[0m
+[0;32mI (67316) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (67316) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (67318) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+[0;31mE (67557) DS18B20: DS18B20 not detected![0m
+[0;33mW (67557) DS18B20: Failed to read temperature.[0m
+0.00,(32.62),-0.06[0;32mI (68614) DS18B20: Temperature: 32.62°C[0m
+2048.00,(32.62),-2048.06[0;32mI (69670) DS18B20: Temperature: 32.62°C[0m
+[0;31mE (69971) DS18B20: DS18B20 not detected![0m
+[0;33mW (69971) DS18B20: Failed to read temperature.[0m
+32.69,(32.62),-32.69[0;32mI (71028) DS18B20: Temperature: 32.62°C[0m
+[0;31mE (71329) DS18B20: DS18B20 not detected![0m
+[0;33mW (71329) DS18B20: Failed to read temperature.[0m
+[0;32mI (72325) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (72325) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (72327) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+2064.38,(32.62),-2064.38[0;32mI (72386) DS18B20: Temperature: 32.62°C[0m
+32.69,(32.62),-32.69[0;32mI (73442) DS18B20: Temperature: 32.62°C[0m
+32.69,(32.62),-32.69[0;32mI (74498) DS18B20: Temperature: 32.62°C[0m
+[0;31mE (74799) DS18B20: DS18B20 not detected![0m
+[0;33mW (74799) DS18B20: Failed to read temperature.[0m
+[0;31mE (75101) DS18B20: DS18B20 not detected![0m
+[0;33mW (75101) DS18B20: Failed to read temperature.[0m
+[0;31mE (75403) DS18B20: DS18B20 not detected![0m
+[0;33mW (75403) DS18B20: Failed to read temperature.[0m
+[0;31mE (75705) DS18B20: DS18B20 not detected![0m
+[0;33mW (75705) DS18B20: Failed to read temperature.[0m
+[0;31mE (76007) DS18B20: DS18B20 not detected![0m
+[0;33mW (76007) DS18B20: Failed to read temperature.[0m
+[0;31mE (76309) DS18B20: DS18B20 not detected![0m
+[0;33mW (76309) DS18B20: Failed to read temperature.[0m
+[0;32mI (77334) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (77334) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (77336) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+420.56,(32.62),-420.56[0;32mI (77366) DS18B20: Temperature: 32.62°C[0m
+[0;31mE (77667) DS18B20: DS18B20 not detected![0m
+[0;33mW (77667) DS18B20: Failed to read temperature.[0m
+32.69,(32.62),-32.69[0;32mI (78724) DS18B20: Temperature: 32.62°C[0m
+540.50,(32.62),-540.50[0;32mI (79780) DS18B20: Temperature: 32.62°C[0m
+0.00,(32.62),0.00[0;32mI (80836) DS18B20: Temperature: 32.62°C[0m
+16.00,(32.62),16.00[0;32mI (81892) DS18B20: Temperature: 32.62°C[0m
+[0;32mI (82343) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (82343) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (82345) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+1763.50,(32.62),1763.50[0;32mI (82948) DS18B20: Temperature: 32.62°C[0m
+0.06,(32.62),0.06[0;32mI (84004) DS18B20: Temperature: 32.69°C[0m
+32.75,(32.69),-32.69[0;32mI (85060) DS18B20: Temperature: 32.69°C[0m
+0.00,(32.69),0.00[0;32mI (86116) DS18B20: Temperature: 32.69°C[0m
+2064.00,(32.69),-2064.00[0;32mI (87172) DS18B20: Temperature: 32.69°C[0m
+[0;32mI (87352) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (87352) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (87354) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+16.00,(32.69),16.00[0;32mI (88228) DS18B20: Temperature: 32.69°C[0m
+[0;31mE (88529) DS18B20: DS18B20 not detected![0m
+[0;33mW (88529) DS18B20: Failed to read temperature.[0m
+0.00,(32.69),0.00[0;32mI (89586) DS18B20: Temperature: 32.69°C[0m
+[0;31mE (90639) DS18B20: DS18B20 not detected![0m
+[0;33mW (90639) DS18B20: Failed to read temperature.[0m
+32.75,(32.69),-32.75[0;32mI (91696) DS18B20: Temperature: 32.69°C[0m
+[0;32mI (92361) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (92361) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (92363) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+0.00,(32.69),0.00[0;32mI (92752) DS18B20: Temperature: 32.69°C[0m
+[0;31mE (93053) DS18B20: DS18B20 not detected![0m
+[0;33mW (93053) DS18B20: Failed to read temperature.[0m
+[0;31mE (94107) DS18B20: DS18B20 not detected![0m
+[0;33mW (94107) DS18B20: Failed to read temperature.[0m
+[0;31mE (94409) DS18B20: DS18B20 not detected![0m
+[0;33mW (94409) DS18B20: Failed to read temperature.[0m
+0.00,(32.69),0.00[0;32mI (95466) DS18B20: Temperature: 32.69°C[0m
+0.00,(32.69),0.00[0;32mI (96522) DS18B20: Temperature: 32.69°C[0m
+[0;32mI (97370) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (97370) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (97372) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+2059.00,(32.69),-2059.00[0;32mI (97578) DS18B20: Temperature: 32.69°C[0m
+[0;31mE (98631) DS18B20: DS18B20 not detected![0m
+[0;33mW (98631) DS18B20: Failed to read temperature.[0m
+4.00,(32.69),4.00[0;32mI (99688) DS18B20: Temperature: 36.69°C[0m
+[0;31mE (99688) DS18B20: Failed to update data.[0m
+[0;31mE (100741) DS18B20: DS18B20 not detected![0m
+[0;33mW (100741) DS18B20: Failed to read temperature.[0m
+[0;31mE (101043) DS18B20: DS18B20 not detected![0m
+[0;33mW (101043) DS18B20: Failed to read temperature.[0m
+[0;31mE (101345) DS18B20: DS18B20 not detected![0m
+[0;33mW (101345) DS18B20: Failed to read temperature.[0m
+[0;31mE (101647) DS18B20: DS18B20 not detected![0m
+[0;33mW (101647) DS18B20: Failed to read temperature.[0m
+[0;31mE (101949) DS18B20: DS18B20 not detected![0m
+[0;33mW (101949) DS18B20: Failed to read temperature.[0m
+[0;31mE (102251) DS18B20: DS18B20 not detected![0m
+[0;33mW (102251) DS18B20: Failed to read temperature.[0m
+[0;32mI (102379) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (102379) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (102381) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+[0;31mE (103305) DS18B20: DS18B20 not detected![0m
+[0;33mW (103305) DS18B20: Failed to read temperature.[0m
+[0;31mE (103607) DS18B20: DS18B20 not detected![0m
+[0;33mW (103607) DS18B20: Failed to read temperature.[0m
+[0;31mE (104661) DS18B20: DS18B20 not detected![0m
+[0;33mW (104661) DS18B20: Failed to read temperature.[0m
+[0;31mE (104963) DS18B20: DS18B20 not detected![0m
+[0;33mW (104963) DS18B20: Failed to read temperature.[0m
+[0;31mE (105265) DS18B20: DS18B20 not detected![0m
+[0;33mW (105265) DS18B20: Failed to read temperature.[0m
+[0;31mE (105567) DS18B20: DS18B20 not detected![0m
+[0;33mW (105567) DS18B20: Failed to read temperature.[0m
+[0;31mE (105869) DS18B20: DS18B20 not detected![0m
+[0;33mW (105869) DS18B20: Failed to read temperature.[0m
+[0;31mE (106171) DS18B20: DS18B20 not detected![0m
+[0;33mW (106171) DS18B20: Failed to read temperature.[0m
+[0;31mE (106473) DS18B20: DS18B20 not detected![0m
+[0;33mW (106473) DS18B20: Failed to read temperature.[0m
+[0;31mE (106775) DS18B20: DS18B20 not detected![0m
+[0;33mW (106775) DS18B20: Failed to read temperature.[0m
+[0;31mE (107077) DS18B20: DS18B20 not detected![0m
+[0;33mW (107077) DS18B20: Failed to read temperature.[0m
+[0;31mE (107379) DS18B20: DS18B20 not detected![0m
+[0;33mW (107379) DS18B20: Failed to read temperature.[0m
+[0;32mI (107388) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (107388) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (107392) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+[0;31mE (107681) DS18B20: DS18B20 not detected![0m
+[0;33mW (107681) DS18B20: Failed to read temperature.[0m
+[0;31mE (107983) DS18B20: DS18B20 not detected![0m
+[0;33mW (107983) DS18B20: Failed to read temperature.[0m
+4.00,(36.69),0.00[0;32mI (109040) DS18B20: Temperature: 32.69°C[0m
+[0;31mE (110093) DS18B20: DS18B20 not detected![0m
+[0;33mW (110093) DS18B20: Failed to read temperature.[0m
+32.75,(32.69),-32.75[0;32mI (111150) DS18B20: Temperature: 32.69°C[0m
+32.75,(32.69),-32.75[0;32mI (112206) DS18B20: Temperature: 32.69°C[0m
+[0;32mI (112398) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (112398) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (112401) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+[0;31mE (112507) DS18B20: DS18B20 not detected![0m
+[0;33mW (112507) DS18B20: Failed to read temperature.[0m
+[0;31mE (112809) DS18B20: DS18B20 not detected![0m
+[0;33mW (112809) DS18B20: Failed to read temperature.[0m
+0.00,(32.69),0.00[0;32mI (113866) DS18B20: Temperature: 32.69°C[0m
+0.00,(32.69),0.00[0;32mI (114922) DS18B20: Temperature: 32.69°C[0m
+[0;31mE (115975) DS18B20: DS18B20 not detected![0m
+[0;33mW (115975) DS18B20: Failed to read temperature.[0m
+32.75,(32.69),-32.75[0;32mI (117032) DS18B20: Temperature: 32.69°C[0m
+[0;31mE (117333) DS18B20: DS18B20 not detected![0m
+[0;33mW (117333) DS18B20: Failed to read temperature.[0m
+[0;32mI (117407) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (117407) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (117409) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+32.75,(32.69),-32.75[0;32mI (118390) DS18B20: Temperature: 32.69°C[0m
+[0;31mE (119443) DS18B20: DS18B20 not detected![0m
+[0;33mW (119443) DS18B20: Failed to read temperature.[0m
+[0;31mE (120497) DS18B20: DS18B20 not detected![0m
+[0;33mW (120497) DS18B20: Failed to read temperature.[0m
+[0;31mE (120799) DS18B20: DS18B20 not detected![0m
+[0;33mW (120799) DS18B20: Failed to read temperature.[0m
+540.56,(32.69),-540.56[0;32mI (121856) DS18B20: Temperature: 32.69°C[0m
+[0;31mE (122157) DS18B20: DS18B20 not detected![0m
+[0;33mW (122157) DS18B20: Failed to read temperature.[0m
+[0;32mI (122416) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (122416) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (122418) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+4.12,(32.69),4.12[0;32mI (123214) DS18B20: Temperature: 36.81°C[0m
+[0;31mE (123214) DS18B20: Failed to update data.[0m
+36.88,(36.81),-32.75[0;32mI (124270) DS18B20: Temperature: 36.81°C[0m
+36.88,(36.81),-36.88[0;32mI (125326) DS18B20: Temperature: 36.81°C[0m
+[0;31mE (125627) DS18B20: DS18B20 not detected![0m
+[0;33mW (125627) DS18B20: Failed to read temperature.[0m
+507.88,(36.81),507.88[0;32mI (126684) DS18B20: Temperature: 36.81°C[0m
+[0;31mE (126985) DS18B20: DS18B20 not detected![0m
+[0;33mW (126985) DS18B20: Failed to read temperature.[0m
+[0;32mI (127425) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (127425) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (127428) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+[0;31mE (128039) DS18B20: DS18B20 not detected![0m
+[0;33mW (128039) DS18B20: Failed to read temperature.[0m
+[0;31mE (128341) DS18B20: DS18B20 not detected![0m
+[0;33mW (128341) DS18B20: Failed to read temperature.[0m
+4.12,(36.81),-4.12[0;32mI (129398) DS18B20: Temperature: 32.69°C[0m
+[0;31mE (129398) DS18B20: Failed to update data.[0m
+32.75,(32.69),-36.88[0;32mI (130454) DS18B20: Temperature: 32.69°C[0m
+[0;31mE (130755) DS18B20: DS18B20 not detected![0m
+[0;33mW (130755) DS18B20: Failed to read temperature.[0m
+[0;31mE (131057) DS18B20: DS18B20 not detected![0m
+[0;33mW (131057) DS18B20: Failed to read temperature.[0m
+1543.88,(32.69),1543.88[0;32mI (132114) DS18B20: Temperature: 32.69°C[0m
+[0;31mE (132415) DS18B20: DS18B20 not detected![0m
+[0;33mW (132415) DS18B20: Failed to read temperature.[0m
+[0;32mI (132434) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (132434) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (132436) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+32.75,(32.69),-32.75[0;32mI (133472) DS18B20: Temperature: 32.69°C[0m
+[0;31mE (133773) DS18B20: DS18B20 not detected![0m
+[0;33mW (133773) DS18B20: Failed to read temperature.[0m
+[0;31mE (134075) DS18B20: DS18B20 not detected![0m
+[0;33mW (134075) DS18B20: Failed to read temperature.[0m
+[0;31mE (134377) DS18B20: DS18B20 not detected![0m
+[0;33mW (134377) DS18B20: Failed to read temperature.[0m
+[0;31mE (134679) DS18B20: DS18B20 not detected![0m
+[0;33mW (134679) DS18B20: Failed to read temperature.[0m
+[0;31mE (134981) DS18B20: DS18B20 not detected![0m
+[0;33mW (134981) DS18B20: Failed to read temperature.[0m
+[0;31mE (135283) DS18B20: DS18B20 not detected![0m
+[0;33mW (135283) DS18B20: Failed to read temperature.[0m
+33.00,(32.69),-33.00[0;32mI (136340) DS18B20: Temperature: 32.69°C[0m
+[0;31mE (136641) DS18B20: DS18B20 not detected![0m
+[0;33mW (136641) DS18B20: Failed to read temperature.[0m
+[0;31mE (136943) DS18B20: DS18B20 not detected![0m
+[0;33mW (136943) DS18B20: Failed to read temperature.[0m
+[0;31mE (137245) DS18B20: DS18B20 not detected![0m
+[0;33mW (137245) DS18B20: Failed to read temperature.[0m
+[0;32mI (137443) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (137443) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (137445) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+[0;31mE (137547) DS18B20: DS18B20 not detected![0m
+[0;33mW (137547) DS18B20: Failed to read temperature.[0m
+[0;31mE (137849) DS18B20: DS18B20 not detected![0m
+[0;33mW (137849) DS18B20: Failed to read temperature.[0m
+[0;31mE (138151) DS18B20: DS18B20 not detected![0m
+[0;33mW (138151) DS18B20: Failed to read temperature.[0m
+32.75,(32.69),-32.75[0;32mI (139208) DS18B20: Temperature: 32.69°C[0m
+0.00,(32.69),0.00[0;32mI (140264) DS18B20: Temperature: 32.69°C[0m
+[0;31mE (140565) DS18B20: DS18B20 not detected![0m
+[0;33mW (140565) DS18B20: Failed to read temperature.[0m
+0.00,(32.69),0.00[0;32mI (141622) DS18B20: Temperature: 32.69°C[0m
+[0;31mE (141923) DS18B20: DS18B20 not detected![0m
+[0;33mW (141923) DS18B20: Failed to read temperature.[0m
+[0;32mI (142452) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (142452) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (142455) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+[0;31mE (142977) DS18B20: DS18B20 not detected![0m
+[0;33mW (142977) DS18B20: Failed to read temperature.[0m
+540.56,(32.69),-540.56[0;32mI (144034) DS18B20: Temperature: 32.69°C[0m
+0.00,(32.69),0.00[0;32mI (145090) DS18B20: Temperature: 32.69°C[0m
+0.00,(32.69),0.00[0;32mI (146146) DS18B20: Temperature: 32.69°C[0m
+[0;31mE (147199) DS18B20: DS18B20 not detected![0m
+[0;33mW (147199) DS18B20: Failed to read temperature.[0m
+[0;32mI (147461) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (147461) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (147463) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+0.00,(32.69),0.00[0;32mI (148256) DS18B20: Temperature: 32.69°C[0m
+[0;31mE (148557) DS18B20: DS18B20 not detected![0m
+[0;33mW (148557) DS18B20: Failed to read temperature.[0m
+[0;31mE (148859) DS18B20: DS18B20 not detected![0m
+[0;33mW (148859) DS18B20: Failed to read temperature.[0m
+[0;31mE (149161) DS18B20: DS18B20 not detected![0m
+[0;33mW (149161) DS18B20: Failed to read temperature.[0m
+[0;31mE (149463) DS18B20: DS18B20 not detected![0m
+[0;33mW (149463) DS18B20: Failed to read temperature.[0m
+[0;31mE (149765) DS18B20: DS18B20 not detected![0m
+[0;33mW (149765) DS18B20: Failed to read temperature.[0m
+[0;31mE (150067) DS18B20: DS18B20 not detected![0m
+[0;33mW (150067) DS18B20: Failed to read temperature.[0m
+[0;31mE (150369) DS18B20: DS18B20 not detected![0m
+[0;33mW (150369) DS18B20: Failed to read temperature.[0m
+[0;31mE (150671) DS18B20: DS18B20 not detected![0m
+[0;33mW (150671) DS18B20: Failed to read temperature.[0m
+[0;31mE (150973) DS18B20: DS18B20 not detected![0m
+[0;33mW (150973) DS18B20: Failed to read temperature.[0m
+[0;31mE (151275) DS18B20: DS18B20 not detected![0m
+[0;33mW (151275) DS18B20: Failed to read temperature.[0m
+[0;31mE (151577) DS18B20: DS18B20 not detected![0m
+[0;33mW (151577) DS18B20: Failed to read temperature.[0m
+[0;31mE (151879) DS18B20: DS18B20 not detected![0m
+[0;33mW (151879) DS18B20: Failed to read temperature.[0m
+[0;31mE (152181) DS18B20: DS18B20 not detected![0m
+[0;33mW (152181) DS18B20: Failed to read temperature.[0m
+[0;32mI (152470) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (152470) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (152472) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+[0;31mE (152483) DS18B20: DS18B20 not detected![0m
+[0;33mW (152484) DS18B20: Failed to read temperature.[0m
+[0;31mE (152790) DS18B20: DS18B20 not detected![0m
+[0;33mW (152790) DS18B20: Failed to read temperature.[0m
+[0;31mE (153092) DS18B20: DS18B20 not detected![0m
+[0;33mW (153092) DS18B20: Failed to read temperature.[0m
+[0;31mE (153394) DS18B20: DS18B20 not detected![0m
+[0;33mW (153394) DS18B20: Failed to read temperature.[0m
+[0;31mE (153696) DS18B20: DS18B20 not detected![0m
+[0;33mW (153696) DS18B20: Failed to read temperature.[0m
+[0;31mE (153998) DS18B20: DS18B20 not detected![0m
+[0;33mW (153998) DS18B20: Failed to read temperature.[0m
+[0;31mE (154300) DS18B20: DS18B20 not detected![0m
+[0;33mW (154300) DS18B20: Failed to read temperature.[0m
+[0;31mE (154602) DS18B20: DS18B20 not detected![0m
+[0;33mW (154602) DS18B20: Failed to read temperature.[0m
+[0;31mE (154904) DS18B20: DS18B20 not detected![0m
+[0;33mW (154904) DS18B20: Failed to read temperature.[0m
+[0;31mE (155206) DS18B20: DS18B20 not detected![0m
+[0;33mW (155206) DS18B20: Failed to read temperature.[0m
+[0;31mE (155508) DS18B20: DS18B20 not detected![0m
+[0;33mW (155508) DS18B20: Failed to read temperature.[0m
+[0;31mE (155810) DS18B20: DS18B20 not detected![0m
+[0;33mW (155810) DS18B20: Failed to read temperature.[0m
+[0;31mE (156112) DS18B20: DS18B20 not detected![0m
+[0;33mW (156112) DS18B20: Failed to read temperature.[0m
+[0;31mE (156414) DS18B20: DS18B20 not detected![0m
+[0;33mW (156414) DS18B20: Failed to read temperature.[0m
+[0;31mE (156716) DS18B20: DS18B20 not detected![0m
+[0;33mW (156716) DS18B20: Failed to read temperature.[0m
+[0;32mI (157479) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (157479) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (157481) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+[0;31mE (157770) DS18B20: DS18B20 not detected![0m
+[0;33mW (157770) DS18B20: Failed to read temperature.[0m
+[0;31mE (158072) DS18B20: DS18B20 not detected![0m
+[0;33mW (158072) DS18B20: Failed to read temperature.[0m
+[0;31mE (159126) DS18B20: DS18B20 not detected![0m
+[0;33mW (159126) DS18B20: Failed to read temperature.[0m
+[0;31mE (159428) DS18B20: DS18B20 not detected![0m
+[0;33mW (159428) DS18B20: Failed to read temperature.[0m
+[0;31mE (159730) DS18B20: DS18B20 not detected![0m
+[0;33mW (159730) DS18B20: Failed to read temperature.[0m
+215.00,(32.69),215.00[0;32mI (160787) DS18B20: Temperature: 32.69°C[0m
+[0;31mE (161088) DS18B20: DS18B20 not detected![0m
+[0;33mW (161088) DS18B20: Failed to read temperature.[0m
+[0;31mE (161390) DS18B20: DS18B20 not detected![0m
+[0;33mW (161390) DS18B20: Failed to read temperature.[0m
+[0;31mE (161692) DS18B20: DS18B20 not detected![0m
+[0;33mW (161692) DS18B20: Failed to read temperature.[0m
+[0;31mE (161994) DS18B20: DS18B20 not detected![0m
+[0;33mW (161994) DS18B20: Failed to read temperature.[0m
+[0;31mE (162296) DS18B20: DS18B20 not detected![0m
+[0;33mW (162296) DS18B20: Failed to read temperature.[0m
+[0;32mI (162488) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (162488) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (162490) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+[0;31mE (162598) DS18B20: DS18B20 not detected![0m
+[0;33mW (162598) DS18B20: Failed to read temperature.[0m
+[0;31mE (162900) DS18B20: DS18B20 not detected![0m
+[0;33mW (162900) DS18B20: Failed to read temperature.[0m
+[0;31mE (163202) DS18B20: DS18B20 not detected![0m
+[0;33mW (163202) DS18B20: Failed to read temperature.[0m
+[0;31mE (163504) DS18B20: DS18B20 not detected![0m
+[0;33mW (163504) DS18B20: Failed to read temperature.[0m
+[0;31mE (163806) DS18B20: DS18B20 not detected![0m
+[0;33mW (163806) DS18B20: Failed to read temperature.[0m
+[0;31mE (164108) DS18B20: DS18B20 not detected![0m
+[0;33mW (164108) DS18B20: Failed to read temperature.[0m
+[0;31mE (165162) DS18B20: DS18B20 not detected![0m
+[0;33mW (165162) DS18B20: Failed to read temperature.[0m
+[0;31mE (165464) DS18B20: DS18B20 not detected![0m
+[0;33mW (165464) DS18B20: Failed to read temperature.[0m
+[0;31mE (165766) DS18B20: DS18B20 not detected![0m
+[0;33mW (165766) DS18B20: Failed to read temperature.[0m
+[0;31mE (166820) DS18B20: DS18B20 not detected![0m
+[0;33mW (166820) DS18B20: Failed to read temperature.[0m
+[0;31mE (167122) DS18B20: DS18B20 not detected![0m
+[0;33mW (167122) DS18B20: Failed to read temperature.[0m
+[0;31mE (167424) DS18B20: DS18B20 not detected![0m
+[0;33mW (167424) DS18B20: Failed to read temperature.[0m
+[0;32mI (167497) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (167497) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (167499) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+[0;31mE (167726) DS18B20: DS18B20 not detected![0m
+[0;33mW (167726) DS18B20: Failed to read temperature.[0m
+[0;31mE (168028) DS18B20: DS18B20 not detected![0m
+[0;33mW (168028) DS18B20: Failed to read temperature.[0m
+[0;31mE (168330) DS18B20: DS18B20 not detected![0m
+[0;33mW (168330) DS18B20: Failed to read temperature.[0m
+32.75,(32.69),-32.75[0;32mI (169387) DS18B20: Temperature: 32.69°C[0m
+[0;31mE (169688) DS18B20: DS18B20 not detected![0m
+[0;33mW (169688) DS18B20: Failed to read temperature.[0m
+[0;31mE (169990) DS18B20: DS18B20 not detected![0m
+[0;33mW (169990) DS18B20: Failed to read temperature.[0m
+[0;31mE (170292) DS18B20: DS18B20 not detected![0m
+[0;33mW (170292) DS18B20: Failed to read temperature.[0m
+[0;31mE (170594) DS18B20: DS18B20 not detected![0m
+[0;33mW (170594) DS18B20: Failed to read temperature.[0m
+[0;31mE (170896) DS18B20: DS18B20 not detected![0m
+[0;33mW (170896) DS18B20: Failed to read temperature.[0m
+[0;31mE (171198) DS18B20: DS18B20 not detected![0m
+[0;33mW (171198) DS18B20: Failed to read temperature.[0m
+[0;31mE (171500) DS18B20: DS18B20 not detected![0m
+[0;33mW (171500) DS18B20: Failed to read temperature.[0m
+[0;31mE (171802) DS18B20: DS18B20 not detected![0m
+[0;33mW (171802) DS18B20: Failed to read temperature.[0m
+[0;32mI (172506) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (172506) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (172508) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+32.75,(32.69),-32.75[0;32mI (172859) DS18B20: Temperature: 32.69°C[0m
+[0;31mE (173160) DS18B20: DS18B20 not detected![0m
+[0;33mW (173160) DS18B20: Failed to read temperature.[0m
+[0;31mE (173462) DS18B20: DS18B20 not detected![0m
+[0;33mW (173462) DS18B20: Failed to read temperature.[0m
+[0;31mE (174516) DS18B20: DS18B20 not detected![0m
+[0;33mW (174516) DS18B20: Failed to read temperature.[0m
+[0;31mE (174818) DS18B20: DS18B20 not detected![0m
+[0;33mW (174818) DS18B20: Failed to read temperature.[0m
+[0;31mE (175120) DS18B20: DS18B20 not detected![0m
+[0;33mW (175120) DS18B20: Failed to read temperature.[0m
+[0;31mE (175422) DS18B20: DS18B20 not detected![0m
+[0;33mW (175422) DS18B20: Failed to read temperature.[0m
+[0;31mE (175724) DS18B20: DS18B20 not detected![0m
+[0;33mW (175724) DS18B20: Failed to read temperature.[0m
+[0;31mE (176026) DS18B20: DS18B20 not detected![0m
+[0;33mW (176026) DS18B20: Failed to read temperature.[0m
+[0;31mE (176328) DS18B20: DS18B20 not detected![0m
+[0;33mW (176328) DS18B20: Failed to read temperature.[0m
+[0;31mE (176630) DS18B20: DS18B20 not detected![0m
+[0;33mW (176630) DS18B20: Failed to read temperature.[0m
+[0;32mI (177515) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (177515) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (177517) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+32.75,(32.69),-32.75[0;32mI (177687) DS18B20: Temperature: 32.69°C[0m
+[0;31mE (177988) DS18B20: DS18B20 not detected![0m
+[0;33mW (177988) DS18B20: Failed to read temperature.[0m
+[0;31mE (178290) DS18B20: DS18B20 not detected![0m
+[0;33mW (178290) DS18B20: Failed to read temperature.[0m
+[0;31mE (178592) DS18B20: DS18B20 not detected![0m
+[0;33mW (178592) DS18B20: Failed to read temperature.[0m
+[0;31mE (178894) DS18B20: DS18B20 not detected![0m
+[0;33mW (178894) DS18B20: Failed to read temperature.[0m
+32.75,(32.69),-32.75[0;32mI (179951) DS18B20: Temperature: 32.69°C[0m
+32.75,(32.69),-32.75[0;32mI (181007) DS18B20: Temperature: 32.69°C[0m
+[0;31mE (181308) DS18B20: DS18B20 not detected![0m
+[0;33mW (181308) DS18B20: Failed to read temperature.[0m
+[0;31mE (181610) DS18B20: DS18B20 not detected![0m
+[0;33mW (181610) DS18B20: Failed to read temperature.[0m
+[0;31mE (181912) DS18B20: DS18B20 not detected![0m
+[0;33mW (181912) DS18B20: Failed to read temperature.[0m
+[0;31mE (182214) DS18B20: DS18B20 not detected![0m
+[0;33mW (182214) DS18B20: Failed to read temperature.[0m
+[0;31mE (182516) DS18B20: DS18B20 not detected![0m
+[0;33mW (182516) DS18B20: Failed to read temperature.[0m
+[0;32mI (182524) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (182524) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (182529) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+[0;31mE (183570) DS18B20: DS18B20 not detected![0m
+[0;33mW (183570) DS18B20: Failed to read temperature.[0m
+[0;31mE (184624) DS18B20: DS18B20 not detected![0m
+[0;33mW (184624) DS18B20: Failed to read temperature.[0m
+32.75,(32.69),-32.75[0;32mI (185681) DS18B20: Temperature: 32.69°C[0m
+[0;31mE (185982) DS18B20: DS18B20 not detected![0m
+[0;33mW (185982) DS18B20: Failed to read temperature.[0m
+[0;31mE (186284) DS18B20: DS18B20 not detected![0m
+[0;33mW (186284) DS18B20: Failed to read temperature.[0m
+[0;31mE (186586) DS18B20: DS18B20 not detected![0m
+[0;33mW (186586) DS18B20: Failed to read temperature.[0m
+[0;31mE (186888) DS18B20: DS18B20 not detected![0m
+[0;33mW (186888) DS18B20: Failed to read temperature.[0m
+[0;31mE (187190) DS18B20: DS18B20 not detected![0m
+[0;33mW (187190) DS18B20: Failed to read temperature.[0m
+[0;31mE (187492) DS18B20: DS18B20 not detected![0m
+[0;33mW (187492) DS18B20: Failed to read temperature.[0m
+[0;32mI (187535) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (187535) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (187537) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+[0;31mE (187794) DS18B20: DS18B20 not detected![0m
+[0;33mW (187794) DS18B20: Failed to read temperature.[0m
+[0;31mE (188096) DS18B20: DS18B20 not detected![0m
+[0;33mW (188096) DS18B20: Failed to read temperature.[0m
+[0;31mE (188398) DS18B20: DS18B20 not detected![0m
+[0;33mW (188398) DS18B20: Failed to read temperature.[0m
+[0;31mE (188700) DS18B20: DS18B20 not detected![0m
+[0;33mW (188700) DS18B20: Failed to read temperature.[0m
+32.75,(32.69),-32.75[0;32mI (189757) DS18B20: Temperature: 32.69°C[0m
+[0;31mE (190058) DS18B20: DS18B20 not detected![0m
+[0;33mW (190058) DS18B20: Failed to read temperature.[0m
+[0;31mE (190360) DS18B20: DS18B20 not detected![0m
+[0;33mW (190360) DS18B20: Failed to read temperature.[0m
+2080.62,(32.69),-2080.62[0;32mI (191417) DS18B20: Temperature: 32.69°C[0m
+[0;31mE (191718) DS18B20: DS18B20 not detected![0m
+[0;33mW (191718) DS18B20: Failed to read temperature.[0m
+[0;31mE (192020) DS18B20: DS18B20 not detected![0m
+[0;33mW (192020) DS18B20: Failed to read temperature.[0m
+[0;31mE (192322) DS18B20: DS18B20 not detected![0m
+[0;33mW (192322) DS18B20: Failed to read temperature.[0m
+[0;32mI (192544) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (192544) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (192546) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+32.75,(32.69),-32.75[0;32mI (193379) DS18B20: Temperature: 32.69°C[0m
+[0;31mE (193680) DS18B20: DS18B20 not detected![0m
+[0;33mW (193680) DS18B20: Failed to read temperature.[0m
+[0;31mE (193982) DS18B20: DS18B20 not detected![0m
+[0;33mW (193982) DS18B20: Failed to read temperature.[0m
+[0;31mE (194284) DS18B20: DS18B20 not detected![0m
+[0;33mW (194284) DS18B20: Failed to read temperature.[0m
+[0;31mE (194586) DS18B20: DS18B20 not detected![0m
+[0;33mW (194586) DS18B20: Failed to read temperature.[0m
+[0;31mE (194888) DS18B20: DS18B20 not detected![0m
+[0;33mW (194888) DS18B20: Failed to read temperature.[0m
+[0;31mE (195190) DS18B20: DS18B20 not detected![0m
+[0;33mW (195190) DS18B20: Failed to read temperature.[0m
+[0;31mE (195492) DS18B20: DS18B20 not detected![0m
+[0;33mW (195492) DS18B20: Failed to read temperature.[0m
+[0;31mE (195794) DS18B20: DS18B20 not detected![0m
+[0;33mW (195794) DS18B20: Failed to read temperature.[0m
+32.75,(32.69),-32.75[0;32mI (196851) DS18B20: Temperature: 32.69°C[0m
+[0;31mE (197152) DS18B20: DS18B20 not detected![0m
+[0;33mW (197152) DS18B20: Failed to read temperature.[0m
+[0;31mE (197454) DS18B20: DS18B20 not detected![0m
+[0;33mW (197454) DS18B20: Failed to read temperature.[0m
+[0;32mI (197553) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (197553) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (197555) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+32.75,(32.69),-32.75[0;32mI (198511) DS18B20: Temperature: 32.69°C[0m
+[0;31mE (198812) DS18B20: DS18B20 not detected![0m
+[0;33mW (198812) DS18B20: Failed to read temperature.[0m
+[0;31mE (199114) DS18B20: DS18B20 not detected![0m
+[0;33mW (199114) DS18B20: Failed to read temperature.[0m
+32.75,(32.69),-32.75[0;32mI (200171) DS18B20: Temperature: 32.69°C[0m
+[0;31mE (200472) DS18B20: DS18B20 not detected![0m
+[0;33mW (200472) DS18B20: Failed to read temperature.[0m
+32.75,(32.69),-32.75[0;32mI (201529) DS18B20: Temperature: 32.69°C[0m
+[0;31mE (201830) DS18B20: DS18B20 not detected![0m
+[0;33mW (201830) DS18B20: Failed to read temperature.[0m
+[0;31mE (202132) DS18B20: DS18B20 not detected![0m
+[0;33mW (202132) DS18B20: Failed to read temperature.[0m
+[0;31mE (202434) DS18B20: DS18B20 not detected![0m
+[0;33mW (202434) DS18B20: Failed to read temperature.[0m
+[0;32mI (202562) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (202562) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (202564) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+[0;31mE (202736) DS18B20: DS18B20 not detected![0m
+[0;33mW (202736) DS18B20: Failed to read temperature.[0m
+[0;31mE (203038) DS18B20: DS18B20 not detected![0m
+[0;33mW (203038) DS18B20: Failed to read temperature.[0m
+[0;31mE (203340) DS18B20: DS18B20 not detected![0m
+[0;33mW (203340) DS18B20: Failed to read temperature.[0m
+[0;31mE (203642) DS18B20: DS18B20 not detected![0m
+[0;33mW (203642) DS18B20: Failed to read temperature.[0m
+[0;31mE (203944) DS18B20: DS18B20 not detected![0m
+[0;33mW (203944) DS18B20: Failed to read temperature.[0m
+[0;31mE (204246) DS18B20: DS18B20 not detected![0m
+[0;33mW (204246) DS18B20: Failed to read temperature.[0m
+[0;31mE (204548) DS18B20: DS18B20 not detected![0m
+[0;33mW (204548) DS18B20: Failed to read temperature.[0m
+[0;31mE (204850) DS18B20: DS18B20 not detected![0m
+[0;33mW (204850) DS18B20: Failed to read temperature.[0m
+[0;31mE (205152) DS18B20: DS18B20 not detected![0m
+[0;33mW (205152) DS18B20: Failed to read temperature.[0m
+[0;31mE (205454) DS18B20: DS18B20 not detected![0m
+[0;33mW (205454) DS18B20: Failed to read temperature.[0m
+[0;31mE (205756) DS18B20: DS18B20 not detected![0m
+[0;33mW (205756) DS18B20: Failed to read temperature.[0m
+[0;31mE (206058) DS18B20: DS18B20 not detected![0m
+[0;33mW (206058) DS18B20: Failed to read temperature.[0m
+[0;31mE (206360) DS18B20: DS18B20 not detected![0m
+[0;33mW (206360) DS18B20: Failed to read temperature.[0m
+[0;31mE (206662) DS18B20: DS18B20 not detected![0m
+[0;33mW (206662) DS18B20: Failed to read temperature.[0m
+[0;31mE (206964) DS18B20: DS18B20 not detected![0m
+[0;33mW (206964) DS18B20: Failed to read temperature.[0m
+[0;32mI (207571) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (207571) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (207573) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+32.75,(32.69),-32.75[0;32mI (208021) DS18B20: Temperature: 32.69°C[0m
+[0;31mE (208322) DS18B20: DS18B20 not detected![0m
+[0;33mW (208322) DS18B20: Failed to read temperature.[0m
+[0;31mE (208624) DS18B20: DS18B20 not detected![0m
+[0;33mW (208624) DS18B20: Failed to read temperature.[0m
+[0;31mE (208926) DS18B20: DS18B20 not detected![0m
+[0;33mW (208926) DS18B20: Failed to read temperature.[0m
+[0;31mE (209228) DS18B20: DS18B20 not detected![0m
+[0;33mW (209228) DS18B20: Failed to read temperature.[0m
+[0;31mE (209530) DS18B20: DS18B20 not detected![0m
+[0;33mW (209530) DS18B20: Failed to read temperature.[0m
+32.75,(32.69),-32.75[0;32mI (210587) DS18B20: Temperature: 32.69°C[0m
+0.00,(32.69),0.00[0;32mI (211643) DS18B20: Temperature: 32.69°C[0m
+[0;32mI (212580) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (212580) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (212582) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+0.00,(32.69),0.00[0;32mI (212699) DS18B20: Temperature: 32.69°C[0m
+[0;31mE (213752) DS18B20: DS18B20 not detected![0m
+[0;33mW (213752) DS18B20: Failed to read temperature.[0m
+[0;31mE (214054) DS18B20: DS18B20 not detected![0m
+[0;33mW (214054) DS18B20: Failed to read temperature.[0m
+0.00,(32.69),0.00[0;32mI (215111) DS18B20: Temperature: 32.69°C[0m
+0.06,(32.69),0.06[0;32mI (216167) DS18B20: Temperature: 32.75°C[0m
+[0;31mE (217220) DS18B20: DS18B20 not detected![0m
+[0;33mW (217220) DS18B20: Failed to read temperature.[0m
+[0;31mE (217522) DS18B20: DS18B20 not detected![0m
+[0;33mW (217522) DS18B20: Failed to read temperature.[0m
+[0;32mI (217589) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (217589) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (217591) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+32.81,(32.75),-32.75[0;32mI (218579) DS18B20: Temperature: 32.75°C[0m
+32.81,(32.75),-32.81[0;32mI (219635) DS18B20: Temperature: 32.75°C[0m
+0.00,(32.75),0.00[0;32mI (220691) DS18B20: Temperature: 32.75°C[0m
+[0;31mE (221744) DS18B20: DS18B20 not detected![0m
+[0;33mW (221744) DS18B20: Failed to read temperature.[0m
+[0;32mI (222598) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (222598) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (222600) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+[0;31mE (222798) DS18B20: DS18B20 not detected![0m
+[0;33mW (222798) DS18B20: Failed to read temperature.[0m
+[0;31mE (223852) DS18B20: DS18B20 not detected![0m
+[0;33mW (223852) DS18B20: Failed to read temperature.[0m
+[0;31mE (224154) DS18B20: DS18B20 not detected![0m
+[0;33mW (224154) DS18B20: Failed to read temperature.[0m
+[0;31mE (224456) DS18B20: DS18B20 not detected![0m
+[0;33mW (224456) DS18B20: Failed to read temperature.[0m
+[0;31mE (225510) DS18B20: DS18B20 not detected![0m
+[0;33mW (225510) DS18B20: Failed to read temperature.[0m
+[0;31mE (225812) DS18B20: DS18B20 not detected![0m
+[0;33mW (225812) DS18B20: Failed to read temperature.[0m
+[0;31mE (226114) DS18B20: DS18B20 not detected![0m
+[0;33mW (226114) DS18B20: Failed to read temperature.[0m
+[0;31mE (226416) DS18B20: DS18B20 not detected![0m
+[0;33mW (226416) DS18B20: Failed to read temperature.[0m
+[0;31mE (226718) DS18B20: DS18B20 not detected![0m
+[0;33mW (226718) DS18B20: Failed to read temperature.[0m
+[0;31mE (227020) DS18B20: DS18B20 not detected![0m
+[0;33mW (227020) DS18B20: Failed to read temperature.[0m
+[0;32mI (227607) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (227607) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (227609) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+[0;31mE (228074) DS18B20: DS18B20 not detected![0m
+[0;33mW (228074) DS18B20: Failed to read temperature.[0m
+[0;31mE (228376) DS18B20: DS18B20 not detected![0m
+[0;33mW (228376) DS18B20: Failed to read temperature.[0m
+[0;31mE (228678) DS18B20: DS18B20 not detected![0m
+[0;33mW (228678) DS18B20: Failed to read temperature.[0m
+[0;31mE (229732) DS18B20: DS18B20 not detected![0m
+[0;33mW (229732) DS18B20: Failed to read temperature.[0m
+[0;31mE (230034) DS18B20: DS18B20 not detected![0m
+[0;33mW (230034) DS18B20: Failed to read temperature.[0m
+[0;31mE (230336) DS18B20: DS18B20 not detected![0m
+[0;33mW (230336) DS18B20: Failed to read temperature.[0m
+[0;31mE (230638) DS18B20: DS18B20 not detected![0m
+[0;33mW (230638) DS18B20: Failed to read temperature.[0m
+[0;31mE (230940) DS18B20: DS18B20 not detected![0m
+[0;33mW (230940) DS18B20: Failed to read temperature.[0m
+[0;31mE (231242) DS18B20: DS18B20 not detected![0m
+[0;33mW (231242) DS18B20: Failed to read temperature.[0m
+[0;31mE (231544) DS18B20: DS18B20 not detected![0m
+[0;33mW (231544) DS18B20: Failed to read temperature.[0m
+[0;31mE (231846) DS18B20: DS18B20 not detected![0m
+[0;33mW (231846) DS18B20: Failed to read temperature.[0m
+[0;31mE (232148) DS18B20: DS18B20 not detected![0m
+[0;33mW (232148) DS18B20: Failed to read temperature.[0m
+[0;31mE (232450) DS18B20: DS18B20 not detected![0m
+[0;33mW (232450) DS18B20: Failed to read temperature.[0m
+[0;32mI (232616) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (232616) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (232619) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+0.00,(32.75),0.00[0;32mI (233507) DS18B20: Temperature: 32.75°C[0m
+[0;31mE (233808) DS18B20: DS18B20 not detected![0m
+[0;33mW (233808) DS18B20: Failed to read temperature.[0m
+0.00,(32.75),0.00[0;32mI (234865) DS18B20: Temperature: 32.75°C[0m
+0.00,(32.75),0.00[0;32mI (235921) DS18B20: Temperature: 32.75°C[0m
+32.81,(32.75),-32.81[0;32mI (236977) DS18B20: Temperature: 32.75°C[0m
+[0;31mE (237278) DS18B20: DS18B20 not detected![0m
+[0;33mW (237278) DS18B20: Failed to read temperature.[0m
+[0;32mI (237625) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (237625) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (237628) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+32.81,(32.75),-32.81[0;32mI (238335) DS18B20: Temperature: 32.75°C[0m
+[0;31mE (238636) DS18B20: DS18B20 not detected![0m
+[0;33mW (238636) DS18B20: Failed to read temperature.[0m
+32.81,(32.75),-32.81[0;32mI (239693) DS18B20: Temperature: 32.75°C[0m
+[0;31mE (239994) DS18B20: DS18B20 not detected![0m
+[0;33mW (239994) DS18B20: Failed to read temperature.[0m
+[0;31mE (240296) DS18B20: DS18B20 not detected![0m
+[0;33mW (240296) DS18B20: Failed to read temperature.[0m
+[0;31mE (240598) DS18B20: DS18B20 not detected![0m
+[0;33mW (240598) DS18B20: Failed to read temperature.[0m
+[0;31mE (240900) DS18B20: DS18B20 not detected![0m
+[0;33mW (240900) DS18B20: Failed to read temperature.[0m
+[0;31mE (241202) DS18B20: DS18B20 not detected![0m
+[0;33mW (241202) DS18B20: Failed to read temperature.[0m
+[0;31mE (241504) DS18B20: DS18B20 not detected![0m
+[0;33mW (241504) DS18B20: Failed to read temperature.[0m
+[0;31mE (241806) DS18B20: DS18B20 not detected![0m
+[0;33mW (241806) DS18B20: Failed to read temperature.[0m
+[0;32mI (242634) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (242634) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (242636) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+0.19,(32.75),0.19[0;32mI (242863) DS18B20: Temperature: 32.94°C[0m
+[0;31mE (243916) DS18B20: DS18B20 not detected![0m
+[0;33mW (243916) DS18B20: Failed to read temperature.[0m
+0.25,(32.94),-0.06[0;32mI (244973) DS18B20: Temperature: 32.69°C[0m
+0.06,(32.69),0.00[0;32mI (246029) DS18B20: Temperature: 32.75°C[0m
+[0;31mE (247082) DS18B20: DS18B20 not detected![0m
+[0;33mW (247082) DS18B20: Failed to read temperature.[0m
+[0;31mE (247384) DS18B20: DS18B20 not detected![0m
+[0;33mW (247384) DS18B20: Failed to read temperature.[0m
+[0;32mI (247643) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (247643) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (247645) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+[0;31mE (248438) DS18B20: DS18B20 not detected![0m
+[0;33mW (248438) DS18B20: Failed to read temperature.[0m
+0.00,(32.75),0.00[0;32mI (249495) DS18B20: Temperature: 32.75°C[0m
+0.00,(32.75),0.00[0;32mI (250551) DS18B20: Temperature: 32.75°C[0m
+8.00,(32.75),8.00[0;32mI (251607) DS18B20: Temperature: 32.75°C[0m
+[0;32mI (252652) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (252652) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (252654) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+32.81,(32.75),-32.81[0;32mI (252663) DS18B20: Temperature: 32.75°C[0m
+0.06,(32.75),-0.06[0;32mI (253724) DS18B20: Temperature: 32.69°C[0m
+0.00,(32.69),-0.06[0;32mI (254780) DS18B20: Temperature: 32.69°C[0m
+1.00,(32.69),0.94[0;32mI (255836) DS18B20: Temperature: 33.69°C[0m
+[0;31mE (255836) DS18B20: Failed to update data.[0m
+0.88,(33.69),0.06[0;32mI (256892) DS18B20: Temperature: 32.81°C[0m
+[0;32mI (257661) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (257661) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (257664) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+32.88,(32.81),-32.81[0;32mI (257948) DS18B20: Temperature: 32.81°C[0m
+[0;31mE (259001) DS18B20: DS18B20 not detected![0m
+[0;33mW (259001) DS18B20: Failed to read temperature.[0m
+0.00,(32.81),0.00[0;32mI (260058) DS18B20: Temperature: 32.81°C[0m
+32.88,(32.81),-32.88[0;32mI (261114) DS18B20: Temperature: 32.81°C[0m
+0.06,(32.81),-0.06[0;32mI (262170) DS18B20: Temperature: 32.75°C[0m
+[0;31mE (262471) DS18B20: DS18B20 not detected![0m
+[0;33mW (262471) DS18B20: Failed to read temperature.[0m
+[0;32mI (262670) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (262670) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (262672) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+0.00,(32.75),-0.06[0;32mI (263528) DS18B20: Temperature: 32.75°C[0m
+[0;31mE (264581) DS18B20: DS18B20 not detected![0m
+[0;33mW (264581) DS18B20: Failed to read temperature.[0m
+0.00,(32.75),-0.06[0;32mI (265638) DS18B20: Temperature: 32.75°C[0m
+[0;31mE (266691) DS18B20: DS18B20 not detected![0m
+[0;33mW (266691) DS18B20: Failed to read temperature.[0m
+[0;31mE (266993) DS18B20: DS18B20 not detected![0m
+[0;33mW (266993) DS18B20: Failed to read temperature.[0m
+[0;32mI (267679) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (267679) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (267681) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+[0;31mE (268047) DS18B20: DS18B20 not detected![0m
+[0;33mW (268047) DS18B20: Failed to read temperature.[0m
+32.81,(32.75),-32.88[0;32mI (269104) DS18B20: Temperature: 32.75°C[0m
+2064.00,(32.75),-2064.00[0;32mI (270160) DS18B20: Temperature: 32.75°C[0m
+[0;31mE (271213) DS18B20: DS18B20 not detected![0m
+[0;33mW (271213) DS18B20: Failed to read temperature.[0m
+0.00,(32.75),0.00[0;32mI (272270) DS18B20: Temperature: 32.75°C[0m
+[0;32mI (272688) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (272688) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (272690) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+32.81,(32.75),-32.81[0;32mI (273326) DS18B20: Temperature: 32.75°C[0m
+32.81,(32.75),-32.81[0;32mI (274382) DS18B20: Temperature: 32.75°C[0m
+31.94,(32.75),-31.94[0;32mI (275438) DS18B20: Temperature: 32.75°C[0m
+[0;31mE (275739) DS18B20: DS18B20 not detected![0m
+[0;33mW (275739) DS18B20: Failed to read temperature.[0m
+[0;31mE (276041) DS18B20: DS18B20 not detected![0m
+[0;33mW (276041) DS18B20: Failed to read temperature.[0m
+[0;31mE (276343) DS18B20: DS18B20 not detected![0m
+[0;33mW (276343) DS18B20: Failed to read temperature.[0m
+[0;31mE (276645) DS18B20: DS18B20 not detected![0m
+[0;33mW (276645) DS18B20: Failed to read temperature.[0m
+[0;31mE (276947) DS18B20: DS18B20 not detected![0m
+[0;33mW (276947) DS18B20: Failed to read temperature.[0m
+[0;31mE (277249) DS18B20: DS18B20 not detected![0m
+[0;33mW (277249) DS18B20: Failed to read temperature.[0m
+[0;31mE (277551) DS18B20: DS18B20 not detected![0m
+[0;33mW (277551) DS18B20: Failed to read temperature.[0m
+[0;32mI (277697) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (277697) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (277699) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+[0;31mE (277853) DS18B20: DS18B20 not detected![0m
+[0;33mW (277853) DS18B20: Failed to read temperature.[0m
+[0;31mE (278155) DS18B20: DS18B20 not detected![0m
+[0;33mW (278155) DS18B20: Failed to read temperature.[0m
+[0;31mE (278457) DS18B20: DS18B20 not detected![0m
+[0;33mW (278457) DS18B20: Failed to read temperature.[0m
+[0;31mE (278759) DS18B20: DS18B20 not detected![0m
+[0;33mW (278759) DS18B20: Failed to read temperature.[0m
+[0;31mE (279061) DS18B20: DS18B20 not detected![0m
+[0;33mW (279061) DS18B20: Failed to read temperature.[0m
+[0;31mE (279363) DS18B20: DS18B20 not detected![0m
+[0;33mW (279363) DS18B20: Failed to read temperature.[0m
+[0;31mE (279665) DS18B20: DS18B20 not detected![0m
+[0;33mW (279665) DS18B20: Failed to read temperature.[0m
+[0;31mE (279967) DS18B20: DS18B20 not detected![0m
+[0;33mW (279967) DS18B20: Failed to read temperature.[0m
+[0;31mE (280269) DS18B20: DS18B20 not detected![0m
+[0;33mW (280269) DS18B20: Failed to read temperature.[0m
+[0;31mE (280571) DS18B20: DS18B20 not detected![0m
+[0;33mW (280571) DS18B20: Failed to read temperature.[0m
+[0;31mE (280873) DS18B20: DS18B20 not detected![0m
+[0;33mW (280873) DS18B20: Failed to read temperature.[0m
+[0;31mE (281175) DS18B20: DS18B20 not detected![0m
+[0;33mW (281175) DS18B20: Failed to read temperature.[0m
+[0;31mE (281477) DS18B20: DS18B20 not detected![0m
+[0;33mW (281477) DS18B20: Failed to read temperature.[0m
+[0;31mE (281779) DS18B20: DS18B20 not detected![0m
+[0;33mW (281779) DS18B20: Failed to read temperature.[0m
+[0;31mE (282081) DS18B20: DS18B20 not detected![0m
+[0;33mW (282081) DS18B20: Failed to read temperature.[0m
+[0;31mE (282383) DS18B20: DS18B20 not detected![0m
+[0;33mW (282383) DS18B20: Failed to read temperature.[0m
+[0;31mE (282685) DS18B20: DS18B20 not detected![0m
+[0;33mW (282685) DS18B20: Failed to read temperature.[0m
+[0;32mI (282706) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (282706) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (282708) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+[0;31mE (282987) DS18B20: DS18B20 not detected![0m
+[0;33mW (282987) DS18B20: Failed to read temperature.[0m
+[0;31mE (283289) DS18B20: DS18B20 not detected![0m
+[0;33mW (283289) DS18B20: Failed to read temperature.[0m
+[0;31mE (283591) DS18B20: DS18B20 not detected![0m
+[0;33mW (283591) DS18B20: Failed to read temperature.[0m
+[0;31mE (283893) DS18B20: DS18B20 not detected![0m
+[0;33mW (283893) DS18B20: Failed to read temperature.[0m
+[0;31mE (284195) DS18B20: DS18B20 not detected![0m
+[0;33mW (284195) DS18B20: Failed to read temperature.[0m
+[0;31mE (284497) DS18B20: DS18B20 not detected![0m
+[0;33mW (284497) DS18B20: Failed to read temperature.[0m
+[0;31mE (284799) DS18B20: DS18B20 not detected![0m
+[0;33mW (284799) DS18B20: Failed to read temperature.[0m
+[0;31mE (285101) DS18B20: DS18B20 not detected![0m
+[0;33mW (285101) DS18B20: Failed to read temperature.[0m
+[0;31mE (285403) DS18B20: DS18B20 not detected![0m
+[0;33mW (285403) DS18B20: Failed to read temperature.[0m
+[0;31mE (285705) DS18B20: DS18B20 not detected![0m
+[0;33mW (285705) DS18B20: Failed to read temperature.[0m
+[0;31mE (286007) DS18B20: DS18B20 not detected![0m
+[0;33mW (286007) DS18B20: Failed to read temperature.[0m
+[0;31mE (286309) DS18B20: DS18B20 not detected![0m
+[0;33mW (286309) DS18B20: Failed to read temperature.[0m
+[0;31mE (286611) DS18B20: DS18B20 not detected![0m
+[0;33mW (286611) DS18B20: Failed to read temperature.[0m
+[0;31mE (286913) DS18B20: DS18B20 not detected![0m
+[0;33mW (286913) DS18B20: Failed to read temperature.[0m
+[0;31mE (287215) DS18B20: DS18B20 not detected![0m
+[0;33mW (287215) DS18B20: Failed to read temperature.[0m
+[0;31mE (287517) DS18B20: DS18B20 not detected![0m
+[0;33mW (287517) DS18B20: Failed to read temperature.[0m
+[0;32mI (287715) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (287715) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (287717) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+[0;31mE (287819) DS18B20: DS18B20 not detected![0m
+[0;33mW (287819) DS18B20: Failed to read temperature.[0m
+[0;31mE (288121) DS18B20: DS18B20 not detected![0m
+[0;33mW (288121) DS18B20: Failed to read temperature.[0m
+[0;31mE (288423) DS18B20: DS18B20 not detected![0m
+[0;33mW (288423) DS18B20: Failed to read temperature.[0m
+[0;31mE (288725) DS18B20: DS18B20 not detected![0m
+[0;33mW (288725) DS18B20: Failed to read temperature.[0m
+[0;31mE (289027) DS18B20: DS18B20 not detected![0m
+[0;33mW (289027) DS18B20: Failed to read temperature.[0m
+[0;31mE (289329) DS18B20: DS18B20 not detected![0m
+[0;33mW (289329) DS18B20: Failed to read temperature.[0m
+[0;31mE (289631) DS18B20: DS18B20 not detected![0m
+[0;33mW (289631) DS18B20: Failed to read temperature.[0m
+[0;31mE (289933) DS18B20: DS18B20 not detected![0m
+[0;33mW (289933) DS18B20: Failed to read temperature.[0m
+[0;31mE (290235) DS18B20: DS18B20 not detected![0m
+[0;33mW (290235) DS18B20: Failed to read temperature.[0m
+[0;31mE (290537) DS18B20: DS18B20 not detected![0m
+[0;33mW (290537) DS18B20: Failed to read temperature.[0m
+[0;31mE (291591) DS18B20: DS18B20 not detected![0m
+[0;33mW (291591) DS18B20: Failed to read temperature.[0m
+[0;31mE (291893) DS18B20: DS18B20 not detected![0m
+[0;33mW (291893) DS18B20: Failed to read temperature.[0m
+[0;31mE (292195) DS18B20: DS18B20 not detected![0m
+[0;33mW (292195) DS18B20: Failed to read temperature.[0m
+[0;31mE (292497) DS18B20: DS18B20 not detected![0m
+[0;33mW (292497) DS18B20: Failed to read temperature.[0m
+[0;32mI (292724) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (292724) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (292726) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+[0;31mE (292799) DS18B20: DS18B20 not detected![0m
+[0;33mW (292799) DS18B20: Failed to read temperature.[0m
+[0;31mE (293101) DS18B20: DS18B20 not detected![0m
+[0;33mW (293101) DS18B20: Failed to read temperature.[0m
+[0;31mE (293403) DS18B20: DS18B20 not detected![0m
+[0;33mW (293403) DS18B20: Failed to read temperature.[0m
+[0;31mE (293705) DS18B20: DS18B20 not detected![0m
+[0;33mW (293705) DS18B20: Failed to read temperature.[0m
+[0;31mE (294007) DS18B20: DS18B20 not detected![0m
+[0;33mW (294007) DS18B20: Failed to read temperature.[0m
+[0;31mE (294309) DS18B20: DS18B20 not detected![0m
+[0;33mW (294309) DS18B20: Failed to read temperature.[0m
+[0;31mE (294611) DS18B20: DS18B20 not detected![0m
+[0;33mW (294611) DS18B20: Failed to read temperature.[0m
+[0;31mE (294913) DS18B20: DS18B20 not detected![0m
+[0;33mW (294913) DS18B20: Failed to read temperature.[0m

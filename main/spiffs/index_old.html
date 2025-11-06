@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <script>
+        var server_ip = "{{ip_str}}";
+        var global_val = "{{global_val}}";
+        var switchState = "{{switch_state}}" === "true";
+        document.addEventListener("DOMContentLoaded", function() {
+            document.getElementById("serverIP").innerText = server_ip;
+            document.getElementById("numberDisplay").innerText = global_val;
+            document.getElementById("inputNumber").value = global_val;
+            document.getElementById("toggleSwitch").checked = switchState;
+        });
+        console.log("Raw Server IP:", server_ip);
+        console.log("Global Value:", global_val);
+
+        var ws = new WebSocket("ws://" + server_ip + "/ws");
+
+        ws.onopen = function() {
+            console.log("WebSocket connection established.");
+            document.getElementById("updateButton").disabled = false;
+        };
+
+        ws.onmessage = function(event) {
+            console.log("Raw WebSocket Data Received from server!");
+            try {
+                const data = JSON.parse(event.data);
+                console.log("Received data:", data.temperature);
+                console.log("Received temp:", data.humidity);
+                console.log("Received state:", data.switchState);
+                
+                document.getElementById("numberDisplay").innerText = data.temperature;
+                document.getElementById("inputNumber").value = data.temperature;
+                
+                switchState = data.switchState === true;
+                document.getElementById("toggleSwitch").checked = switchState;
+            } catch (e) {
+                console.error("Error parsing WebSocket message:", e);
+                console.log("Raw message:", event.data);
+            }            
+        };
+        
+        ws.onclose = function() {
+                console.log("WebSocket connection closed. Retrying in 5 seconds...");
+                document.getElementById("updateButton").disabled = true;
+                setTimeout(connectWebSocket, 5000);
+            };
+
+        ws.onerror = function(error) {
+                console.error("WebSocket error:", error);
+                ws.close();
+            };
+
+        function sendUpdate() {
+            var dataToSend = {
+                temperature: document.getElementById("inputNumber").value,
+                humidity: 60,
+                switchState: switchState,
+                ipaddr: server_ip
+                };
+            const dataString = JSON.stringify(dataToSend);
+            var newValue = document.getElementById("inputNumber").value;
+            ws.send(dataString);
+        }
+        
+       function toggleSwitch() {
+            switchState = !switchState;
+            document.getElementById("toggleSwitch").checked = switchState;
+        }
+    </script>
+</head>
+<body>
+    <h1>Temperature: <span id="numberDisplay"></span></h1>
+    <h2>Server IP: <span id="serverIP"></span></h2>
+    <input type="number" id="inputNumber" step="1.0" value="0.0">
+    <input type="checkbox" id="toggleSwitch" onchange="toggleSwitch()">
+    <label for="toggleSwitch">Toggle Switch</label>
+    <button id="updateButton" onclick="sendUpdate()">Update</button>
+</body>
+</html>
+

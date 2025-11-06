@@ -1,0 +1,2414 @@
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x1b (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:7176
+load:0x40078000,len:15564
+ho 0 tail 12 room 4
+load:0x40080400,len:4
+load:0x40080404,len:3904
+entry 0x40080640
+[0;32mI (31) boot: ESP-IDF v5.3 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Feb 16 2025 22:19:39[0m
+[0;32mI (31) boot: Multicore bootloader[0m
+[0;32mI (35) boot: chip revision: v3.0[0m
+[0;32mI (39) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (44) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (48) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (53) boot: Enabling RNG early entropy source...[0m
+[0;32mI (58) boot: Partition Table:[0m
+[0;32mI (62) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (69) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (76) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (84) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (91) boot:  3 spiffs           Unknown data     01 82 00110000 00080000[0m
+[0;32mI (99) boot: End of partition table[0m
+[0;32mI (103) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=2791ch (162076) map[0m
+[0;32mI (167) esp_image: segment 1: paddr=00037944 vaddr=3ffb0000 size=03ed4h ( 16084) load[0m
+[0;32mI (173) esp_image: segment 2: paddr=0003b820 vaddr=40080000 size=047f8h ( 18424) load[0m
+[0;32mI (181) esp_image: segment 3: paddr=00040020 vaddr=400d0020 size=97110h (618768) map[0m
+[0;32mI (393) esp_image: segment 4: paddr=000d7138 vaddr=400847f8 size=12a38h ( 76344) load[0m
+[0;32mI (435) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (435) boot: Disabling RNG early entropy source...[0m
+[0;32mI (447) cpu_start: Multicore app[0m
+[0;32mI (456) cpu_start: Pro cpu start user code[0m
+[0;32mI (456) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (456) app_init: Application information:[0m
+[0;32mI (459) app_init: Project name:     smart_bottle[0m
+[0;32mI (464) app_init: App version:      1[0m
+[0;32mI (468) app_init: Compile time:     Feb 16 2025 22:26:41[0m
+[0;32mI (474) app_init: ELF file SHA256:  c0e119bf2...[0m
+[0;32mI (480) app_init: ESP-IDF:          v5.3[0m
+[0;32mI (484) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (489) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (494) efuse_init: Chip rev:         v3.0[0m
+[0;32mI (499) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (506) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (512) heap_init: At 3FFB81A0 len 00027E60 (159 KiB): DRAM[0m
+[0;32mI (518) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (525) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (531) heap_init: At 40097230 len 00008DD0 (35 KiB): IRAM[0m
+[0;32mI (539) spi_flash: detected chip: generic[0m
+[0;32mI (542) spi_flash: flash io: dio[0m
+[0;33mW (546) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (560) main_task: Started on CPU0[0m
+[0;32mI (564) main_task: Calling app_main()[0m
+[0;32mI (1342) SPIFFS: Initializing SPIFFS[0m
+[0;32mI (1380) SPIFFS: SPIFFS mounted successfully![0m
+[0;31mE (1843) SPIFFS: Identical file found as /spiffs/index.html[0m
+[0;32mI (1874) SPIFFS: Total space: 474641 bytes, Used space: 17319 bytes[0m
+[0;32mI (1884) SPIFFS: Found file: index.html[0m
+[0;32mI (1908) SPIFFS: SPIFFS initialized successfully[0m
+[0;32mI (1909) CAPTIVE_PORTAL: Setting up Wi-Fi AP...[0m
+[0;32mI (1912) wifi:wifi driver task: 3ffc1c58, prio:23, stack:6656, core=0[0m
+[0;32mI (1924) wifi:wifi firmware version: 0caa81945[0m
+[0;32mI (1924) wifi:wifi certification version: v7.0[0m
+[0;32mI (1924) wifi:config NVS flash: enabled[0m
+[0;32mI (1926) wifi:config nano formating: disabled[0m
+[0;32mI (1930) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (1935) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (1939) wifi:Init management short buffer num: 32[0m
+[0;32mI (1944) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (1948) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (1952) wifi:Init static rx buffer num: 10[0m
+[0;32mI (1956) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (1961) wifi_init: rx ba win: 6[0m
+[0;32mI (1964) wifi_init: accept mbox: 6[0m
+[0;32mI (1968) wifi_init: tcpip mbox: 32[0m
+[0;32mI (1972) wifi_init: udp mbox: 6[0m
+[0;32mI (1976) wifi_init: tcp mbox: 6[0m
+[0;32mI (1980) wifi_init: tcp tx win: 5760[0m
+[0;32mI (1984) wifi_init: tcp rx win: 5760[0m
+[0;32mI (1988) wifi_init: tcp mss: 1440[0m
+[0;32mI (1992) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (1997) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (2007) phy_init: phy_version 4830,54550f7,Jun 20 2024,14:22:08[0m
+[0;33mW (2090) phy_init: saving new calibration data because of checksum failure, mode(0)[0m
+32.06,(30.25)[0;32mI (2180) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (2184) wifi:mode : softAP (40:91:51:fc:68:d5)[0m
+[0;32mI (2186) wifi:Total power save buffer number: 16[0m
+[0;32mI (2186) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (2189) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (2196) CAPTIVE_PORTAL: Wi-Fi AP started with SSID: CaptivePortal_www.smart.bottle[0m
+[0;32mI (2197) esp_netif_lwip: DHCP server started on interface WIFI_AP_DEF with IP: 192.168.4.1[0m
+[0;32mI (2210) CAPTIVE_PORTAL: SoftAP IP: 192.168.4.1[0m
+[0;32mI (2215) CAPTIVE_PORTAL: DNS server started.[0m
+[0;32mI (2224) WEBSOCKET: WebSocket handler registered at /ws[0m
+[0;32mI (2226) CAPTIVE_PORTAL: Captive Portal Running![0m
+[0;32mI (2232) CAPTIVE_PORTAL: Binding DNS server to AP IP: 192.168.4.1[0m
+[0;32mI (2238) CAPTIVE_PORTAL: SERVER IP:192.168.4.1:53  len:16 [0m
+[0;32mI (2244) CAPTIVE_PORTAL: Binding SUCCESS![0m
+[0;32mI (2249) CAPTIVE_PORTAL: DNS Server started on port 53[0m
+[0;32mI (2255) CAPTIVE_PORTAL: Server bound to 192.168.4.1:53[0m
+[0;32mI (2261) CAPTIVE_PORTAL: DNS Server started on AP interface, IP: 192.168.4.1, Port: 53[0m
+[0;32mI (2269) CAPTIVE_PORTAL: Network Mask: 255.255.255.0[0m
+[0;32mI (2275) CAPTIVE_PORTAL: DNS IP 192.168.4.1:53[0m
+[0;32mI (2281) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+[0;32mI (2244) main_task: Returned from app_main()[0m
+[0;32mI (2368) wifi:new:<1,1>, old:<1,1>, ap:<1,1>, sta:<255,255>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (2369) wifi:station: 48:e7:da:53:ac:f1 join, AID=1, bgn, 40U[0m
+[0;32mI (2430) wifi:<ba-add>idx:2 (ifx:1, 48:e7:da:53:ac:f1), tid:0, ssn:1, winSize:64[0m
+[0;32mI (2451) CAPTIVE_PORTAL: Received 43 bytes from 192.168.4.2:42667[0m
+[0;32mI (2451) CAPTIVE_PORTAL: HOSTNAME: push.services.mozilla.com[0m
+[0;32mI (2453) CAPTIVE_PORTAL: Received DNS Query for: push.services.mozilla.com[0m
+[0;32mI (2461) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (2466) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (2474) CAPTIVE_PORTAL: Received 43 bytes from 192.168.4.2:42667[0m
+[0;32mI (2481) CAPTIVE_PORTAL: HOSTNAME: push.services.mozilla.com[0m
+[0;32mI (2487) CAPTIVE_PORTAL: Received DNS Query for: push.services.mozilla.com[0m
+[0;32mI (2495) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (2500) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (2508) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:57683[0m
+[0;32mI (2514) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (2520) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (2527) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (2533) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (2540) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:57683[0m
+[0;32mI (2547) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (2553) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (2560) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (2565) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.25)[0;32mI (3237) DS18B20: Temperature: 30.25°C[0m
+0.06,(30.25)[0;32mI (4293) DS18B20: Temperature: 30.19°C[0m
+0.00,(30.19)[0;32mI (5348) DS18B20: Temperature: 30.19°C[0m
+0.06,(30.19)[0;32mI (6404) DS18B20: Temperature: 30.25°C[0m
+0.06,(30.25)[0;32mI (7460) DS18B20: Temperature: 30.19°C[0m
+[0;32mI (7573) CAPTIVE_PORTAL: Received -1 bytes from 192.168.4.2:57683[0m
+[0;31mE (7573) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (7576) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (7581) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.19)[0;32mI (8516) DS18B20: Temperature: 30.19°C[0m
+0.00,(30.19)[0;32mI (9572) DS18B20: Temperature: 30.19°C[0m
+[0;32mI (10616) CAPTIVE_PORTAL: Received 28 bytes from 192.168.4.2:47705[0m
+[0;32mI (10616) CAPTIVE_PORTAL: HOSTNAME: dns.google[0m
+[0;32mI (10617) CAPTIVE_PORTAL: Received DNS Query for: dns.google[0m
+[0;32mI (10624) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+0.06,(30.19)[0;32mI (10630) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (10630) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (11268) wifi:station: 48:e7:da:53:ac:f1 leave, AID = 1, reason = 3, bss_flags is 33786979, bss:0x3ffb9554[0m
+[0;32mI (11269) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<255,255>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (11276) wifi:<ba-del>idx:2, tid:0[0m
+[0;32mI (11278) CAPTIVE_PORTAL: Client disconnected, setting IP to 0.0.0.0[0m
+0.00,(30.25)[0;32mI (11698) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (12754) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (13810) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (14866) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (15638) CAPTIVE_PORTAL: Received -1 bytes from 0.0.0.0:0[0m
+[0;31mE (15638) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (15640) CAPTIVE_PORTAL: Pre-receive client address: 0.0.0.0, len:16[0m
+0.00,(30.25)[0;32mI (15922) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (16297) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<255,255>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (16299) wifi:station: 48:e7:da:53:ac:f1 join, AID=1, bgn, 40U[0m
+[0;32mI (16345) esp_netif_lwip: DHCP server assigned IP to a client, IP is: 192.168.4.2[0m
+[0;32mI (16345) CAPTIVE_PORTAL: New client assigned IP: 192.168.4.2[0m
+[0;32mI (16349) CAPTIVE_PORTAL: Client IP 192.168.4.2:53[0m
+[0;32mI (16363) wifi:<ba-add>idx:2 (ifx:1, 48:e7:da:53:ac:f1), tid:0, ssn:1, winSize:64[0m
+0.06,(30.25)[0;32mI (16979) DS18B20: Temperature: 30.19°C[0m
+0.06,(30.19)[0;32mI (18035) DS18B20: Temperature: 30.25°C[0m
+0.06,(30.25)[0;32mI (19091) DS18B20: Temperature: 30.19°C[0m
+0.06,(30.19)[0;32mI (20147) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (20647) CAPTIVE_PORTAL: Received -1 bytes from 192.168.4.2:53[0m
+[0;31mE (20647) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (20650) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (20655) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.25)[0;32mI (21203) DS18B20: Temperature: 30.25°C[0m
+0.06,(30.25)[0;32mI (22259) DS18B20: Temperature: 30.19°C[0m
+0.00,(30.19)[0;32mI (23314) DS18B20: Temperature: 30.19°C[0m
+0.06,(30.19)[0;32mI (24371) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (24383) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:53936[0m
+[0;32mI (24383) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+[0;32mI (24384) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+[0;32mI (24391) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (24398) CAPTIVE_PORTAL: Query first bytes: [0m
+6e ad 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (24408) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:53936[0m
+[0;32mI (24415) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (24420) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (24428) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:53936[0m
+[0;32mI (24434) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+[0;32mI (24440) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+[0;32mI (24447) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (24454) CAPTIVE_PORTAL: Query first bytes: [0m
+3a ac 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (24463) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:53936[0m
+[0;32mI (24470) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (24476) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (24484) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:38471[0m
+[0;32mI (24490) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+[0;32mI (24496) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+[0;32mI (24503) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (24510) CAPTIVE_PORTAL: Query first bytes: [0m
+d3 70 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (24520) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:38471[0m
+[0;32mI (24526) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (24532) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (24539) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:38471[0m
+[0;32mI (24546) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+[0;32mI (24552) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+[0;32mI (24559) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (24566) CAPTIVE_PORTAL: Query first bytes: [0m
+3a 73 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (24575) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:38471[0m
+[0;32mI (24582) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (24588) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (24617) CAPTIVE_PORTAL: Received 28 bytes from 192.168.4.2:47705[0m
+[0;32mI (24617) CAPTIVE_PORTAL: HOSTNAME: dns.google[0m
+[0;32mI (24618) CAPTIVE_PORTAL: Received DNS Query for: dns.google[0m
+[0;32mI (24625) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (24631) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (25378) CAPTIVE_PORTAL: Received 42 bytes from 192.168.4.2:48785[0m
+[0;32mI (25378) CAPTIVE_PORTAL: HOSTNAME: detectportal.firefox.com[0m
+[0;32mI (25380) CAPTIVE_PORTAL: Received DNS Query for: detectportal.firefox.com[0m
+[0;32mI (25388) CAPTIVE_PORTAL: Resolving detectportal.firefox.com to 192.168.4.1[0m
+[0;32mI (25395) CAPTIVE_PORTAL: Query first bytes: [0m
+81 4b 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (25405) CAPTIVE_PORTAL: Successfully sent 58 bytes to 192.168.4.2:48785[0m
+[0;32mI (25412) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (25417) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (25425) CAPTIVE_PORTAL: Received 42 bytes from 192.168.4.2:48785[0m
+0.00,(30.25)[0;32mI (25432) CAPTIVE_PORTAL: HOSTNAME: detectportal.firefox.com[0m
+[0;32mI (25432) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (25439) CAPTIVE_PORTAL: Received DNS Query for: detectportal.firefox.com[0m
+[0;32mI (25451) CAPTIVE_PORTAL: Resolving detectportal.firefox.com to 192.168.4.1[0m
+[0;32mI (25459) CAPTIVE_PORTAL: Query first bytes: [0m
+cb 40 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (25468) CAPTIVE_PORTAL: Successfully sent 58 bytes to 192.168.4.2:48785[0m
+[0;32mI (25475) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (25480) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (25488) CAPTIVE_PORTAL: Received 29 bytes from 192.168.4.2:57743[0m
+[0;32mI (25495) CAPTIVE_PORTAL: HOSTNAME: example.org[0m
+[0;32mI (25500) CAPTIVE_PORTAL: Received DNS Query for: example.org[0m
+[0;32mI (25507) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (25512) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (25520) CAPTIVE_PORTAL: Received 29 bytes from 192.168.4.2:57743[0m
+[0;32mI (25527) CAPTIVE_PORTAL: HOSTNAME: example.org[0m
+[0;32mI (25532) CAPTIVE_PORTAL: Received DNS Query for: example.org[0m
+[0;32mI (25539) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (25544) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (25552) CAPTIVE_PORTAL: Received 36 bytes from 192.168.4.2:34897[0m
+[0;32mI (25559) CAPTIVE_PORTAL: HOSTNAME: cloudflare-dns.com[0m
+[0;32mI (25565) CAPTIVE_PORTAL: Received DNS Query for: cloudflare-dns.com[0m
+[0;32mI (25572) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (25578) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (25585) CAPTIVE_PORTAL: Received 29 bytes from 192.168.4.2:54354[0m
+[0;32mI (25592) CAPTIVE_PORTAL: HOSTNAME: example.org[0m
+[0;32mI (25597) CAPTIVE_PORTAL: Received DNS Query for: example.org[0m
+[0;32mI (25604) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (25609) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (25617) CAPTIVE_PORTAL: Received 31 bytes from 192.168.4.2:39143[0m
+[0;32mI (25624) CAPTIVE_PORTAL: HOSTNAME: ipv4only.arpa[0m
+[0;32mI (25629) CAPTIVE_PORTAL: Received DNS Query for: ipv4only.arpa[0m
+[0;32mI (25636) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (25642) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.25)[0;32mI (26500) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (27382) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:54327[0m
+[0;32mI (27383) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+[0;32mI (27384) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+[0;32mI (27391) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (27398) CAPTIVE_PORTAL: Query first bytes: [0m
+f1 25 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (27408) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:54327[0m
+[0;32mI (27414) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (27420) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (27428) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:54327[0m
+[0;32mI (27434) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+[0;32mI (27440) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+[0;32mI (27447) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (27454) CAPTIVE_PORTAL: Query first bytes: [0m
+df 27 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (27463) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:54327[0m
+[0;32mI (27471) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (27476) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (27485) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:49178[0m
+[0;32mI (27490) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+[0;32mI (27496) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+[0;32mI (27503) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (27510) CAPTIVE_PORTAL: Query first bytes: [0m
+1d 9a 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (27519) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:49178[0m
+[0;32mI (27526) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (27532) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (27539) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:49178[0m
+[0;32mI (27546) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+[0;32mI (27552) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+0.00,(30.25)[0;32mI (27559) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (27560) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (27567) CAPTIVE_PORTAL: Query first bytes: [0m
+66 94 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (27581) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:49178[0m
+[0;32mI (27588) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (27593) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (27601) CAPTIVE_PORTAL: Received 32 bytes from 192.168.4.2:37644[0m
+[0;32mI (27607) CAPTIVE_PORTAL: HOSTNAME: www.google.com[0m
+[0;32mI (27613) CAPTIVE_PORTAL: Received DNS Query for: www.google.com[0m
+[0;32mI (27620) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (27626) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.06,(30.25)[0;32mI (28627) DS18B20: Temperature: 30.19°C[0m
+0.06,(30.19)[0;32mI (29683) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (30103) CAPTIVE_PORTAL: Received 42 bytes from 192.168.4.2:47249[0m
+[0;32mI (30104) CAPTIVE_PORTAL: HOSTNAME: 2.4.168.192.in-addr.arpa[0m
+[0;32mI (30106) CAPTIVE_PORTAL: Received DNS Query for: 2.4.168.192.in-addr.arpa[0m
+[0;32mI (30114) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (30119) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (30467) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:35909[0m
+[0;32mI (30467) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (30469) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (30476) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (30481) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (30489) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:59261[0m
+[0;32mI (30496) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (30502) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (30509) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (30514) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (30522) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:59261[0m
+[0;32mI (30529) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (30534) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (30542) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (30547) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.25)[0;32mI (30739) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (31380) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:40044[0m
+[0;32mI (31381) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+[0;32mI (31382) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+[0;32mI (31389) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (31396) CAPTIVE_PORTAL: Query first bytes: [0m
+21 9b 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (31406) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:40044[0m
+[0;32mI (31412) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (31418) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (31426) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:40044[0m
+[0;32mI (31432) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+[0;32mI (31438) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+[0;32mI (31445) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (31452) CAPTIVE_PORTAL: Query first bytes: [0m
+d1 99 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (31461) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:40044[0m
+[0;32mI (31468) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (31474) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (31482) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:41275[0m
+[0;32mI (31488) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+[0;32mI (31494) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+[0;32mI (31501) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (31508) CAPTIVE_PORTAL: Query first bytes: [0m
+e0 cc 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (31517) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:41275[0m
+[0;32mI (31524) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (31530) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (31537) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:41275[0m
+[0;32mI (31544) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+[0;32mI (31550) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+[0;32mI (31557) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (31564) CAPTIVE_PORTAL: Query first bytes: [0m
+f0 cd 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (31573) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:41275[0m
+[0;32mI (31580) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (31586) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.25)[0;32mI (31795) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (32675) CAPTIVE_PORTAL: Received 34 bytes from 192.168.4.2:57329[0m
+[0;32mI (32676) CAPTIVE_PORTAL: HOSTNAME: www.smart.bottle[0m
+[0;32mI (32677) CAPTIVE_PORTAL: Received DNS Query for: www.smart.bottle[0m
+[0;32mI (32684) CAPTIVE_PORTAL: Resolving www.smart.bottle to 192.168.4.1[0m
+[0;32mI (32691) CAPTIVE_PORTAL: Query first bytes: [0m
+24 2e 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (32701) CAPTIVE_PORTAL: Successfully sent 50 bytes to 192.168.4.2:57329[0m
+[0;32mI (32707) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (32713) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (32721) CAPTIVE_PORTAL: Received 34 bytes from 192.168.4.2:57329[0m
+[0;32mI (32727) CAPTIVE_PORTAL: HOSTNAME: www.smart.bottle[0m
+[0;32mI (32733) CAPTIVE_PORTAL: Received DNS Query for: www.smart.bottle[0m
+[0;32mI (32740) CAPTIVE_PORTAL: Resolving www.smart.bottle to 192.168.4.1[0m
+[0;32mI (32747) CAPTIVE_PORTAL: Query first bytes: [0m
+15 20 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (32756) CAPTIVE_PORTAL: Successfully sent 50 bytes to 192.168.4.2:57329[0m
+[0;32mI (32763) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (32769) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.06,(30.25)[0;32mI (32851) DS18B20: Temperature: 30.19°C[0m
+[0;32mI (32872) CAPTIVE_PORTAL: Received 34 bytes from 192.168.4.2:51458[0m
+[0;32mI (32873) CAPTIVE_PORTAL: HOSTNAME: www.smart.bottle[0m
+[0;32mI (32874) CAPTIVE_PORTAL: Received DNS Query for: www.smart.bottle[0m
+[0;32mI (32882) CAPTIVE_PORTAL: Resolving www.smart.bottle to 192.168.4.1[0m
+[0;32mI (32888) CAPTIVE_PORTAL: Query first bytes: [0m
+46 a9 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (32898) CAPTIVE_PORTAL: Successfully sent 50 bytes to 192.168.4.2:51458[0m
+[0;32mI (32907) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (32910) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;33mW (32960) WEBSOCKET: Page Hosted![0m
+[0;31mE (33008) WEBSOCKET: New WebSocket client connected: FD=59[0m
+[0;32mI (33477) CAPTIVE_PORTAL: Received 42 bytes from 192.168.4.2:42891[0m
+[0;32mI (33478) CAPTIVE_PORTAL: HOSTNAME: detectportal.firefox.com[0m
+[0;32mI (33480) CAPTIVE_PORTAL: Received DNS Query for: detectportal.firefox.com[0m
+[0;32mI (33487) CAPTIVE_PORTAL: Resolving detectportal.firefox.com to 192.168.4.1[0m
+[0;32mI (33495) CAPTIVE_PORTAL: Query first bytes: [0m
+c8 eb 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (33505) CAPTIVE_PORTAL: Successfully sent 58 bytes to 192.168.4.2:42891[0m
+[0;32mI (33511) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (33517) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (33525) CAPTIVE_PORTAL: Received 42 bytes from 192.168.4.2:42891[0m
+[0;32mI (33531) CAPTIVE_PORTAL: HOSTNAME: detectportal.firefox.com[0m
+[0;32mI (33537) CAPTIVE_PORTAL: Received DNS Query for: detectportal.firefox.com[0m
+[0;32mI (33545) CAPTIVE_PORTAL: Resolving detectportal.firefox.com to 192.168.4.1[0m
+[0;32mI (33553) CAPTIVE_PORTAL: Query first bytes: [0m
+9a e9 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (33562) CAPTIVE_PORTAL: Successfully sent 58 bytes to 192.168.4.2:42891[0m
+[0;32mI (33569) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;33mW (33572) httpd_uri: httpd_uri: URI '/canonical.html' not found[0m
+[0;32mI (33574) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;33mW (33581) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;33mW (33616) httpd_uri: httpd_uri: URI '/canonical.html' not found[0m
+[0;33mW (33616) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;33mW (33637) httpd_uri: httpd_uri: URI '/canonical.html' not found[0m
+[0;33mW (33638) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+0.06,(30.19)[0;32mI (33908) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (34630) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:43068[0m
+[0;32mI (34630) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+[0;32mI (34631) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+[0;32mI (34638) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (34645) CAPTIVE_PORTAL: Query first bytes: [0m
+98 6c 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (34655) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:43068[0m
+[0;32mI (34662) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (34667) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (34675) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:43068[0m
+[0;32mI (34681) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+[0;32mI (34687) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+[0;32mI (34694) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (34701) CAPTIVE_PORTAL: Query first bytes: [0m
+8c 6d 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (34710) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:43068[0m
+[0;32mI (34717) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (34723) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (34731) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:46233[0m
+[0;32mI (34737) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+[0;32mI (34743) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+[0;32mI (34750) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (34757) CAPTIVE_PORTAL: Query first bytes: [0m
+f4 ab 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (34766) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:46233[0m
+[0;32mI (34773) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (34779) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (34786) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:46233[0m
+[0;32mI (34793) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+[0;32mI (34799) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+[0;32mI (34806) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (34813) CAPTIVE_PORTAL: Query first bytes: [0m
+e6 aa 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (34822) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:46233[0m
+[0;32mI (34829) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (34835) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (34842) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:41131[0m
+[0;32mI (34849) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+[0;32mI (34855) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+[0;32mI (34862) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (34869) CAPTIVE_PORTAL: Query first bytes: [0m
+7f f3 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (34878) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:41131[0m
+[0;32mI (34885) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (34890) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (34898) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:41131[0m
+[0;32mI (34905) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+[0;32mI (34910) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+[0;32mI (34917) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (34924) CAPTIVE_PORTAL: Query first bytes: [0m
+0e f4 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (34934) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:41131[0m
+[0;32mI (34941) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (34946) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (34954) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:57272[0m
+[0;32mI (34961) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+0.06,(30.25)[0;32mI (34966) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+[0;32mI (34967) DS18B20: Temperature: 30.19°C[0m
+[0;32mI (34974) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (34986) CAPTIVE_PORTAL: Query first bytes: [0m
+30 98 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (34995) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:57272[0m
+[0;32mI (35002) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (35008) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.06,(30.19)[0;32mI (36035) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (37091) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (38146) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (39202) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (39384) CAPTIVE_PORTAL: Received 29 bytes from 192.168.4.2:57743[0m
+[0;32mI (39385) CAPTIVE_PORTAL: HOSTNAME: example.org[0m
+[0;32mI (39386) CAPTIVE_PORTAL: Received DNS Query for: example.org[0m
+[0;32mI (39392) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (39398) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (39406) CAPTIVE_PORTAL: Received 29 bytes from 192.168.4.2:57743[0m
+[0;32mI (39412) CAPTIVE_PORTAL: HOSTNAME: example.org[0m
+[0;32mI (39418) CAPTIVE_PORTAL: Received DNS Query for: example.org[0m
+[0;32mI (39424) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (39430) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (39438) CAPTIVE_PORTAL: Received 42 bytes from 192.168.4.2:43482[0m
+[0;32mI (39444) CAPTIVE_PORTAL: HOSTNAME: detectportal.firefox.com[0m
+[0;32mI (39451) CAPTIVE_PORTAL: Received DNS Query for: detectportal.firefox.com[0m
+[0;32mI (39458) CAPTIVE_PORTAL: Resolving detectportal.firefox.com to 192.168.4.1[0m
+[0;32mI (39466) CAPTIVE_PORTAL: Query first bytes: [0m
+f4 94 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (39475) CAPTIVE_PORTAL: Successfully sent 58 bytes to 192.168.4.2:43482[0m
+[0;32mI (39482) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (39488) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (39495) CAPTIVE_PORTAL: Received 42 bytes from 192.168.4.2:43482[0m
+[0;32mI (39502) CAPTIVE_PORTAL: HOSTNAME: detectportal.firefox.com[0m
+[0;32mI (39508) CAPTIVE_PORTAL: Received DNS Query for: detectportal.firefox.com[0m
+[0;32mI (39516) CAPTIVE_PORTAL: Resolving detectportal.firefox.com to 192.168.4.1[0m
+[0;32mI (39523) CAPTIVE_PORTAL: Query first bytes: [0m
+9a 9e 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (39533) CAPTIVE_PORTAL: Successfully sent 58 bytes to 192.168.4.2:43482[0m
+[0;32mI (39540) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (39545) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (39553) CAPTIVE_PORTAL: Received 36 bytes from 192.168.4.2:34897[0m
+[0;32mI (39560) CAPTIVE_PORTAL: HOSTNAME: cloudflare-dns.com[0m
+[0;32mI (39565) CAPTIVE_PORTAL: Received DNS Query for: cloudflare-dns.com[0m
+[0;32mI (39573) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (39578) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (39586) CAPTIVE_PORTAL: Received 31 bytes from 192.168.4.2:39143[0m
+[0;32mI (39593) CAPTIVE_PORTAL: HOSTNAME: ipv4only.arpa[0m
+[0;32mI (39598) CAPTIVE_PORTAL: Received DNS Query for: ipv4only.arpa[0m
+[0;32mI (39605) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (39611) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (39618) CAPTIVE_PORTAL: Received 42 bytes from 192.168.4.2:42278[0m
+[0;32mI (39625) CAPTIVE_PORTAL: HOSTNAME: detectportal.firefox.com[0m
+[0;32mI (39631) CAPTIVE_PORTAL: Received DNS Query for: detectportal.firefox.com[0m
+[0;32mI (39639) CAPTIVE_PORTAL: Resolving detectportal.firefox.com to 192.168.4.1[0m
+[0;32mI (39647) CAPTIVE_PORTAL: Query first bytes: [0m
+1a 81 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (39656) CAPTIVE_PORTAL: Successfully sent 58 bytes to 192.168.4.2:42278[0m
+[0;32mI (39663) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (39668) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.25)[0;32mI (40259) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (40630) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:57272[0m
+[0;32mI (40630) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+[0;32mI (40632) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+[0;32mI (40639) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (40646) CAPTIVE_PORTAL: Query first bytes: [0m
+30 98 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (40655) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:57272[0m
+[0;32mI (40662) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (40667) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (40675) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:57272[0m
+[0;32mI (40682) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+[0;32mI (40687) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+[0;32mI (40694) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (40701) CAPTIVE_PORTAL: Query first bytes: [0m
+ef 99 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (40711) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:57272[0m
+[0;32mI (40718) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (40723) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (41117) CAPTIVE_PORTAL: Received 48 bytes from 192.168.4.2:36605[0m
+[0;32mI (41118) CAPTIVE_PORTAL: HOSTNAME: incoming.telemetry.mozilla.org[0m
+[0;32mI (41120) CAPTIVE_PORTAL: Received DNS Query for: incoming.telemetry.mozilla.org[0m
+[0;32mI (41129) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (41134) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (41142) CAPTIVE_PORTAL: Received 48 bytes from 192.168.4.2:36605[0m
+[0;32mI (41149) CAPTIVE_PORTAL: HOSTNAME: incoming.telemetry.mozilla.org[0m
+[0;32mI (41155) CAPTIVE_PORTAL: Received DNS Query for: incoming.telemetry.mozilla.org[0m
+[0;32mI (41164) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (41170) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.25)[0;32mI (41315) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (41418) CAPTIVE_PORTAL: Received 32 bytes from 192.168.4.2:37644[0m
+[0;32mI (41419) CAPTIVE_PORTAL: HOSTNAME: www.google.com[0m
+[0;32mI (41420) CAPTIVE_PORTAL: Received DNS Query for: www.google.com[0m
+[0;32mI (41427) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (41432) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.25)[0;32mI (42371) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (43427) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (44139) CAPTIVE_PORTAL: Received 42 bytes from 192.168.4.2:47249[0m
+[0;32mI (44140) CAPTIVE_PORTAL: HOSTNAME: 2.4.168.192.in-addr.arpa[0m
+[0;32mI (44142) CAPTIVE_PORTAL: Received DNS Query for: 2.4.168.192.in-addr.arpa[0m
+[0;32mI (44150) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (44156) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.25)[0;32mI (44483) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (44498) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:35909[0m
+[0;32mI (44498) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (44499) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (44507) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (44512) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (44520) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:59261[0m
+[0;32mI (44527) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (44532) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (44540) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (44545) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (44553) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:59261[0m
+[0;32mI (44560) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (44565) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (44573) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (44578) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.25)[0;32mI (45539) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (46596) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (47543) CAPTIVE_PORTAL: Received 42 bytes from 192.168.4.2:48039[0m
+[0;32mI (47544) CAPTIVE_PORTAL: HOSTNAME: detectportal.firefox.com[0m
+[0;32mI (47546) CAPTIVE_PORTAL: Received DNS Query for: detectportal.firefox.com[0m
+[0;32mI (47554) CAPTIVE_PORTAL: Resolving detectportal.firefox.com to 192.168.4.1[0m
+[0;32mI (47561) CAPTIVE_PORTAL: Query first bytes: [0m
+04 82 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (47570) CAPTIVE_PORTAL: Successfully sent 58 bytes to 192.168.4.2:48039[0m
+[0;32mI (47578) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (47583) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (47591) CAPTIVE_PORTAL: Received 42 bytes from 192.168.4.2:48039[0m
+[0;32mI (47597) CAPTIVE_PORTAL: HOSTNAME: detectportal.firefox.com[0m
+[0;32mI (47604) CAPTIVE_PORTAL: Received DNS Query for: detectportal.firefox.com[0m
+[0;32mI (47611) CAPTIVE_PORTAL: Resolving detectportal.firefox.com to 192.168.4.1[0m
+[0;32mI (47619) CAPTIVE_PORTAL: Query first bytes: [0m
+da 7c 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (47628) CAPTIVE_PORTAL: Successfully sent 58 bytes to 192.168.4.2:48039[0m
+[0;32mI (47635) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (47641) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.25)[0;32mI (47652) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (47717) CAPTIVE_PORTAL: Received 42 bytes from 192.168.4.2:34256[0m
+[0;32mI (47718) CAPTIVE_PORTAL: HOSTNAME: detectportal.firefox.com[0m
+[0;32mI (47720) CAPTIVE_PORTAL: Received DNS Query for: detectportal.firefox.com[0m
+[0;32mI (47727) CAPTIVE_PORTAL: Resolving detectportal.firefox.com to 192.168.4.1[0m
+[0;32mI (47735) CAPTIVE_PORTAL: Query first bytes: [0m
+05 0e 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (47744) CAPTIVE_PORTAL: Successfully sent 58 bytes to 192.168.4.2:34256[0m
+[0;32mI (47752) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;33mW (47754) httpd_uri: httpd_uri: URI '/success.txt?ipv4' not found[0m
+[0;32mI (47757) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;33mW (47764) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;32mI (48662) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:48985[0m
+[0;32mI (48663) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+[0;32mI (48664) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+[0;32mI (48671) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (48678) CAPTIVE_PORTAL: Query first bytes: [0m
+2b 52 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (48687) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:48985[0m
+[0;32mI (48694) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (48700) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (48708) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:48985[0m
+0.00,(30.25)[0;32mI (48714) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+[0;32mI (48715) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (48721) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+[0;32mI (48732) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (48739) CAPTIVE_PORTAL: Query first bytes: [0m
+74 53 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (48749) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:48985[0m
+[0;32mI (48756) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (48761) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;33mW (48947) WEBSOCKET: Page Hosted![0m
+[0;31mE (48955) WEBSOCKET: New WebSocket client connected: FD=61[0m
+0.06,(30.25)[0;32mI (49782) DS18B20: Temperature: 30.19°C[0m
+0.00,(30.19)[0;32mI (50839) DS18B20: Temperature: 30.19°C[0m
+0.06,(30.19)[0;32mI (51894) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (52951) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (53388) CAPTIVE_PORTAL: Received 29 bytes from 192.168.4.2:60848[0m
+[0;32mI (53389) CAPTIVE_PORTAL: HOSTNAME: example.org[0m
+[0;32mI (53390) CAPTIVE_PORTAL: Received DNS Query for: example.org[0m
+[0;32mI (53397) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (53402) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (53410) CAPTIVE_PORTAL: Received 29 bytes from 192.168.4.2:60848[0m
+[0;32mI (53416) CAPTIVE_PORTAL: HOSTNAME: example.org[0m
+[0;32mI (53422) CAPTIVE_PORTAL: Received DNS Query for: example.org[0m
+[0;32mI (53429) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (53434) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (53442) CAPTIVE_PORTAL: Received 31 bytes from 192.168.4.2:44463[0m
+[0;32mI (53448) CAPTIVE_PORTAL: HOSTNAME: ipv4only.arpa[0m
+[0;32mI (53454) CAPTIVE_PORTAL: Received DNS Query for: ipv4only.arpa[0m
+[0;32mI (53461) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (53466) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (53474) CAPTIVE_PORTAL: Received 31 bytes from 192.168.4.2:44463[0m
+[0;32mI (53481) CAPTIVE_PORTAL: HOSTNAME: ipv4only.arpa[0m
+[0;32mI (53486) CAPTIVE_PORTAL: Received DNS Query for: ipv4only.arpa[0m
+[0;32mI (53493) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (53499) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (53506) CAPTIVE_PORTAL: Received 29 bytes from 192.168.4.2:56683[0m
+[0;32mI (53513) CAPTIVE_PORTAL: HOSTNAME: example.org[0m
+[0;32mI (53518) CAPTIVE_PORTAL: Received DNS Query for: example.org[0m
+[0;32mI (53525) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (53531) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (53538) CAPTIVE_PORTAL: Received 43 bytes from 192.168.4.2:47514[0m
+[0;32mI (53545) CAPTIVE_PORTAL: HOSTNAME: push.services.mozilla.com[0m
+[0;32mI (53551) CAPTIVE_PORTAL: Received DNS Query for: push.services.mozilla.com[0m
+[0;32mI (53559) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (53565) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (53573) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:39142[0m
+[0;32mI (53579) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+[0;32mI (53585) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+[0;32mI (53592) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (53599) CAPTIVE_PORTAL: Query first bytes: [0m
+df 32 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (53609) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:39142[0m
+[0;32mI (53615) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (53621) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (53628) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:39142[0m
+[0;32mI (53635) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+[0;32mI (53641) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+[0;32mI (53648) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (53655) CAPTIVE_PORTAL: Query first bytes: [0m
+be 2c 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (53664) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:39142[0m
+[0;32mI (53671) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (53677) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.25)[0;32mI (54007) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (55063) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (55136) CAPTIVE_PORTAL: Received 48 bytes from 192.168.4.2:36605[0m
+[0;32mI (55136) CAPTIVE_PORTAL: HOSTNAME: incoming.telemetry.mozilla.org[0m
+[0;32mI (55139) CAPTIVE_PORTAL: Received DNS Query for: incoming.telemetry.mozilla.org[0m
+[0;32mI (55148) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (55153) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (55161) CAPTIVE_PORTAL: Received 48 bytes from 192.168.4.2:36605[0m
+[0;32mI (55167) CAPTIVE_PORTAL: HOSTNAME: incoming.telemetry.mozilla.org[0m
+[0;32mI (55174) CAPTIVE_PORTAL: Received DNS Query for: incoming.telemetry.mozilla.org[0m
+[0;32mI (55183) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (55188) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.25)[0;32mI (56120) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (57175) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (58149) CAPTIVE_PORTAL: Received 41 bytes from 192.168.4.2:45257[0m
+[0;32mI (58150) CAPTIVE_PORTAL: HOSTNAME: 1.0.17.172.in-addr.arpa[0m
+[0;32mI (58152) CAPTIVE_PORTAL: Received DNS Query for: 1.0.17.172.in-addr.arpa[0m
+[0;32mI (58160) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (58165) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.06,(30.25)[0;32mI (58232) DS18B20: Temperature: 30.19°C[0m
+[0;32mI (58517) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:56436[0m
+[0;32mI (58517) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (58519) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (58526) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (58532) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (58539) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:56436[0m
+[0;32mI (58546) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (58552) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (58559) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (58565) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.06,(30.19)[0;32mI (59288) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (60344) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (61400) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (62455) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (63512) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (63572) CAPTIVE_PORTAL: Received -1 bytes from 192.168.4.2:56436[0m
+[0;31mE (63572) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (63575) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (63581) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.25)[0;32mI (64568) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (65623) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (66680) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (67421) CAPTIVE_PORTAL: Received 29 bytes from 192.168.4.2:60848[0m
+[0;32mI (67422) CAPTIVE_PORTAL: HOSTNAME: example.org[0m
+[0;32mI (67423) CAPTIVE_PORTAL: Received DNS Query for: example.org[0m
+[0;32mI (67430) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (67435) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (67443) CAPTIVE_PORTAL: Received 29 bytes from 192.168.4.2:60848[0m
+[0;32mI (67449) CAPTIVE_PORTAL: HOSTNAME: example.org[0m
+[0;32mI (67455) CAPTIVE_PORTAL: Received DNS Query for: example.org[0m
+[0;32mI (67462) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (67467) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (67475) CAPTIVE_PORTAL: Received 29 bytes from 192.168.4.2:56683[0m
+[0;32mI (67481) CAPTIVE_PORTAL: HOSTNAME: example.org[0m
+[0;32mI (67487) CAPTIVE_PORTAL: Received DNS Query for: example.org[0m
+[0;32mI (67493) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (67499) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (67507) CAPTIVE_PORTAL: Received 31 bytes from 192.168.4.2:44463[0m
+[0;32mI (67513) CAPTIVE_PORTAL: HOSTNAME: ipv4only.arpa[0m
+[0;32mI (67519) CAPTIVE_PORTAL: Received DNS Query for: ipv4only.arpa[0m
+[0;32mI (67526) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (67531) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (67539) CAPTIVE_PORTAL: Received 31 bytes from 192.168.4.2:44463[0m
+[0;32mI (67546) CAPTIVE_PORTAL: HOSTNAME: ipv4only.arpa[0m
+[0;32mI (67551) CAPTIVE_PORTAL: Received DNS Query for: ipv4only.arpa[0m
+[0;32mI (67558) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (67564) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (67571) CAPTIVE_PORTAL: Received 43 bytes from 192.168.4.2:47514[0m
+[0;32mI (67578) CAPTIVE_PORTAL: HOSTNAME: push.services.mozilla.com[0m
+[0;32mI (67584) CAPTIVE_PORTAL: Received DNS Query for: push.services.mozilla.com[0m
+[0;32mI (67592) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (67598) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (67606) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:48815[0m
+[0;32mI (67612) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+[0;32mI (67618) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+[0;32mI (67625) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (67632) CAPTIVE_PORTAL: Query first bytes: [0m
+ae 98 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (67642) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:48815[0m
+[0;32mI (67648) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (67654) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.25)[0;32mI (67736) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (68791) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (69149) CAPTIVE_PORTAL: Received 48 bytes from 192.168.4.2:54216[0m
+[0;32mI (69150) CAPTIVE_PORTAL: HOSTNAME: incoming.telemetry.mozilla.org[0m
+[0;32mI (69152) CAPTIVE_PORTAL: Received DNS Query for: incoming.telemetry.mozilla.org[0m
+[0;32mI (69161) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (69166) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (69174) CAPTIVE_PORTAL: Received 48 bytes from 192.168.4.2:54216[0m
+[0;32mI (69181) CAPTIVE_PORTAL: HOSTNAME: incoming.telemetry.mozilla.org[0m
+[0;32mI (69187) CAPTIVE_PORTAL: Received DNS Query for: incoming.telemetry.mozilla.org[0m
+[0;32mI (69196) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (69202) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.25)[0;32mI (69848) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (70903) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (71959) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (72166) CAPTIVE_PORTAL: Received 41 bytes from 192.168.4.2:45257[0m
+[0;32mI (72167) CAPTIVE_PORTAL: HOSTNAME: 1.0.17.172.in-addr.arpa[0m
+[0;32mI (72168) CAPTIVE_PORTAL: Received DNS Query for: 1.0.17.172.in-addr.arpa[0m
+[0;32mI (72177) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (72182) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (72530) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:56436[0m
+[0;32mI (72530) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (72532) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (72539) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (72545) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (72552) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:56436[0m
+[0;32mI (72559) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (72565) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (72572) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (72578) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.25)[0;32mI (73016) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (73430) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:48815[0m
+[0;32mI (73430) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+[0;32mI (73432) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+[0;32mI (73439) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (73446) CAPTIVE_PORTAL: Query first bytes: [0m
+ae 98 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (73455) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:48815[0m
+[0;32mI (73462) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (73468) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (73475) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:48815[0m
+[0;32mI (73482) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+[0;32mI (73488) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+[0;32mI (73495) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (73502) CAPTIVE_PORTAL: Query first bytes: [0m
+ff 9c 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (73511) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:48815[0m
+[0;32mI (73518) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (73523) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.25)[0;32mI (74072) DS18B20: Temperature: 30.25°C[0m
+0.06,(30.25)[0;32mI (75127) DS18B20: Temperature: 30.19°C[0m
+0.06,(30.19)[0;32mI (76184) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (77239) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (78295) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (78531) CAPTIVE_PORTAL: Received -1 bytes from 192.168.4.2:48815[0m
+[0;31mE (78531) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (78534) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (78540) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;33mW (78832) httpd_uri: httpd_uri: URI '/canonical.html' not found[0m
+[0;33mW (78833) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;33mW (78855) httpd_uri: httpd_uri: URI '/canonical.html' not found[0m
+[0;33mW (78856) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;33mW (78877) httpd_uri: httpd_uri: URI '/canonical.html' not found[0m
+[0;33mW (78878) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;33mW (78899) httpd_uri: httpd_uri: URI '/canonical.html' not found[0m
+[0;33mW (78899) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;33mW (78921) httpd_uri: httpd_uri: URI '/canonical.html' not found[0m
+[0;33mW (78922) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;33mW (79022) httpd_uri: httpd_uri: URI '/canonical.html' not found[0m
+[0;33mW (79022) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+0.00,(30.25)[0;32mI (79352) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (80409) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (81452) CAPTIVE_PORTAL: Received 43 bytes from 192.168.4.2:39766[0m
+[0;32mI (81452) CAPTIVE_PORTAL: HOSTNAME: push.services.mozilla.com[0m
+[0;32mI (81454) CAPTIVE_PORTAL: Received DNS Query for: push.services.mozilla.com[0m
+[0;32mI (81462) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+0.00,(30.25)[0;32mI (81468) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (81468) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (81477) CAPTIVE_PORTAL: Received 43 bytes from 192.168.4.2:39766[0m
+[0;32mI (81488) CAPTIVE_PORTAL: HOSTNAME: push.services.mozilla.com[0m
+[0;32mI (81494) CAPTIVE_PORTAL: Received DNS Query for: push.services.mozilla.com[0m
+[0;32mI (81502) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (81508) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (81520) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:45086[0m
+[0;32mI (81522) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+[0;32mI (81528) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+[0;32mI (81535) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (81542) CAPTIVE_PORTAL: Query first bytes: [0m
+8e 86 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (81552) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:45086[0m
+[0;32mI (81558) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (81563) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (81571) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:45086[0m
+[0;32mI (81578) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+[0;32mI (81583) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+[0;32mI (81590) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (81597) CAPTIVE_PORTAL: Query first bytes: [0m
+f3 87 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (81607) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:45086[0m
+[0;32mI (81614) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (81619) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (81627) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:56981[0m
+[0;32mI (81634) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+[0;32mI (81639) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+[0;32mI (81646) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (81653) CAPTIVE_PORTAL: Query first bytes: [0m
+87 6f 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (81662) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:56981[0m
+[0;32mI (81669) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (81675) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (81683) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:56981[0m
+[0;32mI (81689) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+[0;32mI (81695) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+[0;32mI (81702) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (81709) CAPTIVE_PORTAL: Query first bytes: [0m
+f1 6c 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (81718) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:56981[0m
+[0;32mI (81726) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (81731) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.25)[0;32mI (82537) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (83144) CAPTIVE_PORTAL: Received 48 bytes from 192.168.4.2:54216[0m
+[0;32mI (83144) CAPTIVE_PORTAL: HOSTNAME: incoming.telemetry.mozilla.org[0m
+[0;32mI (83146) CAPTIVE_PORTAL: Received DNS Query for: incoming.telemetry.mozilla.org[0m
+[0;32mI (83155) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (83161) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (83168) CAPTIVE_PORTAL: Received 48 bytes from 192.168.4.2:54216[0m
+[0;32mI (83175) CAPTIVE_PORTAL: HOSTNAME: incoming.telemetry.mozilla.org[0m
+[0;32mI (83182) CAPTIVE_PORTAL: Received DNS Query for: incoming.telemetry.mozilla.org[0m
+[0;32mI (83190) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (83196) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.25)[0;32mI (83594) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (84649) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (85411) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:41680[0m
+[0;32mI (85412) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+[0;32mI (85413) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+[0;32mI (85420) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (85427) CAPTIVE_PORTAL: Query first bytes: [0m
+35 b5 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (85437) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:41680[0m
+[0;32mI (85444) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (85449) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (85457) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:41680[0m
+[0;32mI (85463) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+[0;32mI (85469) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+[0;32mI (85476) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (85483) CAPTIVE_PORTAL: Query first bytes: [0m
+e2 ab 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (85492) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:41680[0m
+[0;32mI (85499) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (85505) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.25)[0;32mI (85706) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (86157) CAPTIVE_PORTAL: Received 41 bytes from 192.168.4.2:56317[0m
+[0;32mI (86158) CAPTIVE_PORTAL: HOSTNAME: 1.0.18.172.in-addr.arpa[0m
+[0;32mI (86160) CAPTIVE_PORTAL: Received DNS Query for: 1.0.18.172.in-addr.arpa[0m
+[0;32mI (86168) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (86173) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (86525) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:45321[0m
+[0;32mI (86526) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (86527) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (86535) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (86540) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (86548) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:45321[0m
+[0;32mI (86555) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (86560) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (86568) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (86573) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.06,(30.25)[0;32mI (86763) DS18B20: Temperature: 30.19°C[0m
+0.06,(30.19)[0;32mI (87819) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (88874) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (89930) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (90986) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (91581) CAPTIVE_PORTAL: Received -1 bytes from 192.168.4.2:45321[0m
+[0;31mE (91581) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (91584) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (91590) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.25)[0;32mI (92043) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (93099) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (94155) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (95210) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (95466) CAPTIVE_PORTAL: Received 43 bytes from 192.168.4.2:39766[0m
+[0;32mI (95467) CAPTIVE_PORTAL: HOSTNAME: push.services.mozilla.com[0m
+[0;32mI (95469) CAPTIVE_PORTAL: Received DNS Query for: push.services.mozilla.com[0m
+[0;32mI (95477) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (95483) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (95490) CAPTIVE_PORTAL: Received 43 bytes from 192.168.4.2:39766[0m
+[0;32mI (95497) CAPTIVE_PORTAL: HOSTNAME: push.services.mozilla.com[0m
+[0;32mI (95503) CAPTIVE_PORTAL: Received DNS Query for: push.services.mozilla.com[0m
+[0;32mI (95511) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (95517) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.25)[0;32mI (96268) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (97324) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (98379) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (99435) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (100172) CAPTIVE_PORTAL: Received 41 bytes from 192.168.4.2:56317[0m
+[0;32mI (100172) CAPTIVE_PORTAL: HOSTNAME: 1.0.18.172.in-addr.arpa[0m
+[0;32mI (100174) CAPTIVE_PORTAL: Received DNS Query for: 1.0.18.172.in-addr.arpa[0m
+[0;32mI (100182) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (100188) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.25)[0;32mI (100492) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (100578) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:45321[0m
+[0;32mI (100578) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (100580) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (100587) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (100593) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (100601) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:45321[0m
+[0;32mI (100608) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (100613) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (100621) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (100626) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (101443) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:40269[0m
+[0;32mI (101444) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+[0;32mI (101445) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+[0;32mI (101452) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (101459) CAPTIVE_PORTAL: Query first bytes: [0m
+ce 92 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (101469) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:40269[0m
+[0;32mI (101476) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (101481) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (101489) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:40269[0m
+[0;32mI (101496) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+[0;32mI (101502) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+[0;32mI (101509) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (101516) CAPTIVE_PORTAL: Query first bytes: [0m
+ce 95 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (101525) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:40269[0m
+[0;32mI (101532) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (101538) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.25)[0;32mI (101548) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (102606) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (103663) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (104718) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (105774) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (106546) CAPTIVE_PORTAL: Received -1 bytes from 192.168.4.2:40269[0m
+[0;31mE (106546) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (106549) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (106555) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.25)[0;32mI (106831) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (107886) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (108942) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (109999) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (111055) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (111254) CAPTIVE_PORTAL: Received 28 bytes from 192.168.4.2:1247[0m
+[0;32mI (111255) CAPTIVE_PORTAL: HOSTNAME: dns.google[0m
+[0;32mI (111256) CAPTIVE_PORTAL: Received DNS Query for: dns.google[0m
+[0;32mI (111263) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (111268) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (111276) CAPTIVE_PORTAL: Received 28 bytes from 192.168.4.2:59589[0m
+[0;32mI (111283) CAPTIVE_PORTAL: HOSTNAME: dns.google[0m
+[0;32mI (111288) CAPTIVE_PORTAL: Received DNS Query for: dns.google[0m
+[0;32mI (111295) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (111300) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.25)[0;32mI (112111) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (112281) CAPTIVE_PORTAL: Received 39 bytes from 192.168.4.2:39467[0m
+[0;32mI (112282) CAPTIVE_PORTAL: HOSTNAME: update.googleapis.com[0m
+[0;32mI (112284) CAPTIVE_PORTAL: Received DNS Query for: update.googleapis.com[0m
+[0;32mI (112292) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (112298) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (112305) CAPTIVE_PORTAL: Received 39 bytes from 192.168.4.2:59759[0m
+[0;32mI (112312) CAPTIVE_PORTAL: HOSTNAME: update.googleapis.com[0m
+[0;32mI (112318) CAPTIVE_PORTAL: Received DNS Query for: update.googleapis.com[0m
+[0;32mI (112326) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (112332) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (112339) CAPTIVE_PORTAL: Received 28 bytes from 192.168.4.2:24220[0m
+[0;32mI (112346) CAPTIVE_PORTAL: HOSTNAME: dns.google[0m
+[0;32mI (112351) CAPTIVE_PORTAL: Received DNS Query for: dns.google[0m
+[0;32mI (112358) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (112364) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.25)[0;32mI (113167) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (114186) CAPTIVE_PORTAL: Received 41 bytes from 192.168.4.2:47977[0m
+[0;32mI (114186) CAPTIVE_PORTAL: HOSTNAME: 1.0.19.172.in-addr.arpa[0m
+[0;32mI (114188) CAPTIVE_PORTAL: Received DNS Query for: 1.0.19.172.in-addr.arpa[0m
+[0;32mI (114197) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (114202) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.25)[0;32mI (114223) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (114554) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:43146[0m
+[0;32mI (114555) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (114556) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (114564) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (114569) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (114577) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:43146[0m
+[0;32mI (114584) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (114590) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (114597) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (114603) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.25)[0;32mI (115279) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (116334) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (116350) CAPTIVE_PORTAL: Received 28 bytes from 192.168.4.2:26430[0m
+[0;32mI (116350) CAPTIVE_PORTAL: HOSTNAME: dns.google[0m
+[0;32mI (116351) CAPTIVE_PORTAL: Received DNS Query for: dns.google[0m
+[0;32mI (116358) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (116364) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (117313) CAPTIVE_PORTAL: Received 39 bytes from 192.168.4.2:4941[0m
+[0;32mI (117313) CAPTIVE_PORTAL: HOSTNAME: update.googleapis.com[0m
+[0;32mI (117315) CAPTIVE_PORTAL: Received DNS Query for: update.googleapis.com[0m
+[0;32mI (117323) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (117329) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (117336) CAPTIVE_PORTAL: Received 39 bytes from 192.168.4.2:7955[0m
+[0;32mI (117343) CAPTIVE_PORTAL: HOSTNAME: update.googleapis.com[0m
+[0;32mI (117349) CAPTIVE_PORTAL: Received DNS Query for: update.googleapis.com[0m
+[0;32mI (117357) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (117363) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.25)[0;32mI (117391) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (117463) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:54913[0m
+[0;32mI (117463) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+[0;32mI (117465) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+[0;32mI (117472) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (117479) CAPTIVE_PORTAL: Query first bytes: [0m
+e7 bc 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (117488) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:54913[0m
+[0;32mI (117495) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (117501) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (117509) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:54913[0m
+[0;32mI (117515) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+[0;32mI (117521) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+[0;32mI (117528) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (117535) CAPTIVE_PORTAL: Query first bytes: [0m
+e7 bf 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (117544) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:54913[0m
+[0;32mI (117552) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (117557) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.25)[0;32mI (118447) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (119504) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (120560) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (121616) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (122566) CAPTIVE_PORTAL: Received -1 bytes from 192.168.4.2:54913[0m
+[0;31mE (122566) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (122569) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (122575) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.25)[0;32mI (122671) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (123728) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (124784) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (125840) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (126357) CAPTIVE_PORTAL: Received 28 bytes from 192.168.4.2:45965[0m
+[0;32mI (126358) CAPTIVE_PORTAL: HOSTNAME: dns.google[0m
+[0;32mI (126359) CAPTIVE_PORTAL: Received DNS Query for: dns.google[0m
+[0;32mI (126366) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (126371) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.25)[0;32mI (126896) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (127366) CAPTIVE_PORTAL: Received 39 bytes from 192.168.4.2:33753[0m
+[0;32mI (127367) CAPTIVE_PORTAL: HOSTNAME: update.googleapis.com[0m
+[0;32mI (127369) CAPTIVE_PORTAL: Received DNS Query for: update.googleapis.com[0m
+[0;32mI (127377) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (127382) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.25)[0;32mI (127952) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (128218) CAPTIVE_PORTAL: Received 41 bytes from 192.168.4.2:47977[0m
+[0;32mI (128219) CAPTIVE_PORTAL: HOSTNAME: 1.0.19.172.in-addr.arpa[0m
+[0;32mI (128221) CAPTIVE_PORTAL: Received DNS Query for: 1.0.19.172.in-addr.arpa[0m
+[0;32mI (128229) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (128235) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (128584) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:43146[0m
+[0;32mI (128584) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (128586) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (128593) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (128599) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (128607) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:43146[0m
+[0;32mI (128614) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (128619) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (128627) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (128632) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.25)[0;32mI (129008) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (130064) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (131120) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (132175) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (132338) CAPTIVE_PORTAL: Received 28 bytes from 192.168.4.2:51946[0m
+[0;32mI (132338) CAPTIVE_PORTAL: HOSTNAME: dns.google[0m
+[0;32mI (132339) CAPTIVE_PORTAL: Received DNS Query for: dns.google[0m
+[0;32mI (132346) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (132352) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.25)[0;32mI (133232) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (133345) CAPTIVE_PORTAL: Received 39 bytes from 192.168.4.2:43157[0m
+[0;32mI (133346) CAPTIVE_PORTAL: HOSTNAME: update.googleapis.com[0m
+[0;32mI (133348) CAPTIVE_PORTAL: Received DNS Query for: update.googleapis.com[0m
+[0;32mI (133356) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (133361) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.25)[0;32mI (134288) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (135344) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (136400) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (137456) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (138369) CAPTIVE_PORTAL: Received -1 bytes from 192.168.4.2:43157[0m
+[0;31mE (138369) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (138372) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (138378) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.25)[0;32mI (138512) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (139568) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (140371) CAPTIVE_PORTAL: Received 28 bytes from 192.168.4.2:45965[0m
+[0;32mI (140372) CAPTIVE_PORTAL: HOSTNAME: dns.google[0m
+[0;32mI (140373) CAPTIVE_PORTAL: Received DNS Query for: dns.google[0m
+[0;32mI (140379) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (140385) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.06,(30.25)[0;32mI (140624) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (141354) CAPTIVE_PORTAL: Received 39 bytes from 192.168.4.2:33753[0m
+[0;32mI (141355) CAPTIVE_PORTAL: HOSTNAME: update.googleapis.com[0m
+[0;32mI (141357) CAPTIVE_PORTAL: Received DNS Query for: update.googleapis.com[0m
+[0;32mI (141365) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (141371) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.06,(30.31)[0;32mI (141680) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (142234) CAPTIVE_PORTAL: Received 90 bytes from 192.168.4.2:41173[0m
+[0;32mI (142234) CAPTIVE_PORTAL: HOSTNAME: 6.6.3.c.1.1.c.b.3.3.0.2.3.5.8.5.0.0.0.0.0.0.0.0.0.0.0.0.0.8.e.f.ip6.arpa[0m
+[0;32mI (142240) CAPTIVE_PORTAL: Received DNS Query for: 6.6.3.c.1.1.c.b.3.3.0.2.3.5.8.5.0.0.0.0.0.0.0.0.0.0.0.0.0.8.e.f.ip6.arpa[0m
+[0;32mI (142253) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (142258) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (142594) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:45259[0m
+[0;32mI (142594) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (142596) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (142603) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (142609) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (142617) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:45259[0m
+[0;32mI (142623) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (142629) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (142636) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (142642) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.25)[0;32mI (142736) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (143792) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (144340) CAPTIVE_PORTAL: Received 28 bytes from 192.168.4.2:48685[0m
+[0;32mI (144340) CAPTIVE_PORTAL: HOSTNAME: dns.google[0m
+[0;32mI (144341) CAPTIVE_PORTAL: Received DNS Query for: dns.google[0m
+[0;32mI (144348) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (144354) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.25)[0;32mI (144848) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (145384) CAPTIVE_PORTAL: Received 39 bytes from 192.168.4.2:47660[0m
+[0;32mI (145384) CAPTIVE_PORTAL: HOSTNAME: update.googleapis.com[0m
+[0;32mI (145386) CAPTIVE_PORTAL: Received DNS Query for: update.googleapis.com[0m
+[0;32mI (145394) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (145400) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.25)[0;32mI (145904) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (146373) CAPTIVE_PORTAL: Received 28 bytes from 192.168.4.2:51946[0m
+[0;32mI (146373) CAPTIVE_PORTAL: HOSTNAME: dns.google[0m
+[0;32mI (146374) CAPTIVE_PORTAL: Received DNS Query for: dns.google[0m
+[0;32mI (146381) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (146387) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (146761) CAPTIVE_PORTAL: Received 42 bytes from 192.168.4.2:34292[0m
+[0;32mI (146761) CAPTIVE_PORTAL: HOSTNAME: detectportal.firefox.com[0m
+[0;32mI (146763) CAPTIVE_PORTAL: Received DNS Query for: detectportal.firefox.com[0m
+[0;32mI (146771) CAPTIVE_PORTAL: Resolving detectportal.firefox.com to 192.168.4.1[0m
+[0;32mI (146779) CAPTIVE_PORTAL: Query first bytes: [0m
+81 3f 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (146789) CAPTIVE_PORTAL: Successfully sent 58 bytes to 192.168.4.2:34292[0m
+[0;32mI (146795) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (146801) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (146809) CAPTIVE_PORTAL: Received 42 bytes from 192.168.4.2:34292[0m
+[0;32mI (146815) CAPTIVE_PORTAL: HOSTNAME: detectportal.firefox.com[0m
+[0;32mI (146822) CAPTIVE_PORTAL: Received DNS Query for: detectportal.firefox.com[0m
+[0;32mI (146829) CAPTIVE_PORTAL: Resolving detectportal.firefox.com to 192.168.4.1[0m
+[0;32mI (146837) CAPTIVE_PORTAL: Query first bytes: [0m
+f9 3d 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (146846) CAPTIVE_PORTAL: Successfully sent 58 bytes to 192.168.4.2:34292[0m
+[0;32mI (146854) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;33mW (146858) httpd_uri: httpd_uri: URI '/canonical.html' not found[0m
+[0;32mI (146859) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;33mW (146866) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;33mW (146944) httpd_uri: httpd_uri: URI '/canonical.html' not found[0m
+[0;33mW (146945) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+0.00,(30.25)[0;32mI (146961) DS18B20: Temperature: 30.25°C[0m
+[0;33mW (146972) httpd_uri: httpd_uri: URI '/canonical.html' not found[0m
+[0;33mW (146972) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;33mW (146993) httpd_uri: httpd_uri: URI '/canonical.html' not found[0m
+[0;33mW (146993) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;33mW (147015) httpd_uri: httpd_uri: URI '/canonical.html' not found[0m
+[0;33mW (147016) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;32mI (147362) CAPTIVE_PORTAL: Received 39 bytes from 192.168.4.2:43157[0m
+[0;32mI (147363) CAPTIVE_PORTAL: HOSTNAME: update.googleapis.com[0m
+[0;32mI (147365) CAPTIVE_PORTAL: Received DNS Query for: update.googleapis.com[0m
+[0;32mI (147373) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (147378) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.25)[0;32mI (148017) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (149073) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (149380) CAPTIVE_PORTAL: Received 28 bytes from 192.168.4.2:32847[0m
+[0;32mI (149381) CAPTIVE_PORTAL: HOSTNAME: dns.google[0m
+[0;32mI (149382) CAPTIVE_PORTAL: Received DNS Query for: dns.google[0m
+[0;32mI (149389) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (149395) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (149402) CAPTIVE_PORTAL: Received 28 bytes from 192.168.4.2:64056[0m
+[0;32mI (149409) CAPTIVE_PORTAL: HOSTNAME: dns.google[0m
+[0;32mI (149414) CAPTIVE_PORTAL: Received DNS Query for: dns.google[0m
+[0;32mI (149421) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (149427) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.25)[0;32mI (150129) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (150436) CAPTIVE_PORTAL: Received 39 bytes from 192.168.4.2:2228[0m
+[0;32mI (150437) CAPTIVE_PORTAL: HOSTNAME: update.googleapis.com[0m
+[0;32mI (150438) CAPTIVE_PORTAL: Received DNS Query for: update.googleapis.com[0m
+[0;32mI (150446) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (150452) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (150460) CAPTIVE_PORTAL: Received 39 bytes from 192.168.4.2:35306[0m
+[0;32mI (150466) CAPTIVE_PORTAL: HOSTNAME: update.googleapis.com[0m
+[0;32mI (150472) CAPTIVE_PORTAL: Received DNS Query for: update.googleapis.com[0m
+[0;32mI (150480) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (150486) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.25)[0;32mI (151185) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (152241) DS18B20: Temperature: 30.25°C[0m
+0.06,(30.25)[0;32mI (153297) DS18B20: Temperature: 30.31°C[0m
+0.06,(30.31)[0;32mI (154353) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (154448) CAPTIVE_PORTAL: Received 28 bytes from 192.168.4.2:39565[0m
+[0;32mI (154448) CAPTIVE_PORTAL: HOSTNAME: dns.google[0m
+[0;32mI (154449) CAPTIVE_PORTAL: Received DNS Query for: dns.google[0m
+[0;32mI (154456) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (154461) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (154469) CAPTIVE_PORTAL: Received 28 bytes from 192.168.4.2:42871[0m
+[0;32mI (154476) CAPTIVE_PORTAL: HOSTNAME: dns.google[0m
+[0;32mI (154481) CAPTIVE_PORTAL: Received DNS Query for: dns.google[0m
+[0;32mI (154488) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (154493) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.06,(30.25)[0;32mI (155409) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (155443) CAPTIVE_PORTAL: Received 39 bytes from 192.168.4.2:9494[0m
+[0;32mI (155444) CAPTIVE_PORTAL: HOSTNAME: update.googleapis.com[0m
+[0;32mI (155446) CAPTIVE_PORTAL: Received DNS Query for: update.googleapis.com[0m
+[0;32mI (155454) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (155459) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (155467) CAPTIVE_PORTAL: Received 39 bytes from 192.168.4.2:35974[0m
+[0;32mI (155474) CAPTIVE_PORTAL: HOSTNAME: update.googleapis.com[0m
+[0;32mI (155480) CAPTIVE_PORTAL: Received DNS Query for: update.googleapis.com[0m
+[0;32mI (155488) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (155493) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (156247) CAPTIVE_PORTAL: Received 90 bytes from 192.168.4.2:41173[0m
+[0;32mI (156248) CAPTIVE_PORTAL: HOSTNAME: 6.6.3.c.1.1.c.b.3.3.0.2.3.5.8.5.0.0.0.0.0.0.0.0.0.0.0.0.0.8.e.f.ip6.arpa[0m
+[0;32mI (156254) CAPTIVE_PORTAL: Received DNS Query for: 6.6.3.c.1.1.c.b.3.3.0.2.3.5.8.5.0.0.0.0.0.0.0.0.0.0.0.0.0.8.e.f.ip6.arpa[0m
+[0;32mI (156266) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (156272) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.06,(30.31)[0;32mI (156465) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (156600) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:45259[0m
+[0;32mI (156600) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (156602) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (156609) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (156615) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (156623) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:45259[0m
+[0;32mI (156629) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (156635) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (156643) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (156648) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.25)[0;32mI (157521) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (158372) CAPTIVE_PORTAL: Received 28 bytes from 192.168.4.2:48685[0m
+[0;32mI (158373) CAPTIVE_PORTAL: HOSTNAME: dns.google[0m
+[0;32mI (158373) CAPTIVE_PORTAL: Received DNS Query for: dns.google[0m
+[0;32mI (158380) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (158386) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.25)[0;32mI (158577) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (159361) CAPTIVE_PORTAL: Received 39 bytes from 192.168.4.2:47660[0m
+[0;32mI (159362) CAPTIVE_PORTAL: HOSTNAME: update.googleapis.com[0m
+[0;32mI (159364) CAPTIVE_PORTAL: Received DNS Query for: update.googleapis.com[0m
+[0;32mI (159372) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (159377) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.25)[0;32mI (159633) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (160688) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (161745) DS18B20: Temperature: 30.25°C[0m
+0.06,(30.25)[0;32mI (162801) DS18B20: Temperature: 30.31°C[0m
+0.06,(30.31)[0;32mI (163857) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (164385) CAPTIVE_PORTAL: Received -1 bytes from 192.168.4.2:47660[0m
+[0;31mE (164385) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (164388) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (164394) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (164503) CAPTIVE_PORTAL: Received 28 bytes from 192.168.4.2:54326[0m
+[0;32mI (164504) CAPTIVE_PORTAL: HOSTNAME: dns.google[0m
+[0;32mI (164505) CAPTIVE_PORTAL: Received DNS Query for: dns.google[0m
+[0;32mI (164512) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (164517) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.06,(30.25)[0;32mI (164913) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (165425) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:58165[0m
+[0;32mI (165426) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+[0;32mI (165427) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+[0;32mI (165434) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (165441) CAPTIVE_PORTAL: Query first bytes: [0m
+d6 1f 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (165451) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:58165[0m
+[0;32mI (165458) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (165463) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (165472) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:58165[0m
+[0;32mI (165478) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+[0;32mI (165484) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+[0;32mI (165491) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (165498) CAPTIVE_PORTAL: Query first bytes: [0m
+56 20 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (165508) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:58165[0m
+[0;32mI (165514) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (165520) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (165528) CAPTIVE_PORTAL: Received 39 bytes from 192.168.4.2:40230[0m
+[0;32mI (165534) CAPTIVE_PORTAL: HOSTNAME: update.googleapis.com[0m
+[0;32mI (165541) CAPTIVE_PORTAL: Received DNS Query for: update.googleapis.com[0m
+[0;32mI (165548) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (165554) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.06,(30.31)[0;32mI (165969) DS18B20: Temperature: 30.25°C[0m
+0.06,(30.25)[0;32mI (167024) DS18B20: Temperature: 30.31°C[0m
+0.06,(30.31)[0;32mI (168081) DS18B20: Temperature: 30.25°C[0m
+0.06,(30.25)[0;32mI (169137) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (170192) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (170258) CAPTIVE_PORTAL: Received 90 bytes from 192.168.4.2:40969[0m
+[0;32mI (170258) CAPTIVE_PORTAL: HOSTNAME: 4.c.7.5.7.9.e.f.f.f.f.6.2.4.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.8.e.f.ip6.arpa[0m
+[0;32mI (170265) CAPTIVE_PORTAL: Received DNS Query for: 4.c.7.5.7.9.e.f.f.f.f.6.2.4.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.8.e.f.ip6.arpa[0m
+[0;32mI (170277) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (170283) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (170463) CAPTIVE_PORTAL: Received 28 bytes from 192.168.4.2:58130[0m
+[0;32mI (170464) CAPTIVE_PORTAL: HOSTNAME: dns.google[0m
+[0;32mI (170465) CAPTIVE_PORTAL: Received DNS Query for: dns.google[0m
+[0;32mI (170472) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (170477) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (170614) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:60301[0m
+[0;32mI (170615) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (170616) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (170624) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (170629) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (170637) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:60301[0m
+[0;32mI (170644) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (170650) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (170657) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (170663) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.06,(30.31)[0;32mI (171249) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (171492) CAPTIVE_PORTAL: Received 39 bytes from 192.168.4.2:40725[0m
+[0;32mI (171492) CAPTIVE_PORTAL: HOSTNAME: update.googleapis.com[0m
+[0;32mI (171494) CAPTIVE_PORTAL: Received DNS Query for: update.googleapis.com[0m
+[0;32mI (171502) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (171508) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.25)[0;32mI (172305) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (173360) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (174416) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (175472) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (176515) CAPTIVE_PORTAL: Received -1 bytes from 192.168.4.2:40725[0m
+[0;31mE (176515) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (176518) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (176524) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.25)[0;32mI (176532) DS18B20: Temperature: 30.25°C[0m
+0.06,(30.25)[0;32mI (177593) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (178511) CAPTIVE_PORTAL: Received 28 bytes from 192.168.4.2:54326[0m
+[0;32mI (178512) CAPTIVE_PORTAL: HOSTNAME: dns.google[0m
+[0;32mI (178513) CAPTIVE_PORTAL: Received DNS Query for: dns.google[0m
+[0;32mI (178520) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (178525) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.31)[0;32mI (178649) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (179486) CAPTIVE_PORTAL: Received 39 bytes from 192.168.4.2:40230[0m
+[0;32mI (179486) CAPTIVE_PORTAL: HOSTNAME: update.googleapis.com[0m
+[0;32mI (179488) CAPTIVE_PORTAL: Received DNS Query for: update.googleapis.com[0m
+[0;32mI (179496) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (179502) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.31)[0;32mI (179705) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (180760) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (181464) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:54552[0m
+[0;32mI (181464) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+[0;32mI (181466) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+[0;32mI (181473) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (181480) CAPTIVE_PORTAL: Query first bytes: [0m
+1c 21 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (181490) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:54552[0m
+[0;32mI (181496) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (181502) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (181510) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:54552[0m
+[0;32mI (181517) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+[0;32mI (181522) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+[0;32mI (181529) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (181537) CAPTIVE_PORTAL: Query first bytes: [0m
+31 2e 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (181546) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:54552[0m
+[0;32mI (181553) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (181559) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.31)[0;32mI (181817) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (182485) CAPTIVE_PORTAL: Received 28 bytes from 192.168.4.2:53059[0m
+[0;32mI (182486) CAPTIVE_PORTAL: HOSTNAME: dns.google[0m
+[0;32mI (182487) CAPTIVE_PORTAL: Received DNS Query for: dns.google[0m
+[0;32mI (182494) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (182499) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.06,(30.31)[0;32mI (182874) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (183492) CAPTIVE_PORTAL: Received 39 bytes from 192.168.4.2:58504[0m
+[0;32mI (183493) CAPTIVE_PORTAL: HOSTNAME: update.googleapis.com[0m
+[0;32mI (183495) CAPTIVE_PORTAL: Received DNS Query for: update.googleapis.com[0m
+[0;32mI (183503) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (183508) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.25)[0;32mI (183930) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (184273) CAPTIVE_PORTAL: Received 90 bytes from 192.168.4.2:40969[0m
+[0;32mI (184273) CAPTIVE_PORTAL: HOSTNAME: 4.c.7.5.7.9.e.f.f.f.f.6.2.4.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.8.e.f.ip6.arpa[0m
+[0;32mI (184279) CAPTIVE_PORTAL: Received DNS Query for: 4.c.7.5.7.9.e.f.f.f.f.6.2.4.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.8.e.f.ip6.arpa[0m
+[0;32mI (184292) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (184297) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (184477) CAPTIVE_PORTAL: Received 28 bytes from 192.168.4.2:58130[0m
+[0;32mI (184477) CAPTIVE_PORTAL: HOSTNAME: dns.google[0m
+[0;32mI (184478) CAPTIVE_PORTAL: Received DNS Query for: dns.google[0m
+[0;32mI (184485) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (184491) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (184640) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:60301[0m
+[0;32mI (184640) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (184642) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (184649) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (184655) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (184663) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:60301[0m
+[0;32mI (184669) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (184675) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (184683) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (184688) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.25)[0;32mI (184986) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (185495) CAPTIVE_PORTAL: Received 39 bytes from 192.168.4.2:40725[0m
+[0;32mI (185496) CAPTIVE_PORTAL: HOSTNAME: update.googleapis.com[0m
+[0;32mI (185497) CAPTIVE_PORTAL: Received DNS Query for: update.googleapis.com[0m
+[0;32mI (185505) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (185511) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.25)[0;32mI (186042) DS18B20: Temperature: 30.25°C[0m
+0.06,(30.25)[0;32mI (187097) DS18B20: Temperature: 30.31°C[0m
+0.06,(30.31)[0;32mI (188153) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (189210) DS18B20: Temperature: 30.25°C[0m
+0.06,(30.25)[0;32mI (190266) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (190519) CAPTIVE_PORTAL: Received -1 bytes from 192.168.4.2:40725[0m
+[0;31mE (190519) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (190522) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (190528) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.31)[0;32mI (191322) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (192377) DS18B20: Temperature: 30.31°C[0m
+0.06,(30.31)[0;32mI (193433) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (194490) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (195535) CAPTIVE_PORTAL: Received -1 bytes from 192.168.4.2:40725[0m
+[0;31mE (195535) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (195538) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (195544) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.25)[0;32mI (195551) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (196475) CAPTIVE_PORTAL: Received 28 bytes from 192.168.4.2:53059[0m
+[0;32mI (196475) CAPTIVE_PORTAL: HOSTNAME: dns.google[0m
+[0;32mI (196476) CAPTIVE_PORTAL: Received DNS Query for: dns.google[0m
+[0;32mI (196483) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (196489) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.25)[0;32mI (196613) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (197509) CAPTIVE_PORTAL: Received 39 bytes from 192.168.4.2:58504[0m
+[0;32mI (197509) CAPTIVE_PORTAL: HOSTNAME: update.googleapis.com[0m
+[0;32mI (197511) CAPTIVE_PORTAL: Received DNS Query for: update.googleapis.com[0m
+[0;32mI (197519) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (197525) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.06,(30.25)[0;32mI (197669) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (198285) CAPTIVE_PORTAL: Received 90 bytes from 192.168.4.2:36554[0m
+[0;32mI (198285) CAPTIVE_PORTAL: HOSTNAME: 7.6.2.8.9.6.e.f.f.f.b.6.5.f.c.3.0.0.0.0.0.0.0.0.0.0.0.0.0.8.e.f.ip6.arpa[0m
+[0;32mI (198291) CAPTIVE_PORTAL: Received DNS Query for: 7.6.2.8.9.6.e.f.f.f.b.6.5.f.c.3.0.0.0.0.0.0.0.0.0.0.0.0.0.8.e.f.ip6.arpa[0m
+[0;32mI (198304) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (198309) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (198659) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:42090[0m
+[0;32mI (198659) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (198661) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (198668) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (198674) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (198682) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:42090[0m
+[0;32mI (198688) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (198694) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (198702) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (198707) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.31)[0;32mI (198725) DS18B20: Temperature: 30.31°C[0m
+[0;33mW (198856) httpd_uri: httpd_uri: URI '/canonical.html' not found[0m
+[0;33mW (198857) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;33mW (198881) httpd_uri: httpd_uri: URI '/canonical.html' not found[0m
+[0;33mW (198882) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;33mW (198903) httpd_uri: httpd_uri: URI '/canonical.html' not found[0m
+[0;33mW (198904) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;33mW (198923) httpd_uri: httpd_uri: URI '/canonical.html' not found[0m
+[0;33mW (198923) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;33mW (198944) httpd_uri: httpd_uri: URI '/canonical.html' not found[0m
+[0;33mW (198945) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;33mW (198963) httpd_uri: httpd_uri: URI '/canonical.html' not found[0m
+[0;33mW (198963) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+0.00,(30.31)[0;32mI (199781) DS18B20: Temperature: 30.31°C[0m
+0.06,(30.31)[0;32mI (200838) DS18B20: Temperature: 30.25°C[0m
+0.00,(30.25)[0;32mI (201893) DS18B20: Temperature: 30.25°C[0m
+0.06,(30.25)[0;32mI (202949) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (203715) CAPTIVE_PORTAL: Received -1 bytes from 192.168.4.2:42090[0m
+[0;31mE (203715) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (203719) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (203724) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.31)[0;32mI (204006) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (205062) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (206117) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (207174) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (208230) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (208732) CAPTIVE_PORTAL: Received -1 bytes from 192.168.4.2:42090[0m
+[0;31mE (208732) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (208736) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (208741) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.31)[0;32mI (209286) DS18B20: Temperature: 30.31°C[0m
+0.06,(30.31)[0;32mI (210343) DS18B20: Temperature: 30.25°C[0m
+0.06,(30.25)[0;32mI (211399) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (212300) CAPTIVE_PORTAL: Received 90 bytes from 192.168.4.2:36554[0m
+[0;32mI (212300) CAPTIVE_PORTAL: HOSTNAME: 7.6.2.8.9.6.e.f.f.f.b.6.5.f.c.3.0.0.0.0.0.0.0.0.0.0.0.0.0.8.e.f.ip6.arpa[0m
+[0;32mI (212307) CAPTIVE_PORTAL: Received DNS Query for: 7.6.2.8.9.6.e.f.f.f.b.6.5.f.c.3.0.0.0.0.0.0.0.0.0.0.0.0.0.8.e.f.ip6.arpa[0m
+[0;32mI (212319) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (212324) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.06,(30.31)[0;32mI (212455) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (212669) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:42090[0m
+[0;32mI (212669) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (212671) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (212678) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (212684) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (212692) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:42090[0m
+[0;32mI (212698) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (212704) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (212712) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (212717) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.06,(30.25)[0;32mI (213511) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (214189) CAPTIVE_PORTAL: Received 34 bytes from 192.168.4.2:42427[0m
+[0;32mI (214189) CAPTIVE_PORTAL: HOSTNAME: www.smart.bottle[0m
+[0;32mI (214190) CAPTIVE_PORTAL: Received DNS Query for: www.smart.bottle[0m
+[0;32mI (214197) CAPTIVE_PORTAL: Resolving www.smart.bottle to 192.168.4.1[0m
+[0;32mI (214204) CAPTIVE_PORTAL: Query first bytes: [0m
+59 74 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (214214) CAPTIVE_PORTAL: Successfully sent 50 bytes to 192.168.4.2:42427[0m
+[0;32mI (214221) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (214227) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (214234) CAPTIVE_PORTAL: Received 34 bytes from 192.168.4.2:42427[0m
+[0;32mI (214241) CAPTIVE_PORTAL: HOSTNAME: www.smart.bottle[0m
+[0;32mI (214247) CAPTIVE_PORTAL: Received DNS Query for: www.smart.bottle[0m
+[0;32mI (214254) CAPTIVE_PORTAL: Resolving www.smart.bottle to 192.168.4.1[0m
+[0;32mI (214261) CAPTIVE_PORTAL: Query first bytes: [0m
+4d 72 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (214270) CAPTIVE_PORTAL: Successfully sent 50 bytes to 192.168.4.2:42427[0m
+[0;32mI (214277) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (214283) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;33mW (214349) WEBSOCKET: Page Hosted![0m
+[0;31mE (214400) WEBSOCKET: New WebSocket client connected: FD=59[0m
+0.06,(30.31)[0;32mI (214567) DS18B20: Temperature: 30.25°C[0m
+0.06,(30.25)[0;32mI (215623) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (216679) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (217735) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (218792) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (219291) CAPTIVE_PORTAL: Received -1 bytes from 192.168.4.2:42427[0m
+[0;31mE (219291) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (219295) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (219300) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.31)[0;32mI (219848) DS18B20: Temperature: 30.31°C[0m
+0.06,(30.31)[0;32mI (220903) DS18B20: Temperature: 30.25°C[0m
+0.06,(30.25)[0;32mI (221959) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (223015) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (224072) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (224308) CAPTIVE_PORTAL: Received -1 bytes from 192.168.4.2:42427[0m
+[0;31mE (224308) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (224311) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (224317) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.31)[0;32mI (225128) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (226183) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (226714) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:39927[0m
+[0;32mI (226714) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (226715) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (226723) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (226728) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (226736) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:39927[0m
+[0;32mI (226743) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (226749) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (226756) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (226762) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.31)[0;32mI (227240) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (228295) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (229351) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (230407) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (231463) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (231769) CAPTIVE_PORTAL: Received -1 bytes from 192.168.4.2:39927[0m
+[0;31mE (231769) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (231772) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (231778) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.31)[0;32mI (232520) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (233576) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (234631) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (235688) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (236743) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (236785) CAPTIVE_PORTAL: Received -1 bytes from 192.168.4.2:39927[0m
+[0;31mE (236785) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (236788) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (236794) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.31)[0;32mI (237800) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (238855) DS18B20: Temperature: 30.31°C[0m
+0.06,(30.31)[0;32mI (239911) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (240720) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:39927[0m
+[0;32mI (240721) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (240723) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (240730) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (240736) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (240744) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:39927[0m
+[0;32mI (240750) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (240756) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (240763) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (240769) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.06,(30.25)[0;32mI (240968) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (242023) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (243080) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (244135) DS18B20: Temperature: 30.31°C[0m
+0.06,(30.31)[0;32mI (245192) DS18B20: Temperature: 30.25°C[0m
+[0;32mI (245777) CAPTIVE_PORTAL: Received -1 bytes from 192.168.4.2:39927[0m
+[0;31mE (245777) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (245780) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (245786) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.06,(30.25)[0;32mI (246248) DS18B20: Temperature: 30.31°C[0m
+0.06,(30.31)[0;32mI (247304) DS18B20: Temperature: 30.25°C[0m
+0.06,(30.25)[0;32mI (248359) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (249415) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (250471) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (250793) CAPTIVE_PORTAL: Received -1 bytes from 192.168.4.2:39927[0m
+[0;31mE (250793) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (250796) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (250802) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.31)[0;32mI (251527) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (252584) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (253639) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (254695) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (254697) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:43089[0m
+[0;32mI (254698) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (254703) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (254711) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (254716) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (254724) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:43089[0m
+[0;32mI (254731) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (254736) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (254744) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (254750) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.31)[0;32mI (255752) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (256807) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (257863) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (258920) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (259757) CAPTIVE_PORTAL: Received -1 bytes from 192.168.4.2:43089[0m
+[0;31mE (259757) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (259760) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (259766) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.31)[0;32mI (259975) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (261032) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (262087) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (263143) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (264200) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (264773) CAPTIVE_PORTAL: Received -1 bytes from 192.168.4.2:43089[0m
+[0;31mE (264773) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (264776) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (264782) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.31)[0;32mI (265256) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (266312) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (266900) CAPTIVE_PORTAL: Received 42 bytes from 192.168.4.2:39771[0m
+[0;32mI (266901) CAPTIVE_PORTAL: HOSTNAME: detectportal.firefox.com[0m
+[0;32mI (266903) CAPTIVE_PORTAL: Received DNS Query for: detectportal.firefox.com[0m
+[0;32mI (266911) CAPTIVE_PORTAL: Resolving detectportal.firefox.com to 192.168.4.1[0m
+[0;32mI (266918) CAPTIVE_PORTAL: Query first bytes: [0m
+30 af 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (266928) CAPTIVE_PORTAL: Successfully sent 58 bytes to 192.168.4.2:39771[0m
+[0;32mI (266935) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (266940) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (266948) CAPTIVE_PORTAL: Received 42 bytes from 192.168.4.2:39771[0m
+[0;32mI (266955) CAPTIVE_PORTAL: HOSTNAME: detectportal.firefox.com[0m
+[0;32mI (266961) CAPTIVE_PORTAL: Received DNS Query for: detectportal.firefox.com[0m
+[0;32mI (266969) CAPTIVE_PORTAL: Resolving detectportal.firefox.com to 192.168.4.1[0m
+[0;32mI (266977) CAPTIVE_PORTAL: Query first bytes: [0m
+d6 d3 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (266986) CAPTIVE_PORTAL: Successfully sent 58 bytes to 192.168.4.2:39771[0m
+[0;32mI (266993) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (266999) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (267006) CAPTIVE_PORTAL: Received 42 bytes from 192.168.4.2:42825[0m
+[0;32mI (267013) CAPTIVE_PORTAL: HOSTNAME: detectportal.firefox.com[0m
+[0;32mI (267020) CAPTIVE_PORTAL: Received DNS Query for: detectportal.firefox.com[0m
+[0;32mI (267027) CAPTIVE_PORTAL: Resolving detectportal.firefox.com to 192.168.4.1[0m
+[0;32mI (267035) CAPTIVE_PORTAL: Query first bytes: [0m
+0c 23 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (267044) CAPTIVE_PORTAL: Successfully sent 58 bytes to 192.168.4.2:42825[0m
+[0;32mI (267051) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (267057) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;33mW (267090) httpd_uri: httpd_uri: URI '/canonical.html' not found[0m
+[0;33mW (267090) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;33mW (267113) httpd_uri: httpd_uri: URI '/canonical.html' not found[0m
+[0;33mW (267114) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;33mW (267137) httpd_uri: httpd_uri: URI '/canonical.html' not found[0m
+[0;33mW (267137) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;33mW (267156) httpd_uri: httpd_uri: URI '/canonical.html' not found[0m
+[0;33mW (267156) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;33mW (267177) httpd_uri: httpd_uri: URI '/canonical.html' not found[0m
+[0;33mW (267178) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+0.00,(30.31)[0;32mI (267368) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (268424) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (268744) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:43089[0m
+[0;32mI (268745) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (268746) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (268754) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (268759) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (268767) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:43089[0m
+[0;32mI (268774) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (268780) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (268787) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (268793) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.31)[0;32mI (269481) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (270536) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (271592) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (272648) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (273704) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (273800) CAPTIVE_PORTAL: Received -1 bytes from 192.168.4.2:43089[0m
+[0;31mE (273800) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (273803) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (273809) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.31)[0;32mI (274761) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (275817) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (276872) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (277929) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (278816) CAPTIVE_PORTAL: Received -1 bytes from 192.168.4.2:43089[0m
+[0;31mE (278816) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (278819) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (278825) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.31)[0;32mI (278984) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (280041) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (281096) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (282153) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (282736) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:51565[0m
+[0;32mI (282737) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (282738) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (282746) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (282752) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (282759) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:51565[0m
+[0;32mI (282766) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (282772) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (282779) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (282785) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.31)[0;32mI (283209) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (284264) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (285135) CAPTIVE_PORTAL: Received 48 bytes from 192.168.4.2:49078[0m
+[0;32mI (285136) CAPTIVE_PORTAL: HOSTNAME: incoming.telemetry.mozilla.org[0m
+[0;32mI (285139) CAPTIVE_PORTAL: Received DNS Query for: incoming.telemetry.mozilla.org[0m
+[0;32mI (285148) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (285153) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.31)[0;32mI (285321) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (286376) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (287432) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (288488) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (289544) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (290161) CAPTIVE_PORTAL: Received -1 bytes from 192.168.4.2:49078[0m
+[0;31mE (290161) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (290164) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (290170) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.31)[0;32mI (290600) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (291656) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (292712) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (293430) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:53811[0m
+[0;32mI (293431) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+[0;32mI (293432) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+[0;32mI (293439) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (293446) CAPTIVE_PORTAL: Query first bytes: [0m
+9e aa 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (293456) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:53811[0m
+[0;32mI (293463) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (293468) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (293476) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:53811[0m
+[0;32mI (293483) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+[0;32mI (293489) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+[0;32mI (293496) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (293503) CAPTIVE_PORTAL: Query first bytes: [0m
+a5 ab 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (293513) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:53811[0m
+[0;32mI (293519) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (293525) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.31)[0;32mI (293769) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (294824) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (295881) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (296735) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:51565[0m
+[0;32mI (296736) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (296737) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (296745) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (296750) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (296758) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:51565[0m
+[0;32mI (296765) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (296771) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (296778) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (296784) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.31)[0;32mI (296937) DS18B20: Temperature: 30.31°C[0m
+0.06,(30.31)[0;32mI (297993) DS18B20: Temperature: 30.38°C[0m
+0.00,(30.38)[0;32mI (299048) DS18B20: Temperature: 30.38°C[0m
+[0;32mI (299125) CAPTIVE_PORTAL: Received 48 bytes from 192.168.4.2:49078[0m
+[0;32mI (299126) CAPTIVE_PORTAL: HOSTNAME: incoming.telemetry.mozilla.org[0m
+[0;32mI (299129) CAPTIVE_PORTAL: Received DNS Query for: incoming.telemetry.mozilla.org[0m
+[0;32mI (299137) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (299143) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.06,(30.38)[0;32mI (300105) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (301160) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (302217) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (303272) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (304150) CAPTIVE_PORTAL: Received -1 bytes from 192.168.4.2:49078[0m
+[0;31mE (304150) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (304153) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (304159) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.31)[0;32mI (304328) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (305385) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (306441) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (307496) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (308553) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (309166) CAPTIVE_PORTAL: Received -1 bytes from 192.168.4.2:49078[0m
+[0;31mE (309166) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (309169) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (309175) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (309516) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:60108[0m
+[0;32mI (309517) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+[0;32mI (309518) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+[0;32mI (309525) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (309533) CAPTIVE_PORTAL: Query first bytes: [0m
+24 73 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (309542) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:60108[0m
+[0;32mI (309549) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (309555) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (309562) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:60108[0m
+[0;32mI (309569) CAPTIVE_PORTAL: HOSTNAME: nmcheck.gnome.org[0m
+[0;32mI (309575) CAPTIVE_PORTAL: Received DNS Query for: nmcheck.gnome.org[0m
+[0;32mI (309582) CAPTIVE_PORTAL: Resolving nmcheck.gnome.org to 192.168.4.1[0m
+[0;32mI (309589) CAPTIVE_PORTAL: Query first bytes: [0m
+c8 76 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (309598) CAPTIVE_PORTAL: Successfully sent 51 bytes to 192.168.4.2:60108[0m
+[0;32mI (309607) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (309611) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+30.38,(30.31)[0;32mI (309622) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (310680) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (310771) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:51458[0m
+[0;32mI (310772) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (310774) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (310782) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (310787) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (310795) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:51458[0m
+[0;32mI (310801) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (310807) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (310815) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (310820) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.31)[0;32mI (311736) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (312791) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (313141) CAPTIVE_PORTAL: Received 48 bytes from 192.168.4.2:55943[0m
+[0;32mI (313142) CAPTIVE_PORTAL: HOSTNAME: incoming.telemetry.mozilla.org[0m
+[0;32mI (313144) CAPTIVE_PORTAL: Received DNS Query for: incoming.telemetry.mozilla.org[0m
+[0;32mI (313153) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (313158) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (313166) CAPTIVE_PORTAL: Received 48 bytes from 192.168.4.2:55943[0m
+[0;32mI (313173) CAPTIVE_PORTAL: HOSTNAME: incoming.telemetry.mozilla.org[0m
+[0;32mI (313180) CAPTIVE_PORTAL: Received DNS Query for: incoming.telemetry.mozilla.org[0m
+[0;32mI (313189) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (313194) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.06,(30.31)[0;32mI (313848) DS18B20: Temperature: 30.38°C[0m
+0.00,(30.38)[0;32mI (314903) DS18B20: Temperature: 30.38°C[0m
+0.06,(30.38)[0;32mI (315960) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (317016) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (318071) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (318202) CAPTIVE_PORTAL: Received -1 bytes from 192.168.4.2:55943[0m
+[0;31mE (318202) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (318205) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (318211) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;33mW (318894) httpd_uri: httpd_uri: URI '/canonical.html' not found[0m
+[0;33mW (318895) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;33mW (318920) httpd_uri: httpd_uri: URI '/canonical.html' not found[0m
+[0;33mW (318921) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;33mW (318942) httpd_uri: httpd_uri: URI '/canonical.html' not found[0m
+[0;33mW (318943) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;33mW (318963) httpd_uri: httpd_uri: URI '/canonical.html' not found[0m
+[0;33mW (318964) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;33mW (318983) httpd_uri: httpd_uri: URI '/canonical.html' not found[0m
+[0;33mW (318984) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;33mW (319003) httpd_uri: httpd_uri: URI '/canonical.html' not found[0m
+[0;33mW (319004) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+0.00,(30.31)[0;32mI (319128) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (320185) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (321240) DS18B20: Temperature: 30.31°C[0m
+0.06,(30.31)[0;32mI (322297) DS18B20: Temperature: 30.38°C[0m
+[0;32mI (323218) CAPTIVE_PORTAL: Received -1 bytes from 192.168.4.2:55943[0m
+[0;31mE (323218) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (323222) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (323227) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.06,(30.38)[0;32mI (323353) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (324409) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (324768) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:51458[0m
+[0;32mI (324769) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (324770) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (324778) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (324783) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (324791) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:51458[0m
+[0;32mI (324798) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (324804) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (324811) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (324817) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.31)[0;32mI (325465) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (326520) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (327155) CAPTIVE_PORTAL: Received 48 bytes from 192.168.4.2:55943[0m
+[0;32mI (327155) CAPTIVE_PORTAL: HOSTNAME: incoming.telemetry.mozilla.org[0m
+[0;32mI (327158) CAPTIVE_PORTAL: Received DNS Query for: incoming.telemetry.mozilla.org[0m
+[0;32mI (327167) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (327172) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (327180) CAPTIVE_PORTAL: Received 48 bytes from 192.168.4.2:55943[0m
+[0;32mI (327187) CAPTIVE_PORTAL: HOSTNAME: incoming.telemetry.mozilla.org[0m
+[0;32mI (327194) CAPTIVE_PORTAL: Received DNS Query for: incoming.telemetry.mozilla.org[0m
+[0;32mI (327202) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (327208) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.31)[0;32mI (327577) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (328632) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (329688) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (330745) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (331801) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (332215) CAPTIVE_PORTAL: Received -1 bytes from 192.168.4.2:55943[0m
+[0;31mE (332215) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (332218) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (332224) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.31)[0;32mI (332857) DS18B20: Temperature: 30.31°C[0m
+0.06,(30.31)[0;32mI (333912) DS18B20: Temperature: 30.38°C[0m
+0.06,(30.38)[0;32mI (334968) DS18B20: Temperature: 30.31°C[0m
+0.06,(30.31)[0;32mI (336025) DS18B20: Temperature: 30.38°C[0m
+0.06,(30.38)[0;32mI (337080) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (337231) CAPTIVE_PORTAL: Received -1 bytes from 192.168.4.2:55943[0m
+[0;31mE (337231) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (337234) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (337240) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.31)[0;32mI (338136) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (338795) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:39983[0m
+[0;32mI (338795) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (338797) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (338805) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (338810) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (338818) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:39983[0m
+[0;32mI (338825) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (338830) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (338838) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (338843) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.31)[0;32mI (339193) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (340249) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (341304) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (342360) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (343086) CAPTIVE_PORTAL: Received 37 bytes from 192.168.4.2:48706[0m
+[0;32mI (343087) CAPTIVE_PORTAL: HOSTNAME: calendar.google.com[0m
+[0;32mI (343089) CAPTIVE_PORTAL: Received DNS Query for: calendar.google.com[0m
+[0;32mI (343097) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (343102) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (343110) CAPTIVE_PORTAL: Received 37 bytes from 192.168.4.2:48706[0m
+[0;32mI (343117) CAPTIVE_PORTAL: HOSTNAME: calendar.google.com[0m
+[0;32mI (343123) CAPTIVE_PORTAL: Received DNS Query for: calendar.google.com[0m
+[0;32mI (343130) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (343136) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.06,(30.31)[0;32mI (343417) DS18B20: Temperature: 30.38°C[0m
+0.00,(30.38)[0;32mI (344472) DS18B20: Temperature: 30.38°C[0m
+0.06,(30.38)[0;32mI (345529) DS18B20: Temperature: 30.31°C[0m
+0.06,(30.31)[0;32mI (346584) DS18B20: Temperature: 30.38°C[0m
+0.00,(30.38)[0;32mI (347640) DS18B20: Temperature: 30.38°C[0m
+[0;32mI (348143) CAPTIVE_PORTAL: Received -1 bytes from 192.168.4.2:48706[0m
+[0;31mE (348143) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (348146) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (348152) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.38)[0;32mI (348697) DS18B20: Temperature: 30.38°C[0m
+0.06,(30.38)[0;32mI (349753) DS18B20: Temperature: 30.31°C[0m
+0.06,(30.31)[0;32mI (350809) DS18B20: Temperature: 30.38°C[0m
+0.00,(30.38)[0;32mI (351864) DS18B20: Temperature: 30.38°C[0m
+[0;32mI (352809) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:39983[0m
+[0;32mI (352809) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (352811) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (352818) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (352824) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (352832) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:39983[0m
+[0;32mI (352838) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (352844) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (352851) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (352857) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.06,(30.38)[0;32mI (352921) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (353976) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (355033) DS18B20: Temperature: 30.31°C[0m
+0.06,(30.31)[0;32mI (356088) DS18B20: Temperature: 30.38°C[0m
+[0;32mI (357100) CAPTIVE_PORTAL: Received 37 bytes from 192.168.4.2:48706[0m
+[0;32mI (357101) CAPTIVE_PORTAL: HOSTNAME: calendar.google.com[0m
+[0;32mI (357103) CAPTIVE_PORTAL: Received DNS Query for: calendar.google.com[0m
+[0;32mI (357110) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (357116) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (357124) CAPTIVE_PORTAL: Received 37 bytes from 192.168.4.2:48706[0m
+[0;32mI (357130) CAPTIVE_PORTAL: HOSTNAME: calendar.google.com[0m
+[0;32mI (357136) CAPTIVE_PORTAL: Received DNS Query for: calendar.google.com[0m
+[0;32mI (357144) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+0.06,(30.38)[0;32mI (357150) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (357150) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (358218) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (359275) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (360330) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (361386) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (362158) CAPTIVE_PORTAL: Received -1 bytes from 192.168.4.2:48706[0m
+[0;31mE (362158) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (362161) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (362167) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.31)[0;32mI (362442) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (363498) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (364554) DS18B20: Temperature: 30.31°C[0m
+0.06,(30.31)[0;32mI (365610) DS18B20: Temperature: 30.38°C[0m
+0.06,(30.38)[0;32mI (366666) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (366827) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:41863[0m
+[0;32mI (366828) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (366829) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (366837) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (366842) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (366850) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:41863[0m
+[0;32mI (366857) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (366863) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (366870) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (366876) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.31)[0;32mI (367723) DS18B20: Temperature: 30.31°C[0m
+0.06,(30.31)[0;32mI (368778) DS18B20: Temperature: 30.38°C[0m
+0.06,(30.38)[0;32mI (369834) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (370890) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (371883) CAPTIVE_PORTAL: Received -1 bytes from 192.168.4.2:41863[0m
+[0;31mE (371883) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (371886) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (371892) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.31)[0;32mI (371946) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (373003) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (374058) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (375114) DS18B20: Temperature: 30.31°C[0m
+0.06,(30.31)[0;32mI (376170) DS18B20: Temperature: 30.38°C[0m
+[0;32mI (376899) CAPTIVE_PORTAL: Received -1 bytes from 192.168.4.2:41863[0m
+[0;31mE (376899) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (376902) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (376908) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.06,(30.38)[0;32mI (377226) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (378283) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (379339) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (380394) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (380839) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:41863[0m
+[0;32mI (380840) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (380841) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (380849) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (380854) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (380862) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:41863[0m
+[0;32mI (380869) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (380875) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (380882) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (380888) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.31)[0;32mI (381451) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (382506) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (383562) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (384619) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (385674) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (385895) CAPTIVE_PORTAL: Received -1 bytes from 192.168.4.2:41863[0m
+[0;31mE (385895) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (385898) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (385904) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.31)[0;32mI (386730) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (386905) CAPTIVE_PORTAL: Received 42 bytes from 192.168.4.2:43247[0m
+[0;32mI (386905) CAPTIVE_PORTAL: HOSTNAME: detectportal.firefox.com[0m
+[0;32mI (386908) CAPTIVE_PORTAL: Received DNS Query for: detectportal.firefox.com[0m
+[0;32mI (386915) CAPTIVE_PORTAL: Resolving detectportal.firefox.com to 192.168.4.1[0m
+[0;32mI (386923) CAPTIVE_PORTAL: Query first bytes: [0m
+77 fb 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (386933) CAPTIVE_PORTAL: Successfully sent 58 bytes to 192.168.4.2:43247[0m
+[0;32mI (386939) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (386945) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (386953) CAPTIVE_PORTAL: Received 42 bytes from 192.168.4.2:43247[0m
+[0;32mI (386959) CAPTIVE_PORTAL: HOSTNAME: detectportal.firefox.com[0m
+[0;32mI (386966) CAPTIVE_PORTAL: Received DNS Query for: detectportal.firefox.com[0m
+[0;32mI (386974) CAPTIVE_PORTAL: Resolving detectportal.firefox.com to 192.168.4.1[0m
+[0;32mI (386981) CAPTIVE_PORTAL: Query first bytes: [0m
+f2 fa 01 00 00 01 00 00 00 00 00 00 
+[0;32mI (386991) CAPTIVE_PORTAL: Successfully sent 58 bytes to 192.168.4.2:43247[0m
+[0;32mI (386999) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (387003) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;33mW (387019) httpd_uri: httpd_uri: URI '/canonical.html' not found[0m
+[0;33mW (387019) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;33mW (387111) httpd_uri: httpd_uri: URI '/canonical.html' not found[0m
+[0;33mW (387112) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;33mW (387134) httpd_uri: httpd_uri: URI '/canonical.html' not found[0m
+[0;33mW (387135) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;33mW (387165) httpd_uri: httpd_uri: URI '/canonical.html' not found[0m
+[0;33mW (387165) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;33mW (387200) httpd_uri: httpd_uri: URI '/canonical.html' not found[0m
+[0;33mW (387201) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+0.00,(30.31)[0;32mI (387787) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (388843) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (389899) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (390955) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (392011) CAPTIVE_PORTAL: Received -1 bytes from 192.168.4.2:43247[0m
+0.00,(30.31)[0;31mE (392011) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (392012) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (392016) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (392026) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.31)[0;32mI (393075) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (394131) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (394854) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:46741[0m
+[0;32mI (394854) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (394856) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (394863) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (394869) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.06,(30.31)[0;32mI (395188) DS18B20: Temperature: 30.38°C[0m
+0.06,(30.38)[0;32mI (396243) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (397299) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (398355) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (399411) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (399877) CAPTIVE_PORTAL: Received -1 bytes from 192.168.4.2:46741[0m
+[0;31mE (399877) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (399880) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (399886) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.31)[0;32mI (400467) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (401524) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (402579) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (403635) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (404691) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (404893) CAPTIVE_PORTAL: Received -1 bytes from 192.168.4.2:46741[0m
+[0;31mE (404893) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (404896) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (404902) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.31)[0;32mI (405747) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (406804) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (407859) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (408865) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:46741[0m
+[0;32mI (408866) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (408867) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (408875) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (408880) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.31)[0;32mI (408916) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (409971) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (411027) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (412083) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (413139) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (413888) CAPTIVE_PORTAL: Received -1 bytes from 192.168.4.2:46741[0m
+[0;31mE (413888) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (413891) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (413897) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.31)[0;32mI (414196) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (415252) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (416307) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (417363) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (418419) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (418904) CAPTIVE_PORTAL: Received -1 bytes from 192.168.4.2:46741[0m
+[0;31mE (418904) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (418907) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (418913) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.31)[0;32mI (419476) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (420532) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (421587) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (422007) CAPTIVE_PORTAL: Received 43 bytes from 192.168.4.2:59547[0m
+[0;32mI (422008) CAPTIVE_PORTAL: HOSTNAME: push.services.mozilla.com[0m
+[0;32mI (422010) CAPTIVE_PORTAL: Received DNS Query for: push.services.mozilla.com[0m
+[0;32mI (422018) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (422024) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (422032) CAPTIVE_PORTAL: Received 43 bytes from 192.168.4.2:59547[0m
+[0;32mI (422038) CAPTIVE_PORTAL: HOSTNAME: push.services.mozilla.com[0m
+[0;32mI (422045) CAPTIVE_PORTAL: Received DNS Query for: push.services.mozilla.com[0m
+[0;32mI (422053) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (422059) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.31)[0;32mI (422644) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (422874) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:43096[0m
+[0;32mI (422875) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (422876) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (422884) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (422890) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (422897) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:43096[0m
+[0;32mI (422904) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (422910) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (422917) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (422923) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.31)[0;32mI (423700) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (424755) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (425811) DS18B20: Temperature: 30.31°C[0m
+0.06,(30.31)[0;32mI (426867) DS18B20: Temperature: 30.38°C[0m
+0.06,(30.38)[0;32mI (427923) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (427931) CAPTIVE_PORTAL: Received -1 bytes from 192.168.4.2:43096[0m
+[0;31mE (427931) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (427935) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (427940) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.31)[0;32mI (428980) DS18B20: Temperature: 30.31°C[0m
+0.06,(30.31)[0;32mI (430036) DS18B20: Temperature: 30.38°C[0m
+0.06,(30.38)[0;32mI (431091) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (432147) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (432948) CAPTIVE_PORTAL: Received -1 bytes from 192.168.4.2:43096[0m
+[0;31mE (432948) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (432951) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (432957) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.31)[0;32mI (433204) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (434260) DS18B20: Temperature: 30.31°C[0m
+0.06,(30.31)[0;32mI (435315) DS18B20: Temperature: 30.38°C[0m
+[0;32mI (435999) CAPTIVE_PORTAL: Received 43 bytes from 192.168.4.2:59547[0m
+[0;32mI (436000) CAPTIVE_PORTAL: HOSTNAME: push.services.mozilla.com[0m
+[0;32mI (436002) CAPTIVE_PORTAL: Received DNS Query for: push.services.mozilla.com[0m
+[0;32mI (436010) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (436016) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (436024) CAPTIVE_PORTAL: Received 43 bytes from 192.168.4.2:59547[0m
+[0;32mI (436030) CAPTIVE_PORTAL: HOSTNAME: push.services.mozilla.com[0m
+[0;32mI (436037) CAPTIVE_PORTAL: Received DNS Query for: push.services.mozilla.com[0m
+[0;32mI (436045) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (436051) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.06,(30.38)[0;32mI (436372) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (436872) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:43096[0m
+[0;32mI (436873) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (436874) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (436882) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (436888) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (436895) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:43096[0m
+[0;32mI (436902) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (436908) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (436915) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (436921) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (437002) CAPTIVE_PORTAL: Received 48 bytes from 192.168.4.2:45113[0m
+[0;32mI (437003) CAPTIVE_PORTAL: HOSTNAME: incoming.telemetry.mozilla.org[0m
+[0;32mI (437005) CAPTIVE_PORTAL: Received DNS Query for: incoming.telemetry.mozilla.org[0m
+[0;32mI (437014) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (437020) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (437027) CAPTIVE_PORTAL: Received 48 bytes from 192.168.4.2:45113[0m
+[0;32mI (437034) CAPTIVE_PORTAL: HOSTNAME: incoming.telemetry.mozilla.org[0m
+[0;32mI (437041) CAPTIVE_PORTAL: Received DNS Query for: incoming.telemetry.mozilla.org[0m
+[0;32mI (437050) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (437055) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.06,(30.31)[0;32mI (437428) DS18B20: Temperature: 30.38°C[0m
+0.06,(30.38)[0;32mI (438483) DS18B20: Temperature: 30.31°C[0m
+[0;33mW (439093) httpd_uri: httpd_uri: URI '/canonical.html' not found[0m
+[0;33mW (439094) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;33mW (439116) httpd_uri: httpd_uri: URI '/canonical.html' not found[0m
+[0;33mW (439117) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;33mW (439137) httpd_uri: httpd_uri: URI '/canonical.html' not found[0m
+[0;33mW (439138) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;33mW (439161) httpd_uri: httpd_uri: URI '/canonical.html' not found[0m
+[0;33mW (439162) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;33mW (439181) httpd_uri: httpd_uri: URI '/canonical.html' not found[0m
+[0;33mW (439181) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;33mW (439200) httpd_uri: httpd_uri: URI '/canonical.html' not found[0m
+[0;33mW (439200) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+0.00,(30.31)[0;32mI (439540) DS18B20: Temperature: 30.31°C[0m
+0.06,(30.31)[0;32mI (440597) DS18B20: Temperature: 30.38°C[0m
+0.06,(30.38)[0;32mI (441652) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (442063) CAPTIVE_PORTAL: Received -1 bytes from 192.168.4.2:45113[0m
+[0;31mE (442063) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (442067) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (442072) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.31)[0;32mI (442709) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (443765) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (444820) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (445876) DS18B20: Temperature: 30.31°C[0m
+0.06,(30.31)[0;32mI (446932) DS18B20: Temperature: 30.38°C[0m
+[0;32mI (447080) CAPTIVE_PORTAL: Received -1 bytes from 192.168.4.2:45113[0m
+[0;31mE (447080) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (447083) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (447089) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.06,(30.38)[0;32mI (447989) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (449045) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (450045) CAPTIVE_PORTAL: Received 43 bytes from 192.168.4.2:32828[0m
+[0;32mI (450045) CAPTIVE_PORTAL: HOSTNAME: push.services.mozilla.com[0m
+[0;32mI (450047) CAPTIVE_PORTAL: Received DNS Query for: push.services.mozilla.com[0m
+[0;32mI (450056) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (450061) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (450069) CAPTIVE_PORTAL: Received 43 bytes from 192.168.4.2:32828[0m
+[0;32mI (450076) CAPTIVE_PORTAL: HOSTNAME: push.services.mozilla.com[0m
+[0;32mI (450082) CAPTIVE_PORTAL: Received DNS Query for: push.services.mozilla.com[0m
+[0;32mI (450090) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (450096) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.31)[0;32mI (450104) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (450886) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:34938[0m
+[0;32mI (450886) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (450887) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (450895) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (450901) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (450908) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:34938[0m
+[0;32mI (450915) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (450921) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (450928) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (450934) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (451010) CAPTIVE_PORTAL: Received 48 bytes from 192.168.4.2:45113[0m
+[0;32mI (451011) CAPTIVE_PORTAL: HOSTNAME: incoming.telemetry.mozilla.org[0m
+[0;32mI (451013) CAPTIVE_PORTAL: Received DNS Query for: incoming.telemetry.mozilla.org[0m
+[0;32mI (451022) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (451027) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (451035) CAPTIVE_PORTAL: Received 48 bytes from 192.168.4.2:45113[0m
+[0;32mI (451042) CAPTIVE_PORTAL: HOSTNAME: incoming.telemetry.mozilla.org[0m
+[0;32mI (451049) CAPTIVE_PORTAL: Received DNS Query for: incoming.telemetry.mozilla.org[0m
+[0;32mI (451057) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (451063) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.31)[0;32mI (451165) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (452220) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (453276) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (454332) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (455388) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (456071) CAPTIVE_PORTAL: Received -1 bytes from 192.168.4.2:45113[0m
+[0;31mE (456071) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (456074) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (456080) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.06,(30.31)[0;32mI (456445) DS18B20: Temperature: 30.38°C[0m
+0.06,(30.38)[0;32mI (457501) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (458556) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (459612) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (460668) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (461087) CAPTIVE_PORTAL: Received -1 bytes from 192.168.4.2:45113[0m
+[0;31mE (461087) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (461090) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (461096) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.31)[0;32mI (461725) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (462780) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (463836) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (464028) CAPTIVE_PORTAL: Received 43 bytes from 192.168.4.2:32828[0m
+[0;32mI (464029) CAPTIVE_PORTAL: HOSTNAME: push.services.mozilla.com[0m
+[0;32mI (464031) CAPTIVE_PORTAL: Received DNS Query for: push.services.mozilla.com[0m
+[0;32mI (464039) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (464045) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (464052) CAPTIVE_PORTAL: Received 43 bytes from 192.168.4.2:32828[0m
+[0;32mI (464059) CAPTIVE_PORTAL: HOSTNAME: push.services.mozilla.com[0m
+[0;32mI (464066) CAPTIVE_PORTAL: Received DNS Query for: push.services.mozilla.com[0m
+[0;32mI (464074) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (464079) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.31)[0;32mI (464893) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (464912) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:34938[0m
+[0;32mI (464912) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (464914) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (464921) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (464927) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (464934) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:34938[0m
+[0;32mI (464941) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (464947) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (464954) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (464960) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (465022) CAPTIVE_PORTAL: Received 48 bytes from 192.168.4.2:34317[0m
+[0;32mI (465022) CAPTIVE_PORTAL: HOSTNAME: incoming.telemetry.mozilla.org[0m
+[0;32mI (465025) CAPTIVE_PORTAL: Received DNS Query for: incoming.telemetry.mozilla.org[0m
+[0;32mI (465034) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (465039) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (465047) CAPTIVE_PORTAL: Received 48 bytes from 192.168.4.2:34317[0m
+[0;32mI (465054) CAPTIVE_PORTAL: HOSTNAME: incoming.telemetry.mozilla.org[0m
+[0;32mI (465061) CAPTIVE_PORTAL: Received DNS Query for: incoming.telemetry.mozilla.org[0m
+[0;32mI (465069) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (465075) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.06,(30.31)[0;32mI (465949) DS18B20: Temperature: 30.38°C[0m
+0.06,(30.38)[0;32mI (467004) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (468060) DS18B20: Temperature: 30.31°C[0m
+0.00,(30.31)[0;32mI (469116) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (470083) CAPTIVE_PORTAL: Received -1 bytes from 192.168.4.2:34317[0m
+[0;31mE (470083) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (470086) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (470092) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+0.00,(30.31)[0;32mI (470173) DS18B20: Temperature: 30.31°C[0m
+30.31,(30.31)[0;32mI (471229) DS18B20: Temperature: 30.31°C[0m
+30.31,(30.31)[0;32mI (472284) DS18B20: Temperature: 30.31°C[0m
+30.31,(30.31)[0;32mI (473340) DS18B20: Temperature: 30.31°C[0m
+30.31,(30.31)[0;32mI (474396) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (475099) CAPTIVE_PORTAL: Received -1 bytes from 192.168.4.2:34317[0m
+[0;31mE (475099) CAPTIVE_PORTAL: recvfrom error: 11 (No more processes)[0m
+[0;32mI (475102) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (475108) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+30.31,(30.31)[0;32mI (475452) DS18B20: Temperature: 30.31°C[0m
+30.31,(30.31)[0;32mI (476509) DS18B20: Temperature: 30.31°C[0m
+30.31,(30.31)[0;32mI (477564) DS18B20: Temperature: 30.31°C[0m
+30.31,(30.31)[0;32mI (478620) DS18B20: Temperature: 30.31°C[0m
+[0;32mI (478959) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:55641[0m
+[0;32mI (478960) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (478961) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (478969) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (478975) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (478982) CAPTIVE_PORTAL: Received 35 bytes from 192.168.4.2:55641[0m
+[0;32mI (478989) CAPTIVE_PORTAL: HOSTNAME: www.perplexity.ai[0m
+[0;32mI (478995) CAPTIVE_PORTAL: Received DNS Query for: www.perplexity.ai[0m
+[0;32mI (479002) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (479008) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (479037) CAPTIVE_PORTAL: Received 48 bytes from 192.168.4.2:34317[0m
+[0;32mI (479037) CAPTIVE_PORTAL: HOSTNAME: incoming.telemetry.mozilla.org[0m
+[0;32mI (479040) CAPTIVE_PORTAL: Received DNS Query for: incoming.telemetry.mozilla.org[0m
+[0;32mI (479049) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (479054) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+[0;32mI (479062) CAPTIVE_PORTAL: Received 48 bytes from 192.168.4.2:34317[0m
+[0;32mI (479069) CAPTIVE_PORTAL: HOSTNAME: incoming.telemetry.mozilla.org[0m
+[0;32mI (479076) CAPTIVE_PORTAL: Received DNS Query for: incoming.telemetry.mozilla.org[0m
+[0;32mI (479084) CAPTIVE_PORTAL: Station MAC: 48:e7:da:53:ac:f1[0m
+[0;32mI (479090) CAPTIVE_PORTAL: Pre-receive client address: 192.168.4.2, len:16[0m
+30.31,(30.31)[0;32mI (479677) DS18B20: Temperature: 30.31°C[0m
+30.31,(30.31)[0;32mI (480732) DS18B20: Temperature: 30.31°C[0m
+30.31,(30.31)[0;32mI (481788) DS18B20: Temperature: 30.31°C[0m

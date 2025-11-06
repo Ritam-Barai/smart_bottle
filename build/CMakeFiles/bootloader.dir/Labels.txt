@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+/home/ritam/esp/smart_bottle/build/CMakeFiles/bootloader
+/home/ritam/esp/smart_bottle/build/CMakeFiles/bootloader.rule
+/home/ritam/esp/smart_bottle/build/CMakeFiles/bootloader-complete.rule
+/home/ritam/esp/smart_bottle/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+/home/ritam/esp/smart_bottle/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+/home/ritam/esp/smart_bottle/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+/home/ritam/esp/smart_bottle/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+/home/ritam/esp/smart_bottle/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+/home/ritam/esp/smart_bottle/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+/home/ritam/esp/smart_bottle/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule

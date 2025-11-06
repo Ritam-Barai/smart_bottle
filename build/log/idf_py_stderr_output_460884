@@ -1,0 +1,33 @@
+[0;33m--- esp-idf-monitor 1.5.0 on /dev/ttyACM0 115200[0m
+[0;33m--- Quit: Ctrl+] | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H[0m
+[0;33m--- 0x40080400: _init at ??:?
+[0m
+[0;33m--- 0x40081a4e: panic_abort at /home/ritam/esp/esp-idf/components/esp_system/panic.c:463
+0x400893b1: esp_system_abort at /home/ritam/esp/esp-idf/components/esp_system/port/esp_system_chip.c:92
+0x4008a2ae: vApplicationStackOverflowHook at /home/ritam/esp/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:553
+0x4008b5e7: vTaskSwitchContext at /home/ritam/esp/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c:3701 (discriminator 7)
+0x4008a3b8: _frxt_dispatch at /home/ritam/esp/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S:451
+0x4008a36a: _frxt_int_exit at /home/ritam/esp/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S:246
+[0m
+[0;33m--- 0x40080400: _init at ??:?
+[0m
+[0;33m--- 0x40081a4e: panic_abort at /home/ritam/esp/esp-idf/components/esp_system/panic.c:463
+0x400893b1: esp_system_abort at /home/ritam/esp/esp-idf/components/esp_system/port/esp_system_chip.c:92
+0x4008a2ae: vApplicationStackOverflowHook at /home/ritam/esp/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:553
+0x4008b5e7: vTaskSwitchContext at /home/ritam/esp/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c:3701 (discriminator 7)
+0x4008a3b8: _frxt_dispatch at /home/ritam/esp/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S:451
+0x4008a36a: _frxt_int_exit at /home/ritam/esp/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S:246
+0x4000c053: xthal_get_ccount in ROM
+[0m
+[0;33m--- 0x40080400: _init at ??:?
+[0m
+[0;33m--- 0x40081a4e: panic_abort at /home/ritam/esp/esp-idf/components/esp_system/panic.c:463
+0x400893b1: esp_system_abort at /home/ritam/esp/esp-idf/components/esp_system/port/esp_system_chip.c:92
+0x4008a2ae: vApplicationStackOverflowHook at /home/ritam/esp/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:553
+0x4008b5e7: vTaskSwitchContext at /home/ritam/esp/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c:3701 (discriminator 7)
+0x4008a3b8: _frxt_dispatch at /home/ritam/esp/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S:451
+0x4008a36a: _frxt_int_exit at /home/ritam/esp/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S:246
+[0m
+[0;33m--- 0x40080400: _init at ??:?
+[0m
+[0m

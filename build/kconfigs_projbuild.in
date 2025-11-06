@@ -1,0 +1,8 @@
+source "/home/ritam/esp/esp-idf/components/bootloader/Kconfig.projbuild"
+source "/home/ritam/esp/esp-idf/components/esp_app_format/Kconfig.projbuild"
+source "/home/ritam/esp/esp-idf/components/esp_rom/Kconfig.projbuild"
+source "/home/ritam/esp/esp-idf/components/esptool_py/Kconfig.projbuild"
+source "/home/ritam/esp/esp-idf/components/partition_table/Kconfig.projbuild"
+source "/home/ritam/esp/smart_bottle/managed_components/esp32async__asynctcp/Kconfig.projbuild"
+source "/home/ritam/esp/smart_bottle/managed_components/espressif__arduino-esp32/Kconfig.projbuild"
+source "/home/ritam/esp/smart_bottle/managed_components/espressif__esp_rainmaker/Kconfig.projbuild"

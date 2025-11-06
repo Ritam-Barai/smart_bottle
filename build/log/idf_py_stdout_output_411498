@@ -1,0 +1,444 @@
+[1/194] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/Zigbee/src/ep/ZigbeeColorDimmableLight.cpp.obj
+[2/194] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/Zigbee/src/ep/ZigbeeOccupancySensor.cpp.obj
+[3/194] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/Zigbee/src/ep/ZigbeeVibrationSensor.cpp.obj
+[4/194] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/Zigbee/src/ep/ZigbeeColorDimmerSwitch.cpp.obj
+[5/194] Building C object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/cores/esp32/libb64/cencode.c.obj
+[6/194] Building C object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/cores/esp32/libb64/cdecode.c.obj
+[7/194] Performing build step for 'bootloader'
+[1/1] cd /home/ritam/esp/smart_bottle/build/bootloader/esp-idf/esptool_py && /home/ritam/.espressif/python_env/idf5.3_py3.10_env/bin/python /home/ritam/esp/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x1000 /home/ritam/esp/smart_bottle/build/bootloader/bootloader.bin
+Bootloader binary size 0x6880 bytes. 0x780 bytes (7%) free.
+[8/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/cores/esp32/freertos_stats.cpp.obj
+[9/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/cores/esp32/HWCDC.cpp.obj
+[10/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/BLE/src/BLE2901.cpp.obj
+[11/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/BLE/src/BLE2902.cpp.obj
+[12/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/BLE/src/BLE2904.cpp.obj
+[13/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/cores/esp32/USB.cpp.obj
+[14/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/cores/esp32/MacAddress.cpp.obj
+[15/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/cores/esp32/USBCDC.cpp.obj
+[16/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/cores/esp32/USBMSC.cpp.obj
+[17/192] Building C object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/cores/esp32/stdlib_noniso.c.obj
+[18/192] Building C object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/cores/esp32/esp32-hal-uart.c.obj
+[19/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/cores/esp32/MD5Builder.cpp.obj
+[20/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/BLE/src/BLECharacteristic.cpp.obj
+[21/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/BLE/src/BLECharacteristicMap.cpp.obj
+[22/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/BLE/src/BLEClient.cpp.obj
+[23/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/cores/esp32/main.cpp.obj
+[24/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/BLE/src/BLEDescriptor.cpp.obj
+[25/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/cores/esp32/FirmwareMSC.cpp.obj
+[26/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/cores/esp32/HardwareSerial.cpp.obj
+[27/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/cores/esp32/SHA1Builder.cpp.obj
+[28/192] Building C object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/cores/esp32/firmware_msc_fat.c.obj
+[29/192] Building C object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/cores/esp32/wiring_pulse.c.obj
+[30/192] Building C object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/cores/esp32/wiring_shift.c.obj
+[31/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/cores/esp32/WMath.cpp.obj
+[32/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/cores/esp32/HEXBuilder.cpp.obj
+[33/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/BLE/src/BLEAddress.cpp.obj
+[34/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/BLE/src/BLEDescriptorMap.cpp.obj
+[35/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/BLE/src/BLEDevice.cpp.obj
+[36/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/BLE/src/BLEEddystoneTLM.cpp.obj
+[37/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/BLE/src/BLEAdvertisedDevice.cpp.obj
+[38/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/cores/esp32/Print.cpp.obj
+[39/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/BLE/src/BLEAdvertising.cpp.obj
+[40/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/BLE/src/BLEBeacon.cpp.obj
+[41/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/cores/esp32/FunctionalInterrupt.cpp.obj
+[42/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/BLE/src/BLERemoteDescriptor.cpp.obj
+[43/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/BluetoothSerial/src/BTAddress.cpp.obj
+[44/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/BluetoothSerial/src/BTAdvertisedDeviceSet.cpp.obj
+[45/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/BLE/src/BLERemoteService.cpp.obj
+[46/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/BLE/src/BLEEddystoneURL.cpp.obj
+[47/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/BLE/src/BLEExceptions.cpp.obj
+[48/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/BLE/src/BLEScan.cpp.obj
+[49/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/BLE/src/BLEHIDDevice.cpp.obj
+[50/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/BLE/src/BLERemoteCharacteristic.cpp.obj
+[51/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/BluetoothSerial/src/BluetoothSerial.cpp.obj
+[52/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/cores/esp32/StreamString.cpp.obj
+[53/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/BLE/src/BLESecurity.cpp.obj
+[54/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/BLE/src/BLEServer.cpp.obj
+[55/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/BLE/src/BLEService.cpp.obj
+[56/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/BLE/src/BLEServiceMap.cpp.obj
+[57/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/cores/esp32/Stream.cpp.obj
+[58/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/BLE/src/BLEUtils.cpp.obj
+[59/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/BLE/src/BLEUUID.cpp.obj
+[60/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/BLE/src/BLEValue.cpp.obj
+[61/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/cores/esp32/Tone.cpp.obj
+[62/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/BluetoothSerial/src/BTScanResultsSet.cpp.obj
+[63/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/ESP_SR/src/ESP_SR.cpp.obj
+[64/192] Building C object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/ESP_SR/src/esp32-hal-sr.c.obj
+[65/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/ESP_NOW/src/ESP32_NOW_Serial.cpp.obj
+[66/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/ESP_NOW/src/ESP32_NOW.cpp.obj
+[67/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/cores/esp32/WString.cpp.obj
+[68/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/AsyncUDP/src/AsyncUDP.cpp.obj
+[69/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/Insights/src/Insights.cpp.obj
+[70/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/ArduinoOTA/src/ArduinoOTA.cpp.obj
+[71/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/Matter/src/MatterEndpoints/MatterDimmableLight.cpp.obj
+[72/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/BLE/src/FreeRTOS.cpp.obj
+[73/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/Matter/src/MatterEndpoints/MatterColorTemperatureLight.cpp.obj
+[74/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/Matter/src/MatterEndpoints/MatterColorLight.cpp.obj
+[75/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/Matter/src/MatterEndpoints/MatterGenericSwitch.cpp.obj
+[76/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/ESPmDNS/src/ESPmDNS.cpp.obj
+[77/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/Matter/src/MatterEndpoints/MatterOnOffLight.cpp.obj
+[78/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/FFat/src/FFat.cpp.obj
+[79/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/EEPROM/src/EEPROM.cpp.obj
+[80/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/Matter/src/MatterEndpoints/MatterEnhancedColorLight.cpp.obj
+[81/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/Matter/src/MatterEndpoints/MatterPressureSensor.cpp.obj
+[82/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/Ethernet/src/ETH.cpp.obj
+/home/ritam/esp/smart_bottle/managed_components/espressif__arduino-esp32/libraries/Ethernet/src/ETH.cpp: In member function 'void ETHClass::end()':
+/home/ritam/esp/smart_bottle/managed_components/espressif__arduino-esp32/libraries/Ethernet/src/ETH.cpp:886:22: warning: 'void NetworkEvents::removeEvent(NetworkEventFuncCb, arduino_event_id_t)' is deprecated: removing functional callbacks via pointer is deprecated, use removeEvent(network_event_handle_t) instead [-Wdeprecated-declarations]
+  886 |   Network.removeEvent(onEthConnected, ARDUINO_EVENT_ETH_CONNECTED);
+      |   ~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /home/ritam/esp/smart_bottle/managed_components/espressif__arduino-esp32/libraries/Network/src/Network.h:9,
+                 from /home/ritam/esp/smart_bottle/managed_components/espressif__arduino-esp32/libraries/Ethernet/src/ETH.h:70,
+                 from /home/ritam/esp/smart_bottle/managed_components/espressif__arduino-esp32/libraries/Ethernet/src/ETH.cpp:24:
+/home/ritam/esp/smart_bottle/managed_components/espressif__arduino-esp32/libraries/Network/src/NetworkEvents.h:204:8: note: declared here
+  204 |   void removeEvent(NetworkEventFuncCb cbEvent, arduino_event_id_t event = ARDUINO_EVENT_MAX)
+      |        ^~~~~~~~~~~
+[83/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/BLE/src/GeneralUtils.cpp.obj
+[84/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/Matter/src/MatterEndpoints/MatterThermostat.cpp.obj
+[85/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/Matter/src/Matter.cpp.obj
+[86/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/Matter/src/MatterEndpoints/MatterOccupancySensor.cpp.obj
+[87/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/Matter/src/MatterEndpoints/MatterOnOffPlugin.cpp.obj
+[88/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/Matter/src/MatterEndpoints/MatterTemperatureSensor.cpp.obj
+[89/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/Matter/src/MatterEndpoints/MatterFan.cpp.obj
+[90/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/Matter/src/MatterEndpoints/MatterHumiditySensor.cpp.obj
+[91/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/Matter/src/MatterEndpoints/MatterContactSensor.cpp.obj
+[92/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/DNSServer/src/DNSServer.cpp.obj
+[93/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/PPP/src/PPP.cpp.obj
+[94/192] Building C object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/PPP/src/ppp.c.obj
+[95/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/ESP_I2S/src/ESP_I2S.cpp.obj
+[96/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/OpenThread/src/OThreadCLI.cpp.obj
+[97/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/OpenThread/src/OThreadCLI_Util.cpp.obj
+[98/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/NetBIOS/src/NetBIOS.cpp.obj
+[99/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/Network/src/NetworkUdp.cpp.obj
+[100/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/FS/src/FS.cpp.obj
+[101/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/Network/src/NetworkServer.cpp.obj
+[102/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/LittleFS/src/LittleFS.cpp.obj
+[103/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/FS/src/vfs_api.cpp.obj
+[104/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/RainMaker/src/AppInsights.cpp.obj
+[105/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/HTTPUpdate/src/HTTPUpdate.cpp.obj
+[106/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/RainMaker/src/RMakerType.cpp.obj
+[107/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/HTTPClient/src/HTTPClient.cpp.obj
+[108/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/Network/src/NetworkInterface.cpp.obj
+[109/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/Network/src/NetworkManager.cpp.obj
+[110/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/Network/src/NetworkEvents.cpp.obj
+[111/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/RainMaker/src/RMakerQR.cpp.obj
+[112/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/RainMaker/src/RMakerNode.cpp.obj
+[113/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/Preferences/src/Preferences.cpp.obj
+[114/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/USB/src/USBMIDI.cpp.obj
+[115/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/USB/src/USBHIDMouse.cpp.obj
+[116/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/RainMaker/src/RMakerParam.cpp.obj
+[117/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/RainMaker/src/RMakerUtils.cpp.obj
+[118/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/USB/src/USBHID.cpp.obj
+[119/192] Building C object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/SD/src/sd_diskio_crc.c.obj
+[120/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/SimpleBLE/src/SimpleBLE.cpp.obj
+[121/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/RainMaker/src/RMakerDevice.cpp.obj
+[122/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/SD/src/SD.cpp.obj
+[123/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/Update/src/HttpsOTAUpdate.cpp.obj
+[124/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/SD_MMC/src/SD_MMC.cpp.obj
+[125/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/USB/src/USBHIDKeyboard.cpp.obj
+[126/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/Ticker/src/Ticker.cpp.obj
+[127/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/RainMaker/src/RMaker.cpp.obj
+[128/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/Network/src/NetworkClient.cpp.obj
+[129/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/SD/src/sd_diskio.cpp.obj
+[130/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/USB/src/keyboardLayout/KeyboardLayout_fr_FR.cpp.obj
+[131/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/Update/src/Updater.cpp.obj
+[132/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/USB/src/keyboardLayout/KeyboardLayout_pt_PT.cpp.obj
+[133/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/USB/src/keyboardLayout/KeyboardLayout_pt_BR.cpp.obj
+[134/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/USB/src/keyboardLayout/KeyboardLayout_sv_SE.cpp.obj
+[135/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/SPI/src/SPI.cpp.obj
+[136/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/USB/src/USBVendor.cpp.obj
+[137/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/SPIFFS/src/SPIFFS.cpp.obj
+[138/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/USB/src/keyboardLayout/KeyboardLayout_it_IT.cpp.obj
+[139/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/USB/src/USBHIDGamepad.cpp.obj
+[140/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/USB/src/keyboardLayout/KeyboardLayout_hu_HU.cpp.obj
+[141/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/WebServer/src/detail/mimetable.cpp.obj
+[142/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/USB/src/USBHIDConsumerControl.cpp.obj
+[143/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/USB/src/keyboardLayout/KeyboardLayout_de_DE.cpp.obj
+[144/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/USB/src/USBHIDSystemControl.cpp.obj
+[145/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/USB/src/keyboardLayout/KeyboardLayout_da_DK.cpp.obj
+[146/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/USB/src/USBHIDVendor.cpp.obj
+[147/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/WebServer/src/middleware/MiddlewareChain.cpp.obj
+[148/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/USB/src/keyboardLayout/KeyboardLayout_es_ES.cpp.obj
+[149/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/USB/src/keyboardLayout/KeyboardLayout_en_US.cpp.obj
+[150/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/WebServer/src/middleware/CorsMiddleware.cpp.obj
+[151/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/WebServer/src/middleware/AuthenticationMiddleware.cpp.obj
+[152/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/WebServer/src/Parsing.cpp.obj
+[153/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/WiFi/src/WiFiGeneric.cpp.obj
+[154/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/WiFi/src/WiFi.cpp.obj
+[155/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/WiFi/src/AP.cpp.obj
+[156/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/Zigbee/src/ep/ZigbeeDimmableLight.cpp.obj
+[157/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/Zigbee/src/ep/ZigbeeLight.cpp.obj
+[158/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/Zigbee/src/ep/ZigbeeThermostat.cpp.obj
+[159/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/Zigbee/src/ep/ZigbeeFlowSensor.cpp.obj
+[160/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/WiFi/src/STA.cpp.obj
+[161/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/Zigbee/src/ep/ZigbeePressureSensor.cpp.obj
+[162/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/Zigbee/src/ep/ZigbeeSwitch.cpp.obj
+[163/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/Zigbee/src/ep/ZigbeeTempSensor.cpp.obj
+[164/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/WiFi/src/WiFiMulti.cpp.obj
+[165/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/WebServer/src/WebServer.cpp.obj
+[166/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/WebServer/src/middleware/LoggingMiddleware.cpp.obj
+[167/192] Linking C static library esp-idf/zorxx__dht/libzorxx__dht.a
+[168/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/Zigbee/src/ep/ZigbeeCarbonDioxideSensor.cpp.obj
+[169/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/Zigbee/src/ep/ZigbeeContactSwitch.cpp.obj
+[170/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/Zigbee/src/ep/ZigbeeDoorWindowHandle.cpp.obj
+[171/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/Zigbee/src/ep/ZigbeeWindowCovering.cpp.obj
+[172/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/WiFi/src/WiFiScan.cpp.obj
+[173/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/WiFi/src/WiFiSTA.cpp.obj
+[174/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/NetworkClientSecure/src/ssl_client.cpp.obj
+/home/ritam/esp/smart_bottle/managed_components/espressif__arduino-esp32/libraries/NetworkClientSecure/src/ssl_client.cpp:23:2: warning: #warning "Please call `idf.py menuconfig` then go to Component config -> mbedTLS -> TLS Key Exchange Methods -> Enable pre-shared-key ciphersuites and then check `Enable PSK based ciphersuite modes`. Save and Quit." [-Wcpp]
+   23 | #warning \
+      |  ^~~~~~~
+[175/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/Wire/src/Wire.cpp.obj
+[176/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/WiFi/src/WiFiAP.cpp.obj
+[177/192] Building CXX object esp-idf/esp32async__asynctcp/CMakeFiles/__idf_esp32async__asynctcp.dir/src/AsyncTCP.cpp.obj
+[178/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/NetworkClientSecure/src/NetworkClientSecure.cpp.obj
+[179/192] Building CXX object esp-idf/espressif__arduino-esp32/CMakeFiles/__idf_espressif__arduino-esp32.dir/libraries/WiFiProv/src/WiFiProv.cpp.obj
+[180/192] Linking C static library esp-idf/espressif__arduino-esp32/libespressif__arduino-esp32.a
+[181/192] Linking C static library esp-idf/esp32async__asynctcp/libesp32async__asynctcp.a
+[182/192] Generating ../../index.html.S
+[183/192] Building ASM object esp-idf/main/CMakeFiles/__idf_main.dir/__/__/index.html.S.obj
+[184/192] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/spiffs_handler.c.obj
+[185/192] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/web_socket.c.obj
+FAILED: esp-idf/main/CMakeFiles/__idf_main.dir/web_socket.c.obj 
+/home/ritam/.espressif/tools/xtensa-esp-elf/esp-13.2.0_20240530/xtensa-esp-elf/bin/xtensa-esp32-elf-gcc -DESP_PLATFORM -DIDF_VER=\"v5.3\" -DMBEDTLS_CONFIG_FILE=\"mbedtls/esp_config.h\" -DMD5_ENABLED=1 -DSERIAL_FLASHER_BOOT_HOLD_TIME_MS=50 -DSERIAL_FLASHER_RESET_HOLD_TIME_MS=100 -DSOC_MMU_PAGE_SIZE=CONFIG_MMU_PAGE_SIZE -DSOC_XTAL_FREQ_MHZ=CONFIG_XTAL_FREQ -DUNITY_INCLUDE_CONFIG_H -D_GLIBCXX_HAVE_POSIX_SEMAPHORE -D_GLIBCXX_USE_POSIX_SEMAPHORE -D_GNU_SOURCE -D_POSIX_READER_WRITER_LOCKS -I/home/ritam/esp/smart_bottle/build/config -I/home/ritam/esp/smart_bottle/main -I/home/ritam/esp/smart_bottle/main/include -I/home/ritam/esp/esp-idf/components/newlib/platform_include -I/home/ritam/esp/esp-idf/components/freertos/config/include -I/home/ritam/esp/esp-idf/components/freertos/config/include/freertos -I/home/ritam/esp/esp-idf/components/freertos/config/xtensa/include -I/home/ritam/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include -I/home/ritam/esp/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include -I/home/ritam/esp/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos -I/home/ritam/esp/esp-idf/components/freertos/esp_additions/include -I/home/ritam/esp/esp-idf/components/esp_hw_support/include -I/home/ritam/esp/esp-idf/components/esp_hw_support/include/soc -I/home/ritam/esp/esp-idf/components/esp_hw_support/include/soc/esp32 -I/home/ritam/esp/esp-idf/components/esp_hw_support/dma/include -I/home/ritam/esp/esp-idf/components/esp_hw_support/ldo/include -I/home/ritam/esp/esp-idf/components/esp_hw_support/port/esp32/. -I/home/ritam/esp/esp-idf/components/esp_hw_support/port/esp32/include -I/home/ritam/esp/esp-idf/components/heap/include -I/home/ritam/esp/esp-idf/components/log/include -I/home/ritam/esp/esp-idf/components/soc/include -I/home/ritam/esp/esp-idf/components/soc/esp32 -I/home/ritam/esp/esp-idf/components/soc/esp32/include -I/home/ritam/esp/esp-idf/components/hal/platform_port/include -I/home/ritam/esp/esp-idf/components/hal/esp32/include -I/home/ritam/esp/esp-idf/components/hal/include -I/home/ritam/esp/esp-idf/components/esp_rom/include -I/home/ritam/esp/esp-idf/components/esp_rom/include/esp32 -I/home/ritam/esp/esp-idf/components/esp_rom/esp32 -I/home/ritam/esp/esp-idf/components/esp_common/include -I/home/ritam/esp/esp-idf/components/esp_system/include -I/home/ritam/esp/esp-idf/components/esp_system/port/soc -I/home/ritam/esp/esp-idf/components/esp_system/port/include/private -I/home/ritam/esp/esp-idf/components/xtensa/esp32/include -I/home/ritam/esp/esp-idf/components/xtensa/include -I/home/ritam/esp/esp-idf/components/xtensa/deprecated_include -I/home/ritam/esp/esp-idf/components/lwip/include -I/home/ritam/esp/esp-idf/components/lwip/include/apps -I/home/ritam/esp/esp-idf/components/lwip/include/apps/sntp -I/home/ritam/esp/esp-idf/components/lwip/lwip/src/include -I/home/ritam/esp/esp-idf/components/lwip/port/include -I/home/ritam/esp/esp-idf/components/lwip/port/freertos/include -I/home/ritam/esp/esp-idf/components/lwip/port/esp32xx/include -I/home/ritam/esp/esp-idf/components/lwip/port/esp32xx/include/arch -I/home/ritam/esp/esp-idf/components/lwip/port/esp32xx/include/sys -I/home/ritam/esp/smart_bottle/managed_components/esp32async__asynctcp/src -I/home/ritam/esp/smart_bottle/managed_components/espressif__arduino-esp32/variants/esp32 -I/home/ritam/esp/smart_bottle/managed_components/espressif__arduino-esp32/cores/esp32 -I/home/ritam/esp/smart_bottle/managed_components/espressif__arduino-esp32/libraries/ArduinoOTA/src -I/home/ritam/esp/smart_bottle/managed_components/espressif__arduino-esp32/libraries/AsyncUDP/src -I/home/ritam/esp/smart_bottle/managed_components/espressif__arduino-esp32/libraries/BLE/src -I/home/ritam/esp/smart_bottle/managed_components/espressif__arduino-esp32/libraries/BluetoothSerial/src -I/home/ritam/esp/smart_bottle/managed_components/espressif__arduino-esp32/libraries/DNSServer/src -I/home/ritam/esp/smart_bottle/managed_components/espressif__arduino-esp32/libraries/EEPROM/src -I/home/ritam/esp/smart_bottle/managed_components/espressif__arduino-esp32/libraries/ESP_I2S/src -I/home/ritam/esp/smart_bottle/managed_components/espressif__arduino-esp32/libraries/ESP_NOW/src -I/home/ritam/esp/smart_bottle/managed_components/espressif__arduino-esp32/libraries/ESP_SR/src -I/home/ritam/esp/smart_bottle/managed_components/espressif__arduino-esp32/libraries/ESPmDNS/src -I/home/ritam/esp/smart_bottle/managed_components/espressif__arduino-esp32/libraries/Ethernet/src -I/home/ritam/esp/smart_bottle/managed_components/espressif__arduino-esp32/libraries/FFat/src -I/home/ritam/esp/smart_bottle/managed_components/espressif__arduino-esp32/libraries/FS/src -I/home/ritam/esp/smart_bottle/managed_components/espressif__arduino-esp32/libraries/HTTPClient/src -I/home/ritam/esp/smart_bottle/managed_components/espressif__arduino-esp32/libraries/HTTPUpdate/src -I/home/ritam/esp/smart_bottle/managed_components/espressif__arduino-esp32/libraries/Insights/src -I/home/ritam/esp/smart_bottle/managed_components/espressif__arduino-esp32/libraries/LittleFS/src -I/home/ritam/esp/smart_bottle/managed_components/espressif__arduino-esp32/libraries/Matter/src -I/home/ritam/esp/smart_bottle/managed_components/espressif__arduino-esp32/libraries/NetBIOS/src -I/home/ritam/esp/smart_bottle/managed_components/espressif__arduino-esp32/libraries/Network/src -I/home/ritam/esp/smart_bottle/managed_components/espressif__arduino-esp32/libraries/OpenThread/src -I/home/ritam/esp/smart_bottle/managed_components/espressif__arduino-esp32/libraries/PPP/src -I/home/ritam/esp/smart_bottle/managed_components/espressif__arduino-esp32/libraries/Preferences/src -I/home/ritam/esp/smart_bottle/managed_components/espressif__arduino-esp32/libraries/RainMaker/src -I/home/ritam/esp/smart_bottle/managed_components/espressif__arduino-esp32/libraries/SD_MMC/src -I/home/ritam/esp/smart_bottle/managed_components/espressif__arduino-esp32/libraries/SD/src -I/home/ritam/esp/smart_bottle/managed_components/espressif__arduino-esp32/libraries/SimpleBLE/src -I/home/ritam/esp/smart_bottle/managed_components/espressif__arduino-esp32/libraries/SPIFFS/src -I/home/ritam/esp/smart_bottle/managed_components/espressif__arduino-esp32/libraries/SPI/src -I/home/ritam/esp/smart_bottle/managed_components/espressif__arduino-esp32/libraries/Ticker/src -I/home/ritam/esp/smart_bottle/managed_components/espressif__arduino-esp32/libraries/Update/src -I/home/ritam/esp/smart_bottle/managed_components/espressif__arduino-esp32/libraries/USB/src -I/home/ritam/esp/smart_bottle/managed_components/espressif__arduino-esp32/libraries/WebServer/src -I/home/ritam/esp/smart_bottle/managed_components/espressif__arduino-esp32/libraries/NetworkClientSecure/src -I/home/ritam/esp/smart_bottle/managed_components/espressif__arduino-esp32/libraries/WiFi/src -I/home/ritam/esp/smart_bottle/managed_components/espressif__arduino-esp32/libraries/WiFiProv/src -I/home/ritam/esp/smart_bottle/managed_components/espressif__arduino-esp32/libraries/Wire/src -I/home/ritam/esp/smart_bottle/managed_components/espressif__arduino-esp32/libraries/Zigbee/src -I/home/ritam/esp/esp-idf/components/spi_flash/include -I/home/ritam/esp/esp-idf/components/esp_partition/include -I/home/ritam/esp/esp-idf/components/mbedtls/port/include -I/home/ritam/esp/esp-idf/components/mbedtls/mbedtls/include -I/home/ritam/esp/esp-idf/components/mbedtls/mbedtls/library -I/home/ritam/esp/esp-idf/components/mbedtls/esp_crt_bundle/include -I/home/ritam/esp/esp-idf/components/mbedtls/mbedtls/3rdparty/everest/include -I/home/ritam/esp/esp-idf/components/mbedtls/mbedtls/3rdparty/p256-m -I/home/ritam/esp/esp-idf/components/mbedtls/mbedtls/3rdparty/p256-m/p256-m -I/home/ritam/esp/esp-idf/components/wpa_supplicant/include -I/home/ritam/esp/esp-idf/components/wpa_supplicant/port/include -I/home/ritam/esp/esp-idf/components/wpa_supplicant/esp_supplicant/include -I/home/ritam/esp/esp-idf/components/esp_adc/include -I/home/ritam/esp/esp-idf/components/esp_adc/interface -I/home/ritam/esp/esp-idf/components/esp_adc/esp32/include -I/home/ritam/esp/esp-idf/components/esp_adc/deprecated/include -I/home/ritam/esp/esp-idf/components/esp_eth/include -I/home/ritam/esp/esp-idf/components/esp_event/include -I/home/ritam/esp/esp-idf/components/esp_driver_spi/include -I/home/ritam/esp/esp-idf/components/esp_pm/include -I/home/ritam/esp/esp-idf/components/http_parser -I/home/ritam/esp/esp-idf/components/esp_ringbuf/include -I/home/ritam/esp/esp-idf/components/esp_driver_gptimer/include -I/home/ritam/esp/esp-idf/components/esp_driver_usb_serial_jtag/include -I/home/ritam/esp/esp-idf/components/driver/deprecated -I/home/ritam/esp/esp-idf/components/driver/i2c/include -I/home/ritam/esp/esp-idf/components/driver/touch_sensor/include -I/home/ritam/esp/esp-idf/components/driver/twai/include -I/home/ritam/esp/esp-idf/components/driver/touch_sensor/esp32/include -I/home/ritam/esp/esp-idf/components/esp_driver_gpio/include -I/home/ritam/esp/esp-idf/components/esp_driver_pcnt/include -I/home/ritam/esp/esp-idf/components/esp_driver_mcpwm/include -I/home/ritam/esp/esp-idf/components/esp_driver_ana_cmpr/include -I/home/ritam/esp/esp-idf/components/esp_driver_i2s/include -I/home/ritam/esp/esp-idf/components/esp_driver_sdmmc/include -I/home/ritam/esp/esp-idf/components/sdmmc/include -I/home/ritam/esp/esp-idf/components/esp_driver_sdspi/include -I/home/ritam/esp/esp-idf/components/esp_driver_sdio/include -I/home/ritam/esp/esp-idf/components/esp_driver_dac/include -I/home/ritam/esp/esp-idf/components/esp_driver_rmt/include -I/home/ritam/esp/esp-idf/components/esp_driver_tsens/include -I/home/ritam/esp/esp-idf/components/esp_driver_sdm/include -I/home/ritam/esp/esp-idf/components/esp_driver_i2c/include -I/home/ritam/esp/esp-idf/components/esp_driver_uart/include -I/home/ritam/esp/esp-idf/components/vfs/include -I/home/ritam/esp/esp-idf/components/esp_driver_ledc/include -I/home/ritam/esp/esp-idf/components/esp_driver_parlio/include -I/home/ritam/esp/smart_bottle/managed_components/chmorgan__esp-libhelix-mp3/libhelix-mp3/pub -I/home/ritam/esp/smart_bottle/managed_components/espressif__esp-modbus/freemodbus/common/include -I/home/ritam/esp/esp-idf/components/esp_timer/include -I/home/ritam/esp/esp-idf/components/ieee802154/include -I/home/ritam/esp/esp-idf/components/esp_netif/include -I/home/ritam/esp/smart_bottle/managed_components/espressif__libsodium/libsodium/src/libsodium/include -I/home/ritam/esp/smart_bottle/managed_components/espressif__libsodium/port_include -I/home/ritam/esp/smart_bottle/managed_components/espressif__mdns/include -I/home/ritam/esp/esp-idf/components/console -I/home/ritam/esp/esp-idf/components/esp_vfs_console/include -I/home/ritam/esp/esp-idf/components/esp_https_ota/include -I/home/ritam/esp/esp-idf/components/esp_http_client/include -I/home/ritam/esp/esp-idf/components/bootloader_support/include -I/home/ritam/esp/esp-idf/components/bootloader_support/bootloader_flash/include -I/home/ritam/esp/esp-idf/components/esp_app_format/include -I/home/ritam/esp/smart_bottle/managed_components/joltwallet__littlefs/include -I/home/ritam/esp/smart_bottle/managed_components/espressif__network_provisioning/include -I/home/ritam/esp/esp-idf/components/protocomm/include/common -I/home/ritam/esp/esp-idf/components/protocomm/include/security -I/home/ritam/esp/esp-idf/components/protocomm/include/transports -I/home/ritam/esp/esp-idf/components/protocomm/include/crypto/srp6a -I/home/ritam/esp/esp-idf/components/protocomm/proto-c -I/home/ritam/esp/esp-idf/components/esp_wifi/include -I/home/ritam/esp/esp-idf/components/esp_wifi/wifi_apps/include -I/home/ritam/esp/esp-idf/components/esp_wifi/wifi_apps/nan_app/include -I/home/ritam/esp/esp-idf/components/esp_wifi/include/local -I/home/ritam/esp/esp-idf/components/esp_phy/include -I/home/ritam/esp/esp-idf/components/esp_phy/esp32/include -I/home/ritam/esp/smart_bottle/managed_components/zorxx__dht -I/home/ritam/esp/esp-idf/components/esp_bootloader_format/include -I/home/ritam/esp/esp-idf/components/app_update/include -I/home/ritam/esp/esp-idf/components/efuse/include -I/home/ritam/esp/esp-idf/components/efuse/esp32/include -I/home/ritam/esp/esp-idf/components/esp_mm/include -I/home/ritam/esp/esp-idf/components/pthread/include -I/home/ritam/esp/esp-idf/components/app_trace/include -I/home/ritam/esp/esp-idf/components/nvs_flash/include -I/home/ritam/esp/esp-idf/components/esp_coex/include -I/home/ritam/esp/esp-idf/components/unity/include -I/home/ritam/esp/esp-idf/components/unity/unity/src -I/home/ritam/esp/esp-idf/components/cmock/CMock/src -I/home/ritam/esp/esp-idf/components/esp-tls -I/home/ritam/esp/esp-idf/components/esp-tls/esp-tls-crypto -I/home/ritam/esp/esp-idf/components/esp_driver_isp/include -I/home/ritam/esp/esp-idf/components/esp_driver_cam/include -I/home/ritam/esp/esp-idf/components/esp_driver_cam/interface -I/home/ritam/esp/esp-idf/components/esp_driver_jpeg/include -I/home/ritam/esp/esp-idf/components/esp_driver_ppa/include -I/home/ritam/esp/esp-idf/components/esp_gdbstub/include -I/home/ritam/esp/esp-idf/components/esp_hid/include -I/home/ritam/esp/esp-idf/components/tcp_transport/include -I/home/ritam/esp/esp-idf/components/esp_http_server/include -I/home/ritam/esp/esp-idf/components/esp_https_server/include -I/home/ritam/esp/esp-idf/components/esp_psram/include -I/home/ritam/esp/esp-idf/components/esp_lcd/include -I/home/ritam/esp/esp-idf/components/esp_lcd/interface -I/home/ritam/esp/esp-idf/components/protobuf-c/protobuf-c -I/home/ritam/esp/esp-idf/components/esp_local_ctrl/include -I/home/ritam/esp/esp-idf/components/espcoredump/include -I/home/ritam/esp/esp-idf/components/espcoredump/include/port/xtensa -I/home/ritam/esp/esp-idf/components/wear_levelling/include -I/home/ritam/esp/esp-idf/components/fatfs/diskio -I/home/ritam/esp/esp-idf/components/fatfs/src -I/home/ritam/esp/esp-idf/components/fatfs/vfs -I/home/ritam/esp/esp-idf/components/idf_test/include -I/home/ritam/esp/esp-idf/components/idf_test/include/esp32 -I/home/ritam/esp/esp-idf/components/json/cJSON -I/home/ritam/esp/esp-idf/components/mqtt/esp-mqtt/include -I/home/ritam/esp/esp-idf/components/nvs_sec_provider/include -I/home/ritam/esp/esp-idf/components/perfmon/include -I/home/ritam/esp/esp-idf/components/spiffs/include -I/home/ritam/esp/esp-idf/components/wifi_provisioning/include -I/home/ritam/esp/smart_bottle/managed_components/espressif__cbor/port/include -I/home/ritam/esp/smart_bottle/managed_components/espressif__esp-dsp/modules/dotprod/include -I/home/ritam/esp/smart_bottle/managed_components/espressif__esp-dsp/modules/support/include -I/home/ritam/esp/smart_bottle/managed_components/espressif__esp-dsp/modules/support/mem/include -I/home/ritam/esp/smart_bottle/managed_components/espressif__esp-dsp/modules/windows/include -I/home/ritam/esp/smart_bottle/managed_components/espressif__esp-dsp/modules/windows/hann/include -I/home/ritam/esp/smart_bottle/managed_components/espressif__esp-dsp/modules/windows/blackman/include -I/home/ritam/esp/smart_bottle/managed_components/espressif__esp-dsp/modules/windows/blackman_harris/include -I/home/ritam/esp/smart_bottle/managed_components/espressif__esp-dsp/modules/windows/blackman_nuttall/include -I/home/ritam/esp/smart_bottle/managed_components/espressif__esp-dsp/modules/windows/nuttall/include -I/home/ritam/esp/smart_bottle/managed_components/espressif__esp-dsp/modules/windows/flat_top/include -I/home/ritam/esp/smart_bottle/managed_components/espressif__esp-dsp/modules/iir/include -I/home/ritam/esp/smart_bottle/managed_components/espressif__esp-dsp/modules/fir/include -I/home/ritam/esp/smart_bottle/managed_components/espressif__esp-dsp/modules/math/include -I/home/ritam/esp/smart_bottle/managed_components/espressif__esp-dsp/modules/math/add/include -I/home/ritam/esp/smart_bottle/managed_components/espressif__esp-dsp/modules/math/sub/include -I/home/ritam/esp/smart_bottle/managed_components/espressif__esp-dsp/modules/math/mul/include -I/home/ritam/esp/smart_bottle/managed_components/espressif__esp-dsp/modules/math/addc/include -I/home/ritam/esp/smart_bottle/managed_components/espressif__esp-dsp/modules/math/mulc/include -I/home/ritam/esp/smart_bottle/managed_components/espressif__esp-dsp/modules/math/sqrt/include -I/home/ritam/esp/smart_bottle/managed_components/espressif__esp-dsp/modules/matrix/mul/include -I/home/ritam/esp/smart_bottle/managed_components/espressif__esp-dsp/modules/matrix/add/include -I/home/ritam/esp/smart_bottle/managed_components/espressif__esp-dsp/modules/matrix/addc/include -I/home/ritam/esp/smart_bottle/managed_components/espressif__esp-dsp/modules/matrix/mulc/include -I/home/ritam/esp/smart_bottle/managed_components/espressif__esp-dsp/modules/matrix/sub/include -I/home/ritam/esp/smart_bottle/managed_components/espressif__esp-dsp/modules/matrix/include -I/home/ritam/esp/smart_bottle/managed_components/espressif__esp-dsp/modules/fft/include -I/home/ritam/esp/smart_bottle/managed_components/espressif__esp-dsp/modules/dct/include -I/home/ritam/esp/smart_bottle/managed_components/espressif__esp-dsp/modules/conv/include -I/home/ritam/esp/smart_bottle/managed_components/espressif__esp-dsp/modules/common/include -I/home/ritam/esp/smart_bottle/managed_components/espressif__esp-dsp/modules/matrix/mul/test/include -I/home/ritam/esp/smart_bottle/managed_components/espressif__esp-dsp/modules/kalman/ekf/include -I/home/ritam/esp/smart_bottle/managed_components/espressif__esp-dsp/modules/kalman/ekf_imu13states/include -I/home/ritam/esp/smart_bottle/managed_components/espressif__esp_diag_data_store/src/rtc_store -I/home/ritam/esp/smart_bottle/managed_components/espressif__esp_diag_data_store/include -I/home/ritam/esp/smart_bottle/managed_components/espressif__rmaker_common/include -I/home/ritam/esp/smart_bottle/managed_components/espressif__esp_diagnostics/include -I/home/ritam/esp/smart_bottle/managed_components/espressif__esp_insights/include -I/home/ritam/esp/smart_bottle/managed_components/espressif__esp_modem/include -I/home/ritam/esp/smart_bottle/managed_components/espressif__jsmn/include -I/home/ritam/esp/smart_bottle/managed_components/espressif__json_parser/include -I/home/ritam/esp/smart_bottle/managed_components/espressif__json_generator/include -I/home/ritam/esp/smart_bottle/managed_components/espressif__esp_schedule/include -I/home/ritam/esp/smart_bottle/managed_components/espressif__esp-serial-flasher/include -I/home/ritam/esp/smart_bottle/managed_components/espressif__esp-serial-flasher/port -I/home/ritam/esp/smart_bottle/managed_components/espressif__esp_rcp_update/include -I/home/ritam/esp/smart_bottle/managed_components/espressif__esp_secure_cert_mgr/include -I/home/ritam/esp/smart_bottle/managed_components/espressif__esp_rainmaker/include -I/home/ritam/esp/smart_bottle/managed_components/espressif__qrcode/include -mlongcalls -Wno-frame-address  -fno-builtin-memcpy -fno-builtin-memset -fno-builtin-bzero -fno-builtin-stpcpy -fno-builtin-strncpy -ffunction-sections -fdata-sections -Wall -Werror=all -Wno-error=unused-function -Wno-error=unused-variable -Wno-error=unused-but-set-variable -Wno-error=deprecated-declarations -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-enum-conversion -gdwarf-4 -ggdb -Og -fno-shrink-wrap -fmacro-prefix-map=/home/ritam/esp/smart_bottle=. -fmacro-prefix-map=/home/ritam/esp/esp-idf=/IDF -fstrict-volatile-bitfields -fno-jump-tables -fno-tree-switch-conversion -std=gnu17 -Wno-old-style-declaration -DARDUINO=10812 -DARDUINO_ESP32_DEV -DARDUINO_ARCH_ESP32 -DARDUINO_BOARD=\"ESP32_DEV\" -DARDUINO_VARIANT=\"esp32\" -DESP32=ESP32 -MD -MT esp-idf/main/CMakeFiles/__idf_main.dir/web_socket.c.obj -MF esp-idf/main/CMakeFiles/__idf_main.dir/web_socket.c.obj.d -o esp-idf/main/CMakeFiles/__idf_main.dir/web_socket.c.obj -c /home/ritam/esp/smart_bottle/main/web_socket.c
+/home/ritam/esp/smart_bottle/main/web_socket.c: In function 'send_ws_message':
+/home/ritam/esp/smart_bottle/main/web_socket.c:30:5: error: unknown type name 'httpd_ws_frame_t'
+   30 |     httpd_ws_frame_t ws_pkt;
+      |     ^~~~~~~~~~~~~~~~
+/home/ritam/esp/smart_bottle/main/web_socket.c:31:31: error: 'httpd_ws_frame_t' undeclared (first use in this function)
+   31 |     memset(&ws_pkt, 0, sizeof(httpd_ws_frame_t));
+      |                               ^~~~~~~~~~~~~~~~
+/home/ritam/esp/smart_bottle/main/web_socket.c:31:31: note: each undeclared identifier is reported only once for each function it appears in
+/home/ritam/esp/smart_bottle/main/web_socket.c:33:11: error: request for member 'type' in something not a structure or union
+   33 |     ws_pkt.type = HTTPD_WS_TYPE_TEXT;
+      |           ^
+/home/ritam/esp/smart_bottle/main/web_socket.c:33:19: error: 'HTTPD_WS_TYPE_TEXT' undeclared (first use in this function); did you mean 'HTTPD_TYPE_TEXT'?
+   33 |     ws_pkt.type = HTTPD_WS_TYPE_TEXT;
+      |                   ^~~~~~~~~~~~~~~~~~
+      |                   HTTPD_TYPE_TEXT
+/home/ritam/esp/smart_bottle/main/web_socket.c:34:11: error: request for member 'payload' in something not a structure or union
+   34 |     ws_pkt.payload = (uint8_t *)message;
+      |           ^
+/home/ritam/esp/smart_bottle/main/web_socket.c:35:11: error: request for member 'len' in something not a structure or union
+   35 |     ws_pkt.len = strlen(message);
+      |           ^
+In file included from /home/ritam/esp/smart_bottle/main/web_socket.c:3:
+/home/ritam/esp/smart_bottle/main/web_socket.c:36:85: error: request for member 'payload' in something not a structure or union
+   36 |     ESP_LOGW(TAG, "Number of Clients: %d, Message:%s,Length:%d", client_count,ws_pkt.payload,ws_pkt.len );
+      |                                                                                     ^
+/home/ritam/esp/esp-idf/components/log/include/esp_log.h:435:137: note: in definition of macro 'ESP_LOG_LEVEL'
+  435 |         if (level==ESP_LOG_ERROR )          { esp_log_write(ESP_LOG_ERROR,      tag, LOG_FORMAT(E, format), esp_log_timestamp(), tag, ##__VA_ARGS__); } \
+      |                                                                                                                                         ^~~~~~~~~~~
+/home/ritam/esp/esp-idf/components/log/include/esp_log.h:366:38: note: in expansion of macro 'ESP_LOG_LEVEL_LOCAL'
+  366 | #define ESP_LOGW( tag, format, ... ) ESP_LOG_LEVEL_LOCAL(ESP_LOG_WARN,    tag, format, ##__VA_ARGS__)
+      |                                      ^~~~~~~~~~~~~~~~~~~
+/home/ritam/esp/smart_bottle/main/web_socket.c:36:5: note: in expansion of macro 'ESP_LOGW'
+   36 |     ESP_LOGW(TAG, "Number of Clients: %d, Message:%s,Length:%d", client_count,ws_pkt.payload,ws_pkt.len );
+      |     ^~~~~~~~
+/home/ritam/esp/smart_bottle/main/web_socket.c:36:100: error: request for member 'len' in something not a structure or union
+   36 |     ESP_LOGW(TAG, "Number of Clients: %d, Message:%s,Length:%d", client_count,ws_pkt.payload,ws_pkt.len );
+      |                                                                                                    ^
+/home/ritam/esp/esp-idf/components/log/include/esp_log.h:435:137: note: in definition of macro 'ESP_LOG_LEVEL'
+  435 |         if (level==ESP_LOG_ERROR )          { esp_log_write(ESP_LOG_ERROR,      tag, LOG_FORMAT(E, format), esp_log_timestamp(), tag, ##__VA_ARGS__); } \
+      |                                                                                                                                         ^~~~~~~~~~~
+/home/ritam/esp/esp-idf/components/log/include/esp_log.h:366:38: note: in expansion of macro 'ESP_LOG_LEVEL_LOCAL'
+  366 | #define ESP_LOGW( tag, format, ... ) ESP_LOG_LEVEL_LOCAL(ESP_LOG_WARN,    tag, format, ##__VA_ARGS__)
+      |                                      ^~~~~~~~~~~~~~~~~~~
+/home/ritam/esp/smart_bottle/main/web_socket.c:36:5: note: in expansion of macro 'ESP_LOGW'
+   36 |     ESP_LOGW(TAG, "Number of Clients: %d, Message:%s,Length:%d", client_count,ws_pkt.payload,ws_pkt.len );
+      |     ^~~~~~~~
+/home/ritam/esp/smart_bottle/main/web_socket.c:36:85: error: request for member 'payload' in something not a structure or union
+   36 |     ESP_LOGW(TAG, "Number of Clients: %d, Message:%s,Length:%d", client_count,ws_pkt.payload,ws_pkt.len );
+      |                                                                                     ^
+/home/ritam/esp/esp-idf/components/log/include/esp_log.h:436:137: note: in definition of macro 'ESP_LOG_LEVEL'
+  436 |         else if (level==ESP_LOG_WARN )      { esp_log_write(ESP_LOG_WARN,       tag, LOG_FORMAT(W, format), esp_log_timestamp(), tag, ##__VA_ARGS__); } \
+      |                                                                                                                                         ^~~~~~~~~~~
+/home/ritam/esp/esp-idf/components/log/include/esp_log.h:366:38: note: in expansion of macro 'ESP_LOG_LEVEL_LOCAL'
+  366 | #define ESP_LOGW( tag, format, ... ) ESP_LOG_LEVEL_LOCAL(ESP_LOG_WARN,    tag, format, ##__VA_ARGS__)
+      |                                      ^~~~~~~~~~~~~~~~~~~
+/home/ritam/esp/smart_bottle/main/web_socket.c:36:5: note: in expansion of macro 'ESP_LOGW'
+   36 |     ESP_LOGW(TAG, "Number of Clients: %d, Message:%s,Length:%d", client_count,ws_pkt.payload,ws_pkt.len );
+      |     ^~~~~~~~
+/home/ritam/esp/smart_bottle/main/web_socket.c:36:100: error: request for member 'len' in something not a structure or union
+   36 |     ESP_LOGW(TAG, "Number of Clients: %d, Message:%s,Length:%d", client_count,ws_pkt.payload,ws_pkt.len );
+      |                                                                                                    ^
+/home/ritam/esp/esp-idf/components/log/include/esp_log.h:436:137: note: in definition of macro 'ESP_LOG_LEVEL'
+  436 |         else if (level==ESP_LOG_WARN )      { esp_log_write(ESP_LOG_WARN,       tag, LOG_FORMAT(W, format), esp_log_timestamp(), tag, ##__VA_ARGS__); } \
+      |                                                                                                                                         ^~~~~~~~~~~
+/home/ritam/esp/esp-idf/components/log/include/esp_log.h:366:38: note: in expansion of macro 'ESP_LOG_LEVEL_LOCAL'
+  366 | #define ESP_LOGW( tag, format, ... ) ESP_LOG_LEVEL_LOCAL(ESP_LOG_WARN,    tag, format, ##__VA_ARGS__)
+      |                                      ^~~~~~~~~~~~~~~~~~~
+/home/ritam/esp/smart_bottle/main/web_socket.c:36:5: note: in expansion of macro 'ESP_LOGW'
+   36 |     ESP_LOGW(TAG, "Number of Clients: %d, Message:%s,Length:%d", client_count,ws_pkt.payload,ws_pkt.len );
+      |     ^~~~~~~~
+/home/ritam/esp/smart_bottle/main/web_socket.c:36:85: error: request for member 'payload' in something not a structure or union
+   36 |     ESP_LOGW(TAG, "Number of Clients: %d, Message:%s,Length:%d", client_count,ws_pkt.payload,ws_pkt.len );
+      |                                                                                     ^
+/home/ritam/esp/esp-idf/components/log/include/esp_log.h:437:137: note: in definition of macro 'ESP_LOG_LEVEL'
+  437 |         else if (level==ESP_LOG_DEBUG )     { esp_log_write(ESP_LOG_DEBUG,      tag, LOG_FORMAT(D, format), esp_log_timestamp(), tag, ##__VA_ARGS__); } \
+      |                                                                                                                                         ^~~~~~~~~~~
+/home/ritam/esp/esp-idf/components/log/include/esp_log.h:366:38: note: in expansion of macro 'ESP_LOG_LEVEL_LOCAL'
+  366 | #define ESP_LOGW( tag, format, ... ) ESP_LOG_LEVEL_LOCAL(ESP_LOG_WARN,    tag, format, ##__VA_ARGS__)
+      |                                      ^~~~~~~~~~~~~~~~~~~
+/home/ritam/esp/smart_bottle/main/web_socket.c:36:5: note: in expansion of macro 'ESP_LOGW'
+   36 |     ESP_LOGW(TAG, "Number of Clients: %d, Message:%s,Length:%d", client_count,ws_pkt.payload,ws_pkt.len );
+      |     ^~~~~~~~
+/home/ritam/esp/smart_bottle/main/web_socket.c:36:100: error: request for member 'len' in something not a structure or union
+   36 |     ESP_LOGW(TAG, "Number of Clients: %d, Message:%s,Length:%d", client_count,ws_pkt.payload,ws_pkt.len );
+      |                                                                                                    ^
+/home/ritam/esp/esp-idf/components/log/include/esp_log.h:437:137: note: in definition of macro 'ESP_LOG_LEVEL'
+  437 |         else if (level==ESP_LOG_DEBUG )     { esp_log_write(ESP_LOG_DEBUG,      tag, LOG_FORMAT(D, format), esp_log_timestamp(), tag, ##__VA_ARGS__); } \
+      |                                                                                                                                         ^~~~~~~~~~~
+/home/ritam/esp/esp-idf/components/log/include/esp_log.h:366:38: note: in expansion of macro 'ESP_LOG_LEVEL_LOCAL'
+  366 | #define ESP_LOGW( tag, format, ... ) ESP_LOG_LEVEL_LOCAL(ESP_LOG_WARN,    tag, format, ##__VA_ARGS__)
+      |                                      ^~~~~~~~~~~~~~~~~~~
+/home/ritam/esp/smart_bottle/main/web_socket.c:36:5: note: in expansion of macro 'ESP_LOGW'
+   36 |     ESP_LOGW(TAG, "Number of Clients: %d, Message:%s,Length:%d", client_count,ws_pkt.payload,ws_pkt.len );
+      |     ^~~~~~~~
+/home/ritam/esp/smart_bottle/main/web_socket.c:36:85: error: request for member 'payload' in something not a structure or union
+   36 |     ESP_LOGW(TAG, "Number of Clients: %d, Message:%s,Length:%d", client_count,ws_pkt.payload,ws_pkt.len );
+      |                                                                                     ^
+/home/ritam/esp/esp-idf/components/log/include/esp_log.h:438:137: note: in definition of macro 'ESP_LOG_LEVEL'
+  438 |         else if (level==ESP_LOG_VERBOSE )   { esp_log_write(ESP_LOG_VERBOSE,    tag, LOG_FORMAT(V, format), esp_log_timestamp(), tag, ##__VA_ARGS__); } \
+      |                                                                                                                                         ^~~~~~~~~~~
+/home/ritam/esp/esp-idf/components/log/include/esp_log.h:366:38: note: in expansion of macro 'ESP_LOG_LEVEL_LOCAL'
+  366 | #define ESP_LOGW( tag, format, ... ) ESP_LOG_LEVEL_LOCAL(ESP_LOG_WARN,    tag, format, ##__VA_ARGS__)
+      |                                      ^~~~~~~~~~~~~~~~~~~
+/home/ritam/esp/smart_bottle/main/web_socket.c:36:5: note: in expansion of macro 'ESP_LOGW'
+   36 |     ESP_LOGW(TAG, "Number of Clients: %d, Message:%s,Length:%d", client_count,ws_pkt.payload,ws_pkt.len );
+      |     ^~~~~~~~
+/home/ritam/esp/smart_bottle/main/web_socket.c:36:100: error: request for member 'len' in something not a structure or union
+   36 |     ESP_LOGW(TAG, "Number of Clients: %d, Message:%s,Length:%d", client_count,ws_pkt.payload,ws_pkt.len );
+      |                                                                                                    ^
+/home/ritam/esp/esp-idf/components/log/include/esp_log.h:438:137: note: in definition of macro 'ESP_LOG_LEVEL'
+  438 |         else if (level==ESP_LOG_VERBOSE )   { esp_log_write(ESP_LOG_VERBOSE,    tag, LOG_FORMAT(V, format), esp_log_timestamp(), tag, ##__VA_ARGS__); } \
+      |                                                                                                                                         ^~~~~~~~~~~
+/home/ritam/esp/esp-idf/components/log/include/esp_log.h:366:38: note: in expansion of macro 'ESP_LOG_LEVEL_LOCAL'
+  366 | #define ESP_LOGW( tag, format, ... ) ESP_LOG_LEVEL_LOCAL(ESP_LOG_WARN,    tag, format, ##__VA_ARGS__)
+      |                                      ^~~~~~~~~~~~~~~~~~~
+/home/ritam/esp/smart_bottle/main/web_socket.c:36:5: note: in expansion of macro 'ESP_LOGW'
+   36 |     ESP_LOGW(TAG, "Number of Clients: %d, Message:%s,Length:%d", client_count,ws_pkt.payload,ws_pkt.len );
+      |     ^~~~~~~~
+/home/ritam/esp/smart_bottle/main/web_socket.c:36:85: error: request for member 'payload' in something not a structure or union
+   36 |     ESP_LOGW(TAG, "Number of Clients: %d, Message:%s,Length:%d", client_count,ws_pkt.payload,ws_pkt.len );
+      |                                                                                     ^
+/home/ritam/esp/esp-idf/components/log/include/esp_log.h:439:137: note: in definition of macro 'ESP_LOG_LEVEL'
+  439 |         else                                { esp_log_write(ESP_LOG_INFO,       tag, LOG_FORMAT(I, format), esp_log_timestamp(), tag, ##__VA_ARGS__); } \
+      |                                                                                                                                         ^~~~~~~~~~~
+/home/ritam/esp/esp-idf/components/log/include/esp_log.h:366:38: note: in expansion of macro 'ESP_LOG_LEVEL_LOCAL'
+  366 | #define ESP_LOGW( tag, format, ... ) ESP_LOG_LEVEL_LOCAL(ESP_LOG_WARN,    tag, format, ##__VA_ARGS__)
+      |                                      ^~~~~~~~~~~~~~~~~~~
+/home/ritam/esp/smart_bottle/main/web_socket.c:36:5: note: in expansion of macro 'ESP_LOGW'
+   36 |     ESP_LOGW(TAG, "Number of Clients: %d, Message:%s,Length:%d", client_count,ws_pkt.payload,ws_pkt.len );
+      |     ^~~~~~~~
+/home/ritam/esp/smart_bottle/main/web_socket.c:36:100: error: request for member 'len' in something not a structure or union
+   36 |     ESP_LOGW(TAG, "Number of Clients: %d, Message:%s,Length:%d", client_count,ws_pkt.payload,ws_pkt.len );
+      |                                                                                                    ^
+/home/ritam/esp/esp-idf/components/log/include/esp_log.h:439:137: note: in definition of macro 'ESP_LOG_LEVEL'
+  439 |         else                                { esp_log_write(ESP_LOG_INFO,       tag, LOG_FORMAT(I, format), esp_log_timestamp(), tag, ##__VA_ARGS__); } \
+      |                                                                                                                                         ^~~~~~~~~~~
+/home/ritam/esp/esp-idf/components/log/include/esp_log.h:366:38: note: in expansion of macro 'ESP_LOG_LEVEL_LOCAL'
+  366 | #define ESP_LOGW( tag, format, ... ) ESP_LOG_LEVEL_LOCAL(ESP_LOG_WARN,    tag, format, ##__VA_ARGS__)
+      |                                      ^~~~~~~~~~~~~~~~~~~
+/home/ritam/esp/smart_bottle/main/web_socket.c:36:5: note: in expansion of macro 'ESP_LOGW'
+   36 |     ESP_LOGW(TAG, "Number of Clients: %d, Message:%s,Length:%d", client_count,ws_pkt.payload,ws_pkt.len );
+      |     ^~~~~~~~
+/home/ritam/esp/smart_bottle/main/web_socket.c:40:29: error: implicit declaration of function 'httpd_ws_send_frame_async' [-Werror=implicit-function-declaration]
+   40 |             esp_err_t ret = httpd_ws_send_frame_async(server, clients[i], &ws_pkt);
+      |                             ^~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ritam/esp/smart_bottle/main/web_socket.c: In function 'websocket_handler':
+/home/ritam/esp/smart_bottle/main/web_socket.c:82:5: error: unknown type name 'httpd_ws_frame_t'
+   82 |     httpd_ws_frame_t ws_pkt;
+      |     ^~~~~~~~~~~~~~~~
+/home/ritam/esp/smart_bottle/main/web_socket.c:84:11: error: request for member 'type' in something not a structure or union
+   84 |     ws_pkt.type = HTTPD_WS_TYPE_TEXT;
+      |           ^
+/home/ritam/esp/smart_bottle/main/web_socket.c:84:19: error: 'HTTPD_WS_TYPE_TEXT' undeclared (first use in this function); did you mean 'HTTPD_TYPE_TEXT'?
+   84 |     ws_pkt.type = HTTPD_WS_TYPE_TEXT;
+      |                   ^~~~~~~~~~~~~~~~~~
+      |                   HTTPD_TYPE_TEXT
+/home/ritam/esp/smart_bottle/main/web_socket.c:88:11: error: request for member 'payload' in something not a structure or union
+   88 |     ws_pkt.payload = buf;
+      |           ^
+/home/ritam/esp/smart_bottle/main/web_socket.c:89:21: error: implicit declaration of function 'httpd_ws_recv_frame' [-Werror=implicit-function-declaration]
+   89 |     esp_err_t ret = httpd_ws_recv_frame(req, &ws_pkt, sizeof(buf));
+      |                     ^~~~~~~~~~~~~~~~~~~
+/home/ritam/esp/smart_bottle/main/web_socket.c:91:15: error: request for member 'len' in something not a structure or union
+   91 |     buf[ws_pkt.len] = '\0';
+      |               ^
+/home/ritam/esp/smart_bottle/main/web_socket.c:92:54: error: request for member 'payload' in something not a structure or union
+   92 |     ESP_LOGW(TAG, "Received data: %s", (char *)ws_pkt.payload);
+      |                                                      ^
+/home/ritam/esp/esp-idf/components/log/include/esp_log.h:435:137: note: in definition of macro 'ESP_LOG_LEVEL'
+  435 |         if (level==ESP_LOG_ERROR )          { esp_log_write(ESP_LOG_ERROR,      tag, LOG_FORMAT(E, format), esp_log_timestamp(), tag, ##__VA_ARGS__); } \
+      |                                                                                                                                         ^~~~~~~~~~~
+/home/ritam/esp/esp-idf/components/log/include/esp_log.h:366:38: note: in expansion of macro 'ESP_LOG_LEVEL_LOCAL'
+  366 | #define ESP_LOGW( tag, format, ... ) ESP_LOG_LEVEL_LOCAL(ESP_LOG_WARN,    tag, format, ##__VA_ARGS__)
+      |                                      ^~~~~~~~~~~~~~~~~~~
+/home/ritam/esp/smart_bottle/main/web_socket.c:92:5: note: in expansion of macro 'ESP_LOGW'
+   92 |     ESP_LOGW(TAG, "Received data: %s", (char *)ws_pkt.payload);
+      |     ^~~~~~~~
+/home/ritam/esp/smart_bottle/main/web_socket.c:92:54: error: request for member 'payload' in something not a structure or union
+   92 |     ESP_LOGW(TAG, "Received data: %s", (char *)ws_pkt.payload);
+      |                                                      ^
+/home/ritam/esp/esp-idf/components/log/include/esp_log.h:436:137: note: in definition of macro 'ESP_LOG_LEVEL'
+  436 |         else if (level==ESP_LOG_WARN )      { esp_log_write(ESP_LOG_WARN,       tag, LOG_FORMAT(W, format), esp_log_timestamp(), tag, ##__VA_ARGS__); } \
+      |                                                                                                                                         ^~~~~~~~~~~
+/home/ritam/esp/esp-idf/components/log/include/esp_log.h:366:38: note: in expansion of macro 'ESP_LOG_LEVEL_LOCAL'
+  366 | #define ESP_LOGW( tag, format, ... ) ESP_LOG_LEVEL_LOCAL(ESP_LOG_WARN,    tag, format, ##__VA_ARGS__)
+      |                                      ^~~~~~~~~~~~~~~~~~~
+/home/ritam/esp/smart_bottle/main/web_socket.c:92:5: note: in expansion of macro 'ESP_LOGW'
+   92 |     ESP_LOGW(TAG, "Received data: %s", (char *)ws_pkt.payload);
+      |     ^~~~~~~~
+/home/ritam/esp/smart_bottle/main/web_socket.c:92:54: error: request for member 'payload' in something not a structure or union
+   92 |     ESP_LOGW(TAG, "Received data: %s", (char *)ws_pkt.payload);
+      |                                                      ^
+/home/ritam/esp/esp-idf/components/log/include/esp_log.h:437:137: note: in definition of macro 'ESP_LOG_LEVEL'
+  437 |         else if (level==ESP_LOG_DEBUG )     { esp_log_write(ESP_LOG_DEBUG,      tag, LOG_FORMAT(D, format), esp_log_timestamp(), tag, ##__VA_ARGS__); } \
+      |                                                                                                                                         ^~~~~~~~~~~
+/home/ritam/esp/esp-idf/components/log/include/esp_log.h:366:38: note: in expansion of macro 'ESP_LOG_LEVEL_LOCAL'
+  366 | #define ESP_LOGW( tag, format, ... ) ESP_LOG_LEVEL_LOCAL(ESP_LOG_WARN,    tag, format, ##__VA_ARGS__)
+      |                                      ^~~~~~~~~~~~~~~~~~~
+/home/ritam/esp/smart_bottle/main/web_socket.c:92:5: note: in expansion of macro 'ESP_LOGW'
+   92 |     ESP_LOGW(TAG, "Received data: %s", (char *)ws_pkt.payload);
+      |     ^~~~~~~~
+/home/ritam/esp/smart_bottle/main/web_socket.c:92:54: error: request for member 'payload' in something not a structure or union
+   92 |     ESP_LOGW(TAG, "Received data: %s", (char *)ws_pkt.payload);
+      |                                                      ^
+/home/ritam/esp/esp-idf/components/log/include/esp_log.h:438:137: note: in definition of macro 'ESP_LOG_LEVEL'
+  438 |         else if (level==ESP_LOG_VERBOSE )   { esp_log_write(ESP_LOG_VERBOSE,    tag, LOG_FORMAT(V, format), esp_log_timestamp(), tag, ##__VA_ARGS__); } \
+      |                                                                                                                                         ^~~~~~~~~~~
+/home/ritam/esp/esp-idf/components/log/include/esp_log.h:366:38: note: in expansion of macro 'ESP_LOG_LEVEL_LOCAL'
+  366 | #define ESP_LOGW( tag, format, ... ) ESP_LOG_LEVEL_LOCAL(ESP_LOG_WARN,    tag, format, ##__VA_ARGS__)
+      |                                      ^~~~~~~~~~~~~~~~~~~
+/home/ritam/esp/smart_bottle/main/web_socket.c:92:5: note: in expansion of macro 'ESP_LOGW'
+   92 |     ESP_LOGW(TAG, "Received data: %s", (char *)ws_pkt.payload);
+      |     ^~~~~~~~
+/home/ritam/esp/smart_bottle/main/web_socket.c:92:54: error: request for member 'payload' in something not a structure or union
+   92 |     ESP_LOGW(TAG, "Received data: %s", (char *)ws_pkt.payload);
+      |                                                      ^
+/home/ritam/esp/esp-idf/components/log/include/esp_log.h:439:137: note: in definition of macro 'ESP_LOG_LEVEL'
+  439 |         else                                { esp_log_write(ESP_LOG_INFO,       tag, LOG_FORMAT(I, format), esp_log_timestamp(), tag, ##__VA_ARGS__); } \
+      |                                                                                                                                         ^~~~~~~~~~~
+/home/ritam/esp/esp-idf/components/log/include/esp_log.h:366:38: note: in expansion of macro 'ESP_LOG_LEVEL_LOCAL'
+  366 | #define ESP_LOGW( tag, format, ... ) ESP_LOG_LEVEL_LOCAL(ESP_LOG_WARN,    tag, format, ##__VA_ARGS__)
+      |                                      ^~~~~~~~~~~~~~~~~~~
+/home/ritam/esp/smart_bottle/main/web_socket.c:92:5: note: in expansion of macro 'ESP_LOGW'
+   92 |     ESP_LOGW(TAG, "Received data: %s", (char *)ws_pkt.payload);
+      |     ^~~~~~~~
+/home/ritam/esp/smart_bottle/main/web_socket.c:93:31: error: request for member 'payload' in something not a structure or union
+   93 |     printf("%s",(char *)ws_pkt.payload);
+      |                               ^
+/home/ritam/esp/smart_bottle/main/web_socket.c:100:45: error: request for member 'payload' in something not a structure or union
+  100 |     cJSON *root = cJSON_Parse((char *)ws_pkt.payload);
+      |                                             ^
+/home/ritam/esp/smart_bottle/main/web_socket.c: At top level:
+/home/ritam/esp/smart_bottle/main/web_socket.c:162:6: error: 'httpd_uri_t' {aka 'const struct httpd_uri'} has no member named 'is_websocket'
+  162 |     .is_websocket = true
+      |      ^~~~~~~~~~~~
+/home/ritam/esp/smart_bottle/main/web_socket.c:162:21: warning: initialization of 'void *' from 'int' makes pointer from integer without a cast [-Wint-conversion]
+  162 |     .is_websocket = true
+      |                     ^~~~
+/home/ritam/esp/smart_bottle/main/web_socket.c:162:21: note: (near initialization for 'ws_uri.user_ctx')
+cc1: some warnings being treated as errors
+[186/192] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/captive_portal.c.obj
+ninja: build stopped: subcommand failed.

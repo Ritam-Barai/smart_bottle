@@ -1,0 +1,87 @@
+[1/11] Generating ../../index.html.S
+[2/11] Building ASM object esp-idf/main/CMakeFiles/__idf_main.dir/__/__/index.html.S.obj
+[3/11] Performing build step for 'bootloader'
+[1/1] cd /home/ritam/esp/smart_bottle/build/bootloader/esp-idf/esptool_py && /home/ritam/.espressif/python_env/idf5.3_py3.10_env/bin/python /home/ritam/esp/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x1000 /home/ritam/esp/smart_bottle/build/bootloader/bootloader.bin
+Bootloader binary size 0x6880 bytes. 0x780 bytes (7%) free.
+[4/9] Linking C static library esp-idf/main/libmain.a
+[5/9] Generating ld/sections.ld
+info: INFO: Symbol IDF_TARGET_LINUX defined in multiple locations (see below). Please check if this is a correct behavior or a random name match:
+    /home/ritam/esp/esp-idf/Kconfig:78
+    /home/ritam/esp/esp-idf/Kconfig:162
+[6/9] Linking CXX executable smart_bottle.elf
+[7/9] Generating binary image from built executable
+esptool.py v4.8.1
+Creating esp32 image...
+Merged 2 ELF sections
+Successfully created esp32 image.
+Generated /home/ritam/esp/smart_bottle/build/smart_bottle.bin
+[8/9] cd /home/ritam/esp/smart_bottle/build/esp-idf/esptool_py && /home/ritam/.espressif/python_env/idf5.3_py3.10_env/bin/python /home/ritam/esp/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app /home/ritam/esp/smart_bottle/build/partition_table/partition-table.bin /home/ritam/esp/smart_bottle/build/smart_bottle.bin
+smart_bottle.bin binary size 0xda1a0 bytes. Smallest app partition is 0x100000 bytes. 0x25e60 bytes (15%) free.
+[8/9] cd /home/ritam/esp/esp-idf/components/esptool_py && /usr/bin/cmake -D IDF_PATH=/home/ritam/esp/esp-idf -D "SERIAL_TOOL=/home/ritam/.espressif/python_env/idf5.3_py3.10_env/bin/python;;/home/ritam/esp/esp-idf/components/esptool_py/esptool/esptool.py;--chip;esp32" -D "SERIAL_TOOL_ARGS=--before=default_reset;--after=hard_reset;write_flash;@flash_args" -D WORKING_DIRECTORY=/home/ritam/esp/smart_bottle/build -P /home/ritam/esp/esp-idf/components/esptool_py/run_serial_tool.cmake
+esptool.py --chip esp32 -p /dev/ttyACM0 -b 460800 --before=default_reset --after=hard_reset write_flash --flash_mode dio --flash_freq 40m --flash_size 2MB 0x1000 bootloader/bootloader.bin 0x10000 smart_bottle.bin 0x8000 partition_table/partition-table.bin
+esptool.py v4.8.1
+Serial port /dev/ttyACM0
+Connecting.....
+Chip is ESP32-D0WD-V3 (revision v3.0)
+Features: WiFi, BT, Dual Core, 240MHz, VRef calibration in efuse, Coding Scheme None
+Crystal is 40MHz
+MAC: 40:91:51:fc:68:d4
+Uploading stub...
+Running stub...
+Stub running...
+Changing baud rate to 460800
+Changed.
+Configuring flash size...
+Flash will be erased from 0x00001000 to 0x00007fff...
+Flash will be erased from 0x00010000 to 0x000eafff...
+Flash will be erased from 0x00008000 to 0x00008fff...
+SHA digest in image updated
+Compressed 26752 bytes to 16351...
+Writing at 0x00001000... (100 %)
+Wrote 26752 bytes (16351 compressed) at 0x00001000 in 1.0 seconds (effective 215.1 kbit/s)...
+Hash of data verified.
+Compressed 893344 bytes to 558553...
+Writing at 0x00010000... (2 %)
+Writing at 0x0001d5a8... (5 %)
+Writing at 0x00028fe6... (8 %)
+Writing at 0x0002dd0f... (11 %)
+Writing at 0x00034a82... (14 %)
+Writing at 0x0003e7dc... (17 %)
+Writing at 0x00044543... (20 %)
+Writing at 0x0004a417... (22 %)
+Writing at 0x0004ffba... (25 %)
+Writing at 0x00055cf1... (28 %)
+Writing at 0x0005b561... (31 %)
+Writing at 0x0006127a... (34 %)
+Writing at 0x00066df8... (37 %)
+Writing at 0x0006c94f... (40 %)
+Writing at 0x00072688... (42 %)
+Writing at 0x000782b6... (45 %)
+Writing at 0x0007df82... (48 %)
+Writing at 0x00083e16... (51 %)
+Writing at 0x00089011... (54 %)
+Writing at 0x0008e682... (57 %)
+Writing at 0x00093f00... (60 %)
+Writing at 0x00099280... (62 %)
+Writing at 0x0009e842... (65 %)
+Writing at 0x000a44eb... (68 %)
+Writing at 0x000a9d2f... (71 %)
+Writing at 0x000afa2e... (74 %)
+Writing at 0x000b60dd... (77 %)
+Writing at 0x000bba37... (80 %)
+Writing at 0x000c11a3... (82 %)
+Writing at 0x000cae9c... (85 %)
+Writing at 0x000d294c... (88 %)
+Writing at 0x000d86fb... (91 %)
+Writing at 0x000de287... (94 %)
+Writing at 0x000e41aa... (97 %)
+Writing at 0x000e9692... (100 %)
+Wrote 893344 bytes (558553 compressed) at 0x00010000 in 12.8 seconds (effective 556.9 kbit/s)...
+Hash of data verified.
+Compressed 3072 bytes to 118...
+Writing at 0x00008000... (100 %)
+Wrote 3072 bytes (118 compressed) at 0x00008000 in 0.1 seconds (effective 278.4 kbit/s)...
+Hash of data verified.
+
+Leaving...
+Hard resetting via RTS pin...
